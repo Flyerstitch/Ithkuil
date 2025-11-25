@@ -17,7 +17,9 @@ document.addEventListener('DOMContentLoaded', function(){
     nav7.addEventListener("click", phase7);
     nav8.addEventListener("click", phase8);
     nav9.addEventListener("click", phase9);*/
-    phase1();
+    //phase1();
+    //#####TESTING ONLY##### replacing default phase1() with whichever phase is being worked on
+    phase2();
 });
 
 function phase1() {
@@ -122,5 +124,52 @@ function specModifyer(i){
 }
 
 function phase2() {
-
+    let guide = document.getElementById("guideText");
+    guide.textContent = `Now, we deal with Configuration. This refers to whether the internal structure of the subject item or concept is considered whole or multiparted, and in the case of a multipart, what the relation of the internal parts are to each other.`
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `<form>
+        <table>
+            <tr>
+                <td><input type="radio" name="plex" id="plex0" value="plex0"></td>
+                <td>Uniplex</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="plex" id="plex1" value="plex1"></td>
+                <td>Duplex</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="plex" id="plex2" value="plex2"></td>
+                <td>Multiplex</td>
+                <td></td>
+            </tr>
+        </table>
+        <table>
+            <tr>
+                <td><input type="radio" name="separability" id="separability0" value="separability0"></td>
+                <td>Separate</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="separability" id="separability1" value="separability1"></td>
+                <td>Connected</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="separability" id="separability2" value="separability2"></td>
+                <td>Fused</td>
+                <td></td>
+            </tr>
+        </table>
+        <button id=nextStep>Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        </form>`;
+    let configBox = document.getElementById("builderBox6");
+    let plex = document.getElementsByName("plex");
+    let separability = document.getElementsByName("separability");
+    plex[0].addEventListener('click', function() {
+        for (let i = 0; i < 3; i++) {
+            separability[i].setAttribute("disabled", true);
+        }
+    });
 }
