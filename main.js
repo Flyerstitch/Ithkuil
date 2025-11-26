@@ -11,15 +11,15 @@ document.addEventListener('DOMContentLoaded', function(){
     nav1.addEventListener("click", phase1);
     nav2.addEventListener("click", phase2);
     nav3.addEventListener("click", phase3);
-    /*nav4.addEventListener("click", phase4);
+    nav4.addEventListener("click", phase4);
     nav5.addEventListener("click", phase5);
-    nav6.addEventListener("click", phase6);
+    /*nav6.addEventListener("click", phase6);
     nav7.addEventListener("click", phase7);
     nav8.addEventListener("click", phase8);
     nav9.addEventListener("click", phase9);*/
     //phase1();
     //#####TESTING ONLY##### replacing default phase1() with whichever phase is being worked on
-    phase3();
+    phase4();
 });
 
 //Phase 1: The root and stem, also specification
@@ -124,6 +124,7 @@ function specModifyer(i){
     specBox.textContent = /*stemBox.textContent + */specV[i];
 }
 
+//The following, until phase6, are all page 3
 //Phase 2: Configuration, made up of plexity, separability, and similarity 
 function phase2() {
     let guide = document.getElementById("guideText");
@@ -210,12 +211,11 @@ function phase2() {
         });
     }
     let next_step = document.getElementById("nextStep");
-    next_step.addEventListener('click', phase2);
-    //#####TODO##### Insert at the end a check that if the entire slot 6 is taken, it gets "l"
+    next_step.addEventListener('click', phase3);
 }
 
 function configModifyer(config){
-    let configBox = document.getElementById("bb6.1");
+    let configBox = document.getElementById("bb6.2");
     let separability = document.getElementsByName("separability");
     let similarity = document.getElementsByName("similarity");
     let configInsert = [
@@ -260,51 +260,175 @@ function phase3() {
     guide.textContent = `The affiliation of your word will refer to the purposes of the individual internal parts of the subject.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
-        <p></p>
         <table>
             <tr>
-                <td><input type="radio" name="plex" id="plex0" value="plex0"></td>
-                <th><label for="plex0">Uniplex</label></th>
-                <td>Internally unified</td>
+                <td><input type="radio" name="affil" id="affil0" value="affil0"></td>
+                <th><label for="affil0">Consolidative</label></th>
+                <td>The internal parts are naturally occuring, and their individual functions are irrelevant or shared</td>
             </tr>
             <tr>
-                <td><input type="radio" name="plex" id="plex1" value="plex1"></td>
-                <th><label for="plex1">Duplex</label></th>
-                <td>Binary or two-halved in nature</td>
+                <td><input type="radio" name="affil" id="affil1" value="affil1"></td>
+                <th><label for="affil1">Associative</label></th>
+                <td>The internal parts share a common function and goal</td>
             </tr>
             <tr>
-                <td><input type="radio" name="plex" id="plex2" value="plex2"></td>
-                <th><label for="plex2">Multiplex</label></th>
-                <td>Multi-parted</td>
+                <td><input type="radio" name="affil" id="affil2" value="affil2"></td>
+                <th><label for="affil2">Coalescent</label></th>
+                <td>The internal parts have different functions, each of which serves a common goal</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="affil" id="affil3" value="affil3"></td>
+                <th><label for="affil3">Variative</label></th>
+                <td>The internal parts have different functions, with different goals</td>
             </tr>
         </table>
         <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
-    /*let configBox = document.getElementById("builderBox6");
-    let plex = document.getElementsByName("plex");
-    let separability = document.getElementsByName("separability");
-    let similarity = document.getElementsByName("similarity");
-    let config = [0, 0, 0];//0 = not dealt with, 1 - 3 = the options
-    plex[0].addEventListener('click', function() {
-        for (let i = 0; i < 3; i++) {
-            separability[i].setAttribute("disabled", true);
-        }
-    });
-    for (let i = 0; i < 3; i++) {
-        plex[i].addEventListener('click', function() {
-            config[0] = i + 1;
-            configModifyer(config);
-        });
-        separability[i].addEventListener('click', function() {
-            config[1] = i + 1;
-            configModifyer(config);
-        });
-        similarity[i].addEventListener('click', function() {
-            config[2] = i + 1;
-            configModifyer(config);
+    let affil = document.getElementsByName("affil");
+    for (let i = 0; i < 4; i++) {
+        affil[i].addEventListener('click', function() {
+            affilModifyer(i);
         });
     }
     let next_step = document.getElementById("nextStep");
-    next_step.addEventListener('click', phase2);*/
+    next_step.addEventListener('click', phase4);
+}
+
+function affilModifyer(i){
+    let affilBox = document.getElementById("bb6.1");
+    let affilV = ["", "l", "r", "ř"];
+    affilBox.textContent = affilV[i];
+}
+
+//Phase 4: Perspective
+function phase4() {
+    let guide = document.getElementById("guideText");
+    guide.textContent = `The perspective refers to how many instances of the subject are being discussed.`
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `<form>
+        <table>
+            <tr>
+                <td><input type="radio" name="perspective" id="perspective0" value="perspective0"></td>
+                <th><label for="perspective0">Monadic</label></th>
+                <td>There is only one instance of the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="perspective" id="perspective1" value="perspective1"></td>
+                <th><label for="perspective1">Agglomerative</label></th>
+                <td>There are some positive amount of instance(s) of the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="perspective" id="perspective2" value="perspective2"></td>
+                <th><label for="perspective2">Nomic</label></th>
+                <td>A general statement concerning all instances of the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="perspective" id="perspective3" value="perspective3"></td>
+                <th><label for="perspective3">Abstract</label></th>
+                <td>A general statement about the subject as a concept</td>
+            </tr>
+        </table>
+        <p>Next to be considered is the Essence. This refers to whether the subject is a definite reality, or a hypothetical representation of a possible instance of the concept.</p>
+        <table>
+            <tr>
+                <td><input type="radio" name="essence" id="essence0" value="essence0"></td>
+                <th><label for="essence0">Normal</label></th>
+                <td>The subject is real</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="essence" id="essence1" value="essence1"></td>
+                <th><label for="essence1">Representative</label></th>
+                <td>The subject is a hypothetical consideration of a possible occurence</td>
+            </tr>
+        </table>
+        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        </form>`;
+    let perspective = document.getElementsByName("perspective");
+    let essence = document.getElementsByName("essence");
+    let perspectiveArray = [0, 0];
+    for (let i = 0; i < 4; i++) {
+        perspective[i].addEventListener('click', function() {
+            perspectiveArray[0] = i + 1;
+            perspectiveModifyer(perspectiveArray);
+        });
+    }
+    for (let i = 0; i < 2; i++) {
+        essence[i].addEventListener('click', function() {
+            perspectiveArray[1] = i + 1;
+            perspectiveModifyer(perspectiveArray);
+        });
+    }
+    let next_step = document.getElementById("nextStep");
+    next_step.addEventListener('click', phase5);
+}
+
+function perspectiveModifyer(perspectiveArray){
+    let perspectiveBox = document.getElementById("bb6.4");
+    let persMatrix = [
+        ["", "r", "w", "y"],
+        ["l", "ř", "m", "n"]
+    ];
+    if (perspectiveArray[0] == 0 || perspectiveArray[1] == 0) {
+        return;
+    }
+    perspectiveBox.textContent = persMatrix[perspectiveArray[1] - 1][perspectiveArray[0] - 1]
+}
+
+//Phase 5: Extension
+function phase5() {
+    let guide = document.getElementById("guideText");
+    guide.textContent = `The Extension defines what part of the subject is focus.`
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `<form>
+        <table>
+            <tr>
+                <td><input type="radio" name="ext" id="ext0" value="ext0"></td>
+                <th><label for="ext0">Deliminative</label></th>
+                <td>The subject is being considered in its entirety, as a fully defined concept</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="ext" id="ext1" value="ext1"></td>
+                <th><label for="ext1">Proximal</label></th>
+                <td>Only an unspecified portion of the subject is being considered</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="ext" id="ext2" value="ext2"></td>
+                <th><label for="ext2">Inceptive</label></th>
+                <td>The beginning of the concept is being considered, as a definite beginning</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="ext" id="ext3" value="ext3"></td>
+                <th><label for="ext3">Attenuative</label></th>
+                <td>The end of the concept is being considered, as a definite end</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="ext" id="ext4" value="ext4"></td>
+                <th><label for="ext4">Graduative</label></th>
+                <td>The beginning of the concept is being considered, as a gradual beginning</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="ext" id="ext5" value="ext5"></td>
+                <th><label for="ext5">Depletive</label></th>
+                <td>The end of the concept is being concerned, as a gradual end</td>
+            </tr>            
+        </table>
+        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        </form>`;
+    let ext = document.getElementsByName("ext");
+    for (let i = 0; i < 6; i++) {
+        ext[i].addEventListener('click', function() {
+            extModifyer(i);
+        });
+    }
+    let next_step = document.getElementById("nextStep");
+    next_step.addEventListener('click', phase6);
     //#####TODO##### Insert at the end a check that if the entire slot 6 is taken, it gets "l"
+    //if affiliation is only one in box 6, then it changes
+    //same with perspective, extension, essence
+}
+
+function extModifyer(i){
+    let extBox = document.getElementById("bb6.3");
+    let extV = ["", "t", "k", "p", "g", "b"];
+    extBox.textContent = extV[i];
 }
