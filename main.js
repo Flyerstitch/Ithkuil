@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', function(){
-    let nav1 = document.getElementById("nav1");
+    /*let nav1 = document.getElementById("nav1");
     let nav2 = document.getElementById("nav2");
     let nav3 = document.getElementById("nav3");
     let nav4 = document.getElementById("nav4");
@@ -13,14 +13,16 @@ document.addEventListener('DOMContentLoaded', function(){
     nav3.addEventListener("click", phase3);
     nav4.addEventListener("click", phase4);
     nav5.addEventListener("click", phase5);
-    /*nav6.addEventListener("click", phase6);
+    nav6.addEventListener("click", phase6);
     nav7.addEventListener("click", phase7);
     nav8.addEventListener("click", phase8);
     nav9.addEventListener("click", phase9);*/
     //phase1();
     //#####TESTING ONLY##### replacing default phase1() with whichever phase is being worked on
-    phase4();
+    phase1();
 });
+
+//Still needs to be dealth with: 1.2, 2.2, 3.6.1
 
 //Phase 1: The root and stem, also specification
 function phase1() {
@@ -112,7 +114,7 @@ function stemModifyer(i){
     //stemBox.textContent = stems[i].value;
     //let root = document.getElementById("builderBox3").value;
     let stemV = ["o", "a", "e", "u"]
-    stemBox.textContent = /*stemBox.textContent + */stemV[i];
+    stemBox.textContent = stemV[i];
 }
 
 function specModifyer(i){
@@ -124,7 +126,7 @@ function specModifyer(i){
     specBox.textContent = /*stemBox.textContent + */specV[i];
 }
 
-//The following, until phase6, are all page 3
+//The following, until phase _, are all page 3
 //Phase 2: Configuration, made up of plexity, separability, and similarity 
 function phase2() {
     let guide = document.getElementById("guideText");
@@ -235,8 +237,11 @@ function configModifyer(config){
     }
     if (config[0] == 1) {
         for (let i = 0; i < 3; i++) {
+            separability[i].checked = false;
+            similarity[i].checked = false;
             separability[i].setAttribute("disabled", true);
             similarity[i].setAttribute("disabled", true);
+            
         }
         return;
     }
@@ -371,7 +376,7 @@ function perspectiveModifyer(perspectiveArray){
     if (perspectiveArray[0] == 0 || perspectiveArray[1] == 0) {
         return;
     }
-    perspectiveBox.textContent = persMatrix[perspectiveArray[1] - 1][perspectiveArray[0] - 1]
+    perspectiveBox.textContent = persMatrix[perspectiveArray[1] - 1][perspectiveArray[0] - 1];
 }
 
 //Phase 5: Extension
@@ -421,14 +426,132 @@ function phase5() {
         });
     }
     let next_step = document.getElementById("nextStep");
-    next_step.addEventListener('click', phase6);
-    //#####TODO##### Insert at the end a check that if the entire slot 6 is taken, it gets "l"
-    //if affiliation is only one in box 6, then it changes
-    //same with perspective, extension, essence
+    next_step.addEventListener('click', function () {
+        box6Cleanup();
+        phase6();
+    });
 }
 
 function extModifyer(i){
     let extBox = document.getElementById("bb6.3");
     let extV = ["", "t", "k", "p", "g", "b"];
+    let extV2 = ["", "d", "g", "b", "gz", "bz"];
+    let configBox = document.getElementById("bb6.2");
+    if (configBox.textContent == "") {
+        extBox.textContent = extV2[i];
+        return;
+    }
+    let perspectiveBox = document.getElementById("bb6.4");
+    if (perspectiveBox.textContent == "m" && (extV[i] == "t" || extV[i] == "k" || extV[i] == "p")) {
+        perspectiveBox.textContent = "h";
+    }
+    if (perspectiveBox.textContent == "n" && (extV[i] == "t" || extV[i] == "k" || extV[i] == "p")) {
+        perspectiveBox.textContent = "ç";
+    }
     extBox.textContent = extV[i];
+}
+
+function box6Cleanup() {
+    let configBox = document.getElementById("bb6.2");
+    let affilBox = document.getElementById("bb6.1");
+    let persBox = document.getElementById("bb6.4");
+    let extBox = document.getElementById("bb6.3");
+    if (configBox.textContent == "" && affilBox.textContent == "" && persBox.textContent == "" && extBox.textContent == "") {
+        persBox.textContent = "l";
+        return;
+    }
+    if (configBox.textContent == "" && persBox.textContent == "" && extBox.textContent == "") {
+        if (affilBox.textContent == "l") {
+            affilBox.textContent = "nļ";
+        }
+        else if (affilBox.textContent == "r") {
+            affilBox.textContent = "rļ";
+        }
+        else if (affilBox.textContent == "ř") {
+            affilBox.textContent = "ň";
+        }
+        return;
+    }
+    if (configBox.textContent == "" && affilBox.textContent == "" && extBox.textContent == "") {
+        if (affilBox.textContent == "l") {
+            affilBox.textContent = "tļ";
+        }
+        else if (affilBox.textContent == "w") {
+            affilBox.textContent = "v";
+        }
+        else if (affilBox.textContent == "y") {
+            affilBox.textContent = "j";
+        }
+        return;
+    }
+}
+
+//Phase 6: Version
+function phase6() {
+    let guide = document.getElementById("guideText");
+    guide.textContent = `The Version refers to whether the subject is goal-oriented or not.`
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `<form>
+        <table>
+            <tr>
+                <td><input type="radio" name="vers" id="vers0" value="vers0"></td>
+                <th><label for="vers0">Processual</label></th>
+                <td>The subject is an end to itself</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="vers" id="vers1" value="vers1"></td>
+                <th><label for="vers1">Completive</label></th>
+                <td>The subject is intended to achieve a result</td>
+            </tr>
+        </table>
+        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        </form>`;
+    let vers = document.getElementsByName("vers");
+    for (let i = 0; i < 2; i++) {
+        vers[i].addEventListener('click', function() {
+            versModifyer(i);
+        });
+    }
+    let next_step = document.getElementById("nextStep");
+    next_step.addEventListener('click', function () {
+        box6Cleanup();
+        phase6();
+    });
+}
+
+function versModifyer(i){
+    let versBox = document.getElementById("builderBox2");
+    if (i == 1) {
+        switch (versBox) {
+            case "o":
+                versBox.textContent = "ö";
+                break;
+            case "a":
+                versBox.textContent = "ä";
+                break;
+            case "e":
+                versBox.textContent = "i";
+                break;
+            case "u":
+                versBox.textContent = "ü";
+                break;
+        }
+        return;
+    }
+    if (i == 0) {
+        switch (versBox) {
+            case "ö":
+                versBox.textContent = "o";
+                break;
+            case "ä":
+                versBox.textContent = "a";
+                break;
+            case "i":
+                versBox.textContent = "e";
+                break;
+            case "ü":
+                versBox.textContent = "u";
+                break;
+        }
+    }
 }
