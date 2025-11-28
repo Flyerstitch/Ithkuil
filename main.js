@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', function(){
     phase8();
 });
 
-//Still needs to be dealth with: 1.2, 2.2, 3.6.1, 3.10, 4.2.11-4.2.12
+//Still needs to be dealth with: 1.2, 2.2, 3.6.1, 3.10, 4.2.11-4.2.12, cases change where box8 has y or w, 4.7.7
 
 //Phase 1: The root and stem, also specification
 function phase1() {
@@ -663,7 +663,7 @@ function phase8() {
                 <tr>
                     <td><input type="radio" name="case" id="case0" value="case0"></td>
                     <th><label for="case0">Thematic</label></th>
-                    <td>A particpant that does not undergo any change of state</td>
+                    <td>A participant that does not undergo any change of state</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case1" value="case1"></td>
@@ -706,319 +706,319 @@ function phase8() {
                     <td>A party that causes a change of state to itself</td>
                 </tr>
             </table>
-        <p>Apositive</p>
+        <p>Apositive cases designate a state of possession, and classify the status of this possession.</p>
             <table>
                 <tr>
                     <td><input type="radio" name="case" id="case9" value="case9"></td>
-                    <th><label for="case9"></label></th>
-                    <td></td>
+                    <th><label for="case9">Possessive</label></th>
+                    <td>The subject currently has possession of another noun, which can be terminated</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case10" value="case10"></td>
-                    <th><label for="case10"></label></th>
-                    <td></td>
+                    <th><label for="case10">Proprietive</label></th>
+                    <td>The subject is the owner of another noun</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case11" value="case11"></td>
-                    <th><label for="case11"></label></th>
-                    <td></td>
+                    <th><label for="case11">Genitive</label></th>
+                    <td>The subject has interminable possession or association with another noun</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case12" value="case12"></td>
-                    <th><label for="case12"></label></th>
-                    <td></td>
+                    <th><label for="case12">Attributive</label></th>
+                    <td>The subject is the experiencer of an effect</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case13" value="case13"></td>
-                    <th><label for="case13"></label></th>
-                    <td></td>
+                    <th><label for="case13">Productive</label></th>
+                    <td>The subject is the creator of another noun</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case14" value="case14"></td>
-                    <th><label for="case14"></label></th>
-                    <td></td>
+                    <th><label for="case14">Interpretative</label></th>
+                    <td>The subject is a filter through which another noun is subjectively interpreted</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case15" value="case15"></td>
-                    <th><label for="case15"></label></th>
-                    <td></td>
+                    <th><label for="case15">Originative</label></th>
+                    <td>The subject is the source of another noun</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case16" value="case16"></td>
-                    <th><label for="case16"></label></th>
-                    <td></td>
+                    <th><label for="case16">Interdependent</label></th>
+                    <td>The subject is in a mutually dependant relationship with another noun</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case17" value="case17"></td>
-                    <th><label for="case17"></label></th>
-                    <td></td>
+                    <th><label for="case17">Partitive</label></th>
+                    <td>The subject is quantified within another noun</td>
                 </tr>
             </table>
-        <p>Associative</p>
+        <p>Associative cases designate nouns that desribe other nouns.</p>
             <table>
                 <tr>
                     <td><input type="radio" name="case" id="case18" value="case18"></td>
-                    <th><label for="case18"></label></th>
-                    <td></td>
+                    <th><label for="case18">Applicative</label></th>
+                    <td>The subject is the intended use of another noun</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case19" value="case19"></td>
-                    <th><label for="case19"></label></th>
-                    <td></td>
+                    <th><label for="case19">Purposive</label></th>
+                    <td>The subject is the general use of another noun</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case20" value="case20"></td>
-                    <th><label for="case20"></label></th>
-                    <td></td>
+                    <th><label for="case20">Transmissive</label></th>
+                    <td>The subject for whom another noun is intended to be the benefit or detriment</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case21" value="case21"></td>
-                    <th><label for="case21"></label></th>
-                    <td></td>
+                    <th><label for="case21">Deferential</label></th>
+                    <td>The subject for whom something is done in deference towards</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case22" value="case22"></td>
-                    <th><label for="case22"></label></th>
-                    <td></td>
+                    <th><label for="case22">Contrastive</label></th>
+                    <td>The subject is the expected subject to be used in the described scene, but is replaced by another noun</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case23" value="case23"></td>
-                    <th><label for="case23"></label></th>
-                    <td></td>
+                    <th><label for="case23">Transpositive</label></th>
+                    <td>Something is done by another noun in place of the subject doing it</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case24" value="case24"></td>
-                    <th><label for="case24"></label></th>
-                    <td></td>
+                    <th><label for="case24">Commutative</label></th>
+                    <td>The subject is recieved in exchange for something else</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case25" value="case25"></td>
-                    <th><label for="case25"></label></th>
-                    <td></td>
+                    <th><label for="case25">Comparitive</label></th>
+                    <td>The subject acts in a certain way that is different than other nouns</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case26" value="case26"></td>
-                    <th><label for="case26"></label></th>
-                    <td></td>
+                    <th><label for="case26">Considerative</label></th>
+                    <td>The subject is attributed a given view</td>
                 </tr>
             </table>
-        <p>Adverbial</p>
+        <p>Adverbial cases mark nouns that act as adverbs to other words.</p>
             <table>
                 <tr>
                     <td><input type="radio" name="case" id="case27" value="case27"></td>
-                    <th><label for="case27"></label></th>
-                    <td></td>
+                    <th><label for="case27">Functive</label></th>
+                    <td>The subject characterizes the manner in which an action is performed</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case28" value="case28"></td>
-                    <th><label for="case28"></label></th>
-                    <td></td>
+                    <th><label for="case28">Transformative</label></th>
+                    <td>The subject is the end state of another object after a process</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case29" value="case29"></td>
-                    <th><label for="case29"></label></th>
-                    <td></td>
+                    <th><label for="case29">Classificative</label></th>
+                    <td>The subject is a manner in which arranging is peformed</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case30" value="case30"></td>
-                    <th><label for="case30"></label></th>
-                    <td></td>
+                    <th><label for="case30">Resultative</label></th>
+                    <td>The subject is the result of a prior state or action</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case31" value="case31"></td>
-                    <th><label for="case31"></label></th>
-                    <td></td>
+                    <th><label for="case31">Consumptive</label></th>
+                    <td>The subject is a consumed resource used in an action</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case32" value="case32"></td>
-                    <th><label for="case32"></label></th>
-                    <td></td>
+                    <th><label for="case32">Concessive</label></th>
+                    <td>An action happened despite the existence of this subject</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case33" value="case33"></td>
-                    <th><label for="case33"></label></th>
-                    <td></td>
+                    <th><label for="case33">Aversive</label></th>
+                    <td>An action happened to avoid the subject</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case34" value="case34"></td>
-                    <th><label for="case34"></label></th>
-                    <td></td>
+                    <th><label for="case34">Conversive</label></th>
+                    <td>The subject is the exception to a statement</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case35" value="case35"></td>
-                    <th><label for="case35"></label></th>
-                    <td></td>
+                    <th><label for="case35">Situative</label></th>
+                    <td>The subject is a contextual cause for a given state</td>
                 </tr>
             </table>
-        <p>Relational</p>
+        <p>Relational cases demonstrate a reltionship to other words.</p>
             <table>
                 <tr>
                     <td><input type="radio" name="case" id="case36" value="case36"></td>
-                    <th><label for="case36"></label></th>
-                    <td></td>
+                    <th><label for="case36">Pertinential</label></th>
+                    <td>A given word concerns the subject</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case37" value="case37></td>
-                    <th><label for="case37"></label></th>
-                    <td></td>
+                    <th><label for="case37">Descriptive</label></th>
+                    <td>The subject characterizes another word</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case38" value="case38"></td>
+                    <td><input type="radio" name="case" id="case38" value="case38">Correlative</td>
                     <th><label for="case38"></label></th>
-                    <td></td>
+                    <td>The subject correlates with another word</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case39" value="case39"></td>
-                    <th><label for="case39"></label></th>
-                    <td></td>
+                    <th><label for="case39">Compositive</label></th>
+                    <td>Another word is composed of the subject</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case40" value="case40"></td>
-                    <th><label for="case40"></label></th>
-                    <td></td>
+                    <th><label for="case40">Comitative</label></th>
+                    <td>The subject accompanies another word</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case41" value="case41"></td>
-                    <th><label for="case41"></label></th>
-                    <td></td>
+                    <th><label for="case41">Utilitative</label></th>
+                    <td>The subject is being used by another word</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case42" value="case42"></td>
-                    <th><label for="case42"></label></th>
-                    <td></td>
+                    <th><label for="case42">Predicative</label></th>
+                    <td>Another word depends upon the subject</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case43" value="case43"></td>
-                    <th><label for="case43"></label></th>
-                    <td></td>
+                    <th><label for="case43">Relative</label></th>
+                    <td>The subject is relative to another word</td>
                 </tr>
             </table>
-        <p>Affinitive</p>
+        <p>Affinitive cases act as miscillaneous descriptors.</p>
             <table>
                 <tr>
                     <td><input type="radio" name="case" id="case44" value="case44"></td>
-                    <th><label for="case44"></label></th>
-                    <td></td>
+                    <th><label for="case44">Activative</label></th>
+                    <td>The subject experiences a state of want</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case45" value="case45"></td>
-                    <th><label for="case45"></label></th>
-                    <td></td>
+                    <th><label for="case45">Assimilative</label></th>
+                    <td>The subject is compared to something which it is not</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case46" value="case46"></td>
-                    <th><label for="case46"></label></th>
-                    <td></td>
+                    <th><label for="case46">Essive</label></th>
+                    <td>The subject is compared to something which it is</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case47" value="case47"></td>
-                    <th><label for="case47"></label></th>
-                    <td></td>
+                    <th><label for="case47">Terminative</label></th>
+                    <td>The subject is the goal of an action</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case48" value="case48"></td>
-                    <th><label for="case48"></label></th>
-                    <td></td>
+                    <th><label for="case48">Selective</label></th>
+                    <td>The subject is a characteristic by which an action repeats</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case49" value="case49"></td>
-                    <th><label for="case49"></label></th>
-                    <td></td>
+                    <th><label for="case49">Conformative</label></th>
+                    <td>An action is done in conformance with the subject</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case50" value="case50"></td>
-                    <th><label for="case50"></label></th>
-                    <td></td>
+                    <th><label for="case50">Dependent</label></th>
+                    <td>An event will only occur if the the subject occurs</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case51" value="case51"></td>
-                    <th><label for="case51"></label></th>
-                    <td></td>
+                    <th><label for="case51">Vocative</label></th>
+                    <td>The subject is being addressed</td>
                 </tr>
             </table>
-        <p>Spatio-Temporal — Group 1</p>
+        <p>Spatio-Temporal cases of the first group refer to positions in space, although they can be used metaphorically in temporal senses.</p>
             <table>
                 <tr>
                     <td><input type="radio" name="case" id="case52" value="case52"></td>
-                    <th><label for="case52"></label></th>
-                    <td></td>
+                    <th><label for="case52">Locative</label></th>
+                    <td>Something is situated or occurs in the subject</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case53" value="case53"></td>
-                    <th><label for="case53"></label></th>
-                    <td></td>
+                    <th><label for="case53">Attendant</label></th>
+                    <td>Something happens in the presence of the subject</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case54" value="case54"></td>
-                    <th><label for="case54"></label></th>
-                    <td></td>
+                    <th><label for="case54">Allative</label></th>
+                    <td>The subject is the target towards which an action is occuring</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case55" value="case55"></td>
-                    <th><label for="case55"></label></th>
-                    <td></td>
+                    <th><label for="case55">Ablative</label></th>
+                    <td>The subject is the origin from which an action is receding</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case56" value="case56"></td>
-                    <th><label for="case56"></label></th>
-                    <td></td>
+                    <th><label for="case56">Orientative</label></th>
+                    <td>The subject is the face towards which an action occurs</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case57" value="case57"></td>
-                    <th><label for="case57"></label></th>
-                    <td></td>
+                    <th><label for="case57">Interrelative</label></th>
+                    <td>Something happens in a location defined through spatial relation to the subject</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case58" value="case58"></td>
-                    <th><label for="case58"></label></th>
-                    <td></td>
+                    <th><label for="case58">Intrative</label></th>
+                    <td>The subject is the boundary to an action</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case59" value="case59"></td>
-                    <th><label for="case59"></label></th>
-                    <td></td>
+                    <th><label for="case59">Navigative</label></th>
+                    <td>An action occurs along the subject</td>
                 </tr>
             </table>
-        <p>Spatio-Temporal — Group 2</p>
+        <p>Spatio-Temporal cases of the second group refer to positions in time, although they can be used metaphorically in spatial senses.</p>
             <table>
                 <tr>
                     <td><input type="radio" name="case" id="case60" value="case60"></td>
-                    <th><label for="case60"></label></th>
-                    <td></td>
+                    <th><label for="case60">Concursive</label></th>
+                    <td>The subject is the period of time during which an action occurs</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case61" value="case61"></td>
-                    <th><label for="case61"></label></th>
-                    <td></td>
+                    <th><label for="case61">Assessive</label></th>
+                    <td>The subject is an increment of time or space per which an action occurs</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case62" value="case62"></td>
-                    <th><label for="case62"></label></th>
-                    <td></td>
+                    <th><label for="case62">Periodic</label></th>
+                    <td>The subject is a time frame in which an event occurs</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case63" value="case63"></td>
-                    <th><label for="case63"></label></th>
+                    <th><label for="case63">Prolapsive</label></th>
                     <td></td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case64" value="case64"></td>
-                    <th><label for="case64"></label></th>
+                    <th><label for="case64">Precursive</label></th>
                     <td></td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case65" value="case65"></td>
-                    <th><label for="case65"></label></th>
+                    <th><label for="case65">Postcursive</label></th>
                     <td></td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case66" value="case66"></td>
-                    <th><label for="case66"></label></th>
+                    <th><label for="case66">Elapsive</label></th>
                     <td></td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case67" value="case67"></td>
-                    <th><label for="case67"></label></th>
+                    <th><label for="case67">Prolimitive</label></th>
                     <td></td>
                 </tr>
             </table>
@@ -1038,7 +1038,13 @@ function caseModifyer(i){
     let caseBox = document.getElementById("bb9");
     let caseV = [
         "a", "ä", "e", "i", "ëi", "ö", "o", "ü", "u",
-        ""
+        "ai", "au", "ei", "eu", "ëu", "ou", "oi", "iu", "ui",
+        "ia", "ie", "io", "iö", "eë", "uö", "uo", "ue", "ua",
+        "ao", "aö", "eo", "eö", "oë", "öe", "oe", "öa", "oa"
     ];
-    caseBox.textContent = caseV[i];
+    if (i < 36) {
+        caseBox.textContent = caseV[i];
+        return;
+    }
+    //#####TODO##### modify with glottal stops: see note at top of 4.6
 }
