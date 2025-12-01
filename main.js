@@ -19,10 +19,10 @@ document.addEventListener('DOMContentLoaded', function(){
     nav9.addEventListener("click", phase9);*/
     //phase1();
     //#####TESTING ONLY##### replacing default phase1() with whichever phase is being worked on
-    phase8();
+    phase9_1e(0);
 });
 
-//Still needs to be dealth with: 1.2, 2.2, 3.6.1, 3.10, 4.2.11-4.2.12, cases change where box8 has y or w, 4.7.7
+//Still needs to be dealth with: 1.2, 2.2, 3.6.1, 3.10, 4.2.11-4.2.12, cases change where box8 has y or w, 4.7.7, 4.9.7, 4.10-11, 5.1.4, 5.2.7, 5.5.3, what happens with the first valence, alternative forms of effect and third column aspect
 
 //Phase 1: The root and stem, also specification
 function phase1() {
@@ -858,13 +858,13 @@ function phase8() {
                     <td>A given word concerns the subject</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case37" value="case37></td>
+                    <td><input type="radio" name="case" id="case37" value="case37"></td>
                     <th><label for="case37">Descriptive</label></th>
                     <td>The subject characterizes another word</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case38" value="case38">Correlative</td>
-                    <th><label for="case38"></label></th>
+                    <td><input type="radio" name="case" id="case38" value="case38"></td>
+                    <th><label for="case38">Correlative</label></th>
                     <td>The subject correlates with another word</td>
                 </tr>
                 <tr>
@@ -999,33 +999,33 @@ function phase8() {
                 <tr>
                     <td><input type="radio" name="case" id="case63" value="case63"></td>
                     <th><label for="case63">Prolapsive</label></th>
-                    <td></td>
+                    <td>An event lasts the duration of the subject</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case64" value="case64"></td>
                     <th><label for="case64">Precursive</label></th>
-                    <td></td>
+                    <td>An event occurs before the subject</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case65" value="case65"></td>
                     <th><label for="case65">Postcursive</label></th>
-                    <td></td>
+                    <td>An event occurs after the subject</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case66" value="case66"></td>
                     <th><label for="case66">Elapsive</label></th>
-                    <td></td>
+                    <td>An event is separated from the present by the duration of the subject</td>
                 </tr>
                 <tr>
                     <td><input type="radio" name="case" id="case67" value="case67"></td>
                     <th><label for="case67">Prolimitive</label></th>
-                    <td></td>
+                    <td>An event terminates by the end of the subject</td>
                 </tr>
             </table>
         <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let cases = document.getElementsByName("case");
-    for (let i = 0; i < _; i++) {
+    for (let i = 0; i < 68; i++) {
         cases[i].addEventListener('click', function() {
             caseModifyer(i);
         });
@@ -1035,16 +1035,589 @@ function phase8() {
 }
 
 function caseModifyer(i){
-    let caseBox = document.getElementById("bb9");
+    let caseBox = document.getElementById("builderBox9");
     let caseV = [
         "a", "ä", "e", "i", "ëi", "ö", "o", "ü", "u",
         "ai", "au", "ei", "eu", "ëu", "ou", "oi", "iu", "ui",
         "ia", "ie", "io", "iö", "eë", "uö", "uo", "ue", "ua",
-        "ao", "aö", "eo", "eö", "oë", "öe", "oe", "öa", "oa"
+        "ao", "aö", "eo", "eö", "oë", "öe", "oe", "öa", "oa",
+        "a'a", "ä'ä", "e'e", "i'i", "ë'i", "ö'ö", "o'o", "u'u",
+        "a'i", "a'u", "e'i", "e'u", "ë'u", "o'u", "o'i", "u'i",
+        "i'a", "i'e", "i'o", "i'ö", "e'ë", "u'ö", "u'o", "u'a",
+        "a'o", "a'ö", "e'o", "e'ö", "o'ë", "ö'e", "o'e", "o'a"
     ];
-    if (i < 36) {
-        caseBox.textContent = caseV[i];
-        return;
+    caseBox.textContent = caseV[i];
+}
+
+//Phase 9: box 8, with a choice between [Valence, Aspect, Phase, Level, or Effect], and [Mood or Case-Scope]. All are on page 5, except case-scope, which is in 4.10. They will all separate into individual functions.
+function phase9() {
+    let guide = document.getElementById("guideText");
+    guide.textContent = `Next comes a choice of what type of verb modification will go in the word. First choose between Valence, Phase, Effect, Level, and Aspect, then between Mood and Case-Scope.`
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `<form>
+        <table>
+            <tr>
+                <td><input type="radio" name="vMod" id="vMod0" value="vMod0"></td>
+                <th><label for="vMod0">Valence</label></th>
+                <td>The Valence of a word shows what level of participation is performed by other parties in the described scene</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="vMod" id="vMod1" value="vMod1"></td>
+                <th><label for="vMod1">Phase</label></th>
+                <td>The Phase of a word refers to the behavior of its duration</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="vMod" id="vMod2" value="vMod2"></td>
+                <th><label for="vMod2">Effect</label></th>
+                <td>The Effect of the word demonstrates whether the situation benefits an involved party, or is to its detriment</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="vMod" id="vMod3" value="vMod3"></td>
+                <th><label for="vMod3">Level</label></th>
+                <td>The Level of a word describes how closely it is compared to something</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="vMod" id="vMod4" value="vMod4"></td>
+                <th><label for="vMod4">Aspect</label></th>
+                <td>The Aspect of the word refers to how it related to the contextual present</td>
+            </tr>
+        </table>
+        <hr>
+        <table>
+            <tr>
+                <td><input type="radio" name="cMod" id="cMod0" value="cMod0"></td>
+                <th><label for="cMod0">Mood</label></th>
+                <td>The Mood of a word demonstrates whether the speaker is sure of the factuality of the statement, and how true presumptions to the statement are</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="cMod" id="cMod1" value="cMod1"></td>
+                <th><label for="cMod1">Case-Scope</label></th>
+                <td></td>
+            </tr>
+        </table>
+        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        </form>`;
+    let vMod = document.getElementsByName("vMod");
+    let cMod = document.getElementsByName("cMod");
+    let choice = [0, 0];
+    for (let i = 0; i < 5; i++) {
+        vMod[i].addEventListener('click', function() {
+            choice[0] = i + 1;
+        });
     }
-    //#####TODO##### modify with glottal stops: see note at top of 4.6
+    for (let i = 0; i < 2; i++) {
+        cMod[i].addEventListener('click', function() {
+            choice[1] = i + 1;
+        });
+    }
+    let next_step = document.getElementById("nextStep");
+    next_step.addEventListener('click', function() {
+        if (!(choice[0] != 0 && choice[1] != 0)) {
+            return;
+        }
+        switch (choice[0] - 1) {
+            case 0:
+                phase9_1a(choice[1] - 1);
+                break;
+            case 1:
+                phase9_1b(choice[1] - 1);
+                break;
+            case 2:
+                phase9_1c(choice[1] - 1);
+                break;
+            case 3:
+                phase9_1d(choice[1] - 1);
+                break;
+            case 4:
+                phase9_1e(choice[1] - 1);
+                break;
+        }
+    });
+}
+
+//Phase 9: 1a: Valence
+function phase9_1a(choice) {
+    let guide = document.getElementById("guideText");
+    guide.textContent = `The Valence of a word shows what level of participation is performed by other parties in the described scene.`
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `<form>
+        <table>
+            <tr>
+                <td><input type="radio" name="valence" id="valence0" value="valence0"></td>
+                <th><label for="valence0">Monoactive</label></th>
+                <td>No other parties are participating</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence1" value="valence01"></td>
+                <th><label for="valence1">Parallel</label></th>
+                <td>A second party is doing the same action as the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence2" value="valence2"></td>
+                <th><label for="valence2">Corollary</label></th>
+                <td>A second party is doing a different action at the same time as the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence3" value="valence3"></td>
+                <th><label for="valence3">Reciprocal</label></th>
+                <td>The parties are doing an action together</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence4" value="valence4"></td>
+                <th><label for="valence4">Complementary</label></th>
+                <td>A second party does a complimentary action to that of the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence5" value="valence5"></td>
+                <th><label for="valence5">Duplicative</label></th>
+                <td>A second party copies the action of the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence6" value="valence6"></td>
+                <th><label for="valence6">Demonstrative</label></th>
+                <td>The subject demonstrates how to perform an action to a second party</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence7" value="valence7"></td>
+                <th><label for="valence7">Contingent</label></th>
+                <td>The subject performs an action, with the intent that a second party performs a sequential next action</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence8" value="valence8"></td>
+                <th><label for="valence8">Participative</label></th>
+                <td>Both parties participated in an action together</td>
+            </tr>
+        </table>
+        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        </form>`;
+    let valence = document.getElementsByName("valence");
+    for (let i = 0; i < 9; i++) {
+        valence[i].addEventListener('click', function() {
+            valenceModifyer(i);
+        });
+    }
+    let next_step = document.getElementById("nextStep");
+    next_step.addEventListener('click', function() {
+        if (choice == 0) {
+            phase9_2a(0);
+            return;
+        }
+        phase9_2b(1);
+    });
+}
+
+function valenceModifyer(i) {
+    let valenceBox = document.getElementById("builderBox8");
+    let valenceV = ["", "ä", "e", "i", "ëi", "ö", "o", "ü", "u"];
+    valenceBox.textContent = valenceV[i];
+}
+
+//Phase 9: 1b: Phase
+function phase9_1b(choice) {
+    let guide = document.getElementById("guideText");
+    guide.textContent = `The Phase of a word refers to the behavior of its duration.`
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `<form>
+        <table>
+            <tr>
+                <td><input type="radio" name="phase" id="phase0" value="phase0"></td>
+                <th><label for="phase0">Punctual</label></th>
+                <td>There is a single instantaneous event</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="phase" id="phase1" value="phase1"></td>
+                <th><label for="phase1">Iterative</label></th>
+                <td>There are multiple iterations of an instantaneous event occurring rapidly</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="phase" id="phase2" value="phase2"></td>
+                <th><label for="phase2">Repetitive</label></th>
+                <td>There are multiple iterations of a brief event occurring rapidly</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="phase" id="phase3" value="phase3"></td>
+                <th><label for="phase3">Intermittent</label></th>
+                <td>There are multiple iterations of an instantaneous event occurring with a longer time between them </td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="phase" id="phase4" value="phase4"></td>
+                <th><label for="phase4">Recurrent</label></th>
+                <td>There are multiple iterations of a long event occurring with a long time between then </td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="phase" id="phase5" value="phase5"></td>
+                <th><label for="phase5">Frequentative</label></th>
+                <td>There are multiple iterations of an instantaneous event occurring rapidly, with longer pauses between sets of iterations </td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="phase" id="phase6" value="phase6"></td>
+                <th><label for="phase6">Fragmentative</label></th>
+                <td>There are multiple iterations of an instantaneous event occurring rapidly, with longer pauses between the sets of iterations of randomly differing lengths </td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="phase" id="phase7" value="phase7"></td>
+                <th><label for="phase7">Vacilltative</label></th>
+                <td>There are multiple iterations of a long event occurring rapidly, with longer pauses between the sets of iterations of randomly differing lengths </td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="phase" id="phase8" value="phase8"></td>
+                <th><label for="phase8">Fluctuative</label></th>
+                <td>There are multiple iterations of both long and instantaneous versions of the event, with both short and long pauses between them, in random sequence</td>
+            </tr>
+        </table>
+        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        </form>`;
+    let phase = document.getElementsByName("phase");
+    for (let i = 0; i < 9; i++) {
+        phase[i].addEventListener('click', function() {
+            phaseModifyer(i);
+        });
+    }
+    let next_step = document.getElementById("nextStep");
+    next_step.addEventListener('click', function() {
+        if (choice == 0) {
+            phase9_2a(0);
+            return;
+        }
+        phase9_2b(1);
+    });
+}
+
+function phaseModifyer(i) {
+    let phaseBox = document.getElementById("builderBox8");
+    let phaseV = ["ai", "au", "ei", "eu", "ëu", "ou", "oi", "iu", "ui"];
+    phaseBox.textContent = phaseV[i];
+}
+
+//Phase 9: 1c: Effect
+function phase9_1c(choice) {
+    let guide = document.getElementById("guideText");
+    guide.textContent = `The Effect of the word demonstrates whether the situation benefits an involved party, or is to its detriment.`
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `<form>
+        <table>
+            <tr>
+                <td><input type="radio" name="effect" id="effect0" value="effect0"></td>
+                <th><label for="effect0">Beneficial to Speaker</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="effect" id="effect1" value="effect1"></td>
+                <th><label for="effect1">Beneficial to Addressee</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="effect" id="effect2" value="effect2"></td>
+                <th><label for="effect2">Beneficial to Third Party</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="effect" id="effect3" value="effect3"></td>
+                <th><label for="effect3">Beneficial to Self</label></th>
+                <td>Beneficial to the word itself</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="effect" id="effect4" value="effect4"></td>
+                <th><label for="effect4">Unknown Benefit</label></th>
+                <td>The beneficial status is unknown or irrelevant</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="effect" id="effect5" value="effect5"></td>
+                <th><label for="effect5">Detrimental to Self</label></th>
+                <td>Detrimental to the word itself</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="effect" id="effect6" value="effect6"></td>
+                <th><label for="effect6">Detrimental to Third Party</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="effect" id="effect7" value="effect7"></td>
+                <th><label for="effect7">Detrimental to Addressee</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="effect" id="effect8" value="effect8"></td>
+                <th><label for="effect8">Detrimental to Speaker</label></th>
+                <td></td>
+            </tr>
+        </table>
+        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        </form>`;
+    let effect = document.getElementsByName("effect");
+    for (let i = 0; i < 9; i++) {
+        effect[i].addEventListener('click', function() {
+            effectModifyer(i);
+        });
+    }
+    let next_step = document.getElementById("nextStep");
+    next_step.addEventListener('click', function() {
+        if (choice == 0) {
+            phase9_2a(0);
+            return;
+        }
+        phase9_2b(1);
+    });
+}
+
+function effectModifyer(i) {
+    let effectBox = document.getElementById("builderBox8");
+    let effectV = ["ia", "ie", "io", "iö", "eë", "uö", "uo", "ue", "ua"];
+    effectBox.textContent = effectV[i];
+}
+
+//Phase 9: 1d: Level
+function phase9_1d(choice) {
+    let guide = document.getElementById("guideText");
+    guide.textContent = `The Level of a word describes how closely it is compared to something.`
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `<form>
+        <table>
+            <tr>
+                <td><input type="radio" name="level" id="level0" value="level0"></td>
+                <th><label for="level0">Minimal</label></th>
+                <td>The comparison is minimally possible for the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="level" id="level1" value="level1"></td>
+                <th><label for="level1">Subequative</label></th>
+                <td>The standard of the comparison is less than or up to achievable for the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="level" id="level2" value="level2"></td>
+                <th><label for="level2">Inferior</label></th>
+                <td>The comparison of the subject is the lowest ever recorded for the standard</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="level" id="level3" value="level3"></td>
+                <th><label for="level3">Deficient</label></th>
+                <td>The comparison of the subject is below the standard</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="level" id="level4" value="level4"></td>
+                <th><label for="level4">Equative</label></th>
+                <td>The comparison is at the standard for the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="level" id="level5" value="level5"></td>
+                <th><label for="level5">Surpassive</label></th>
+                <td>The comparison of the subject is above the standard</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="level" id="level6" value="level6"></td>
+                <th><label for="level6">Superlative</label></th>
+                <td>The comparison of the subject is the highest ever recorded for the standard</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="level" id="level7" value="level7"></td>
+                <th><label for="level7">Superequative</label></th>
+                <td>The comparison of the subject can be at or above the standard</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="level" id="level8" value="level8"></td>
+                <th><label for="level8">Maximal</label></th>
+                <td>The comparison is maximally possible for the subject</td>
+            </tr>
+        </table>
+        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        </form>`;
+    let level = document.getElementsByName("level");
+    for (let i = 0; i < 9; i++) {
+        level[i].addEventListener('click', function() {
+            levelModifyer(i);
+        });
+    }
+    let next_step = document.getElementById("nextStep");
+    next_step.addEventListener('click', function() {
+        if (choice == 0) {
+            phase9_2a(0);
+            return;
+        }
+        phase9_2b(1);
+    });
+}
+
+function levelModifyer(i) {
+    let levelBox = document.getElementById("builderBox8");
+    let levelV = ["ao", "aö", "eo", "eö", "oë", "öe", "oe", "öa", "oa"];
+    levelBox.textContent = levelV[i];
+}
+
+//Phase 9: 1e: Aspect
+function phase9_1e(choice) {
+    let guide = document.getElementById("guideText");
+    guide.textContent = ``
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `<form>
+        <table>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect0" value="aspect0"></td>
+                <th><label for="aspect0"></label></th>
+                <td></td>
+            </tr>
+        </table>
+        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        </form>`;
+    let aspect = document.getElementsByName("aspect");
+    for (let i = 0; i < 9; i++) {
+        aspect[i].addEventListener('click', function() {
+            aspectModifyer(i);
+        });
+    }
+    let next_step = document.getElementById("nextStep");
+    next_step.addEventListener('click', function() {
+        if (choice == 0) {
+            phase9_2a(0);
+            return;
+        }
+        phase9_2b(1);
+    });
+}
+
+function aspectModifyer(i) {
+    let aspectBox = document.getElementById("builderBox8");
+    let aspectV = [];
+    aspectBox.textContent = aspectV[i];
+}
+
+//Phase 9: 2a: Mood
+function phase9_2a(choice) {
+    let guide = document.getElementById("guideText");
+    guide.textContent = `The Valence of a word shows what level of participation is performed by other parties in the described scene.`
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `<form>
+        <table>
+            <tr>
+                <td><input type="radio" name="valence" id="valence0" value="valence0"></td>
+                <th><label for="valence0">Monoactive</label></th>
+                <td>No other parties are participating</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence1" value="valence01"></td>
+                <th><label for="valence1">Parallel</label></th>
+                <td>A second party is doing the same action as the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence2" value="valence2"></td>
+                <th><label for="valence2">Corollary</label></th>
+                <td>A second party is doing a different action at the same time as the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence3" value="valence3"></td>
+                <th><label for="valence3">Reciprocal</label></th>
+                <td>The parties are doing an action together</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence4" value="valence4"></td>
+                <th><label for="valence4">Complementary</label></th>
+                <td>A second party does a complimentary action to that of the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence5" value="valence5"></td>
+                <th><label for="valence5">Duplicative</label></th>
+                <td>A second party copies the action of the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence6" value="valence6"></td>
+                <th><label for="valence6">Demonstrative</label></th>
+                <td>The subject demonstrates how to perform an action to a second party</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence7" value="valence7"></td>
+                <th><label for="valence7">Contingent</label></th>
+                <td>The subject performs an action, with the intent that a second party performs a sequential next action</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence8" value="valence8"></td>
+                <th><label for="valence8">Participative</label></th>
+                <td>Both parties participated in an action together</td>
+            </tr>
+        </table>
+        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        </form>`;
+    let valence = document.getElementsByName("valence");
+    for (let i = 0; i < 9; i++) {
+        valence[i].addEventListener('click', function() {
+            valenceModifyer(i);
+        });
+    }
+    let next_step = document.getElementById("nextStep");
+    next_step.addEventListener('click', function() {
+        if (choice == 0) {
+            phase9_2a(0);
+            return;
+        }
+        phase9_2b(1);
+    });
+}
+
+//Phase 9: 2b: Case-Scope
+function phase9_2b(choice) {
+    let guide = document.getElementById("guideText");
+    guide.textContent = `The Valence of a word shows what level of participation is performed by other parties in the described scene.`
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `<form>
+        <table>
+            <tr>
+                <td><input type="radio" name="valence" id="valence0" value="valence0"></td>
+                <th><label for="valence0">Monoactive</label></th>
+                <td>No other parties are participating</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence1" value="valence01"></td>
+                <th><label for="valence1">Parallel</label></th>
+                <td>A second party is doing the same action as the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence2" value="valence2"></td>
+                <th><label for="valence2">Corollary</label></th>
+                <td>A second party is doing a different action at the same time as the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence3" value="valence3"></td>
+                <th><label for="valence3">Reciprocal</label></th>
+                <td>The parties are doing an action together</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence4" value="valence4"></td>
+                <th><label for="valence4">Complementary</label></th>
+                <td>A second party does a complimentary action to that of the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence5" value="valence5"></td>
+                <th><label for="valence5">Duplicative</label></th>
+                <td>A second party copies the action of the subject</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence6" value="valence6"></td>
+                <th><label for="valence6">Demonstrative</label></th>
+                <td>The subject demonstrates how to perform an action to a second party</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence7" value="valence7"></td>
+                <th><label for="valence7">Contingent</label></th>
+                <td>The subject performs an action, with the intent that a second party performs a sequential next action</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="valence" id="valence8" value="valence8"></td>
+                <th><label for="valence8">Participative</label></th>
+                <td>Both parties participated in an action together</td>
+            </tr>
+        </table>
+        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        </form>`;
+    let valence = document.getElementsByName("valence");
+    for (let i = 0; i < 9; i++) {
+        valence[i].addEventListener('click', function() {
+            valenceModifyer(i);
+        });
+    }
+    let next_step = document.getElementById("nextStep");
+    next_step.addEventListener('click', function() {
+        if (choice == 0) {
+            phase9_2a(0);
+            return;
+        }
+        phase9_2b(1);
+    });
 }
