@@ -19,10 +19,10 @@ document.addEventListener('DOMContentLoaded', function(){
     nav9.addEventListener("click", phase9);*/
     //phase1();
     //#####TESTING ONLY##### replacing default phase1() with whichever phase is being worked on
-    phase9_1e(0);
+    phase8_2();
 });
 
-//Still needs to be dealth with: 1.2, 2.2, 3.6.1, 3.10, 4.2.11-4.2.12, cases change where box8 has y or w, 4.7.7, 4.9.7, 4.10-11, 5.1.4, 5.2.7, 5.5.3, what happens with the first valence, alternative forms of effect and third column aspect
+//Still needs to be dealth with: 1.2, 2.2, 3.6.1, 3.10, 4.2.11-4.2.12, cases change where box8 has y or w, 4.7.7, 4.9.7, 4.11, 5.1.4, 5.2.7, 5.5.3, what happens with the first valence, alternative forms of effect and third column aspect, when does mood become y instead of w, 5.7.2, 5.8, format
 
 //Phase 1: The root and stem, also specification
 function phase1() {
@@ -652,8 +652,56 @@ function functModifyer(tracker){
     functBox.textContent = functMatrix[tracker[0] - 1][tracker[1] - 1][tracker[2] - 1];
 }
 
-//Phase 8: Case, which takes up the entirety of page 4
+//Phase 8: the choice between case, illocution (validation is only on the first illocution), and format
 function phase8() {
+    let guide = document.getElementById("guideText");
+    guide.textContent = `Now, you need to choose whether your word will use case, illocution, or format.`
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `<form>
+        <table>
+            <tr>
+                <td><input type="radio" name="choice" id="choice0" value="choice0"></td>
+                <th><label for="choice0">Case</label></th>
+                <td>The Case refers to what roles nouns take in the scene described by your word</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="choice" id="choice1" value="choice1"></td>
+                <th><label for="choice1">Illocution</label></th>
+                <td>The Illocution refers to the purpose of the statement being made</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="choice" id="choice2" value="choice2"></td>
+                <th><label for="choice2">Format</label></th>
+                <td></td>
+            </tr>
+        </table>
+        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        </form>`;
+    let choice = document.getElementsByName("choice");
+    let chooser = 0;
+    for (let i = 0; i < 3; i++) {
+        choice[i].addEventListener('click', function() {
+            chooser = i + 1;
+        });
+    }
+    let next_step = document.getElementById("nextStep");
+    next_step.addEventListener('click', function() {
+        switch (chooser) {
+            case 1:
+                phase8_1();
+                break;
+            case 2:
+                phase8_2();
+                break;
+            case 3:
+                //#####TODO#####
+                break;
+        }
+    });
+}
+
+//Phase 8_1: Case, which takes up the entirety of page 4
+function phase8_1() {
     let guide = document.getElementById("guideText");
     guide.textContent = `The Case refers to what roles nouns take in the scene described by your word. There is only one case applied to the word, but they can be grouped into certain categories:`
     let main = document.getElementById("modifyerSelection");
@@ -1031,7 +1079,9 @@ function phase8() {
         });
     }
     let next_step = document.getElementById("nextStep");
-    next_step.addEventListener('click', phase9);
+    next_step.addEventListener('click', function() {
+        phase9(1)
+    });
 }
 
 function caseModifyer(i){
@@ -1049,10 +1099,162 @@ function caseModifyer(i){
     caseBox.textContent = caseV[i];
 }
 
-//Phase 9: box 8, with a choice between [Valence, Aspect, Phase, Level, or Effect], and [Mood or Case-Scope]. All are on page 5, except case-scope, which is in 4.10. They will all separate into individual functions.
-function phase9() {
+//Phase 8_2: Illocution, which starts page 6
+function phase8_2() {
     let guide = document.getElementById("guideText");
-    guide.textContent = `Next comes a choice of what type of verb modification will go in the word. First choose between Valence, Phase, Effect, Level, and Aspect, then between Mood and Case-Scope.`
+    guide.textContent = `The Illocution of your word refers to the purpose of the statement being made.`
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `<form>
+        <table>
+            <tr>
+                <td><input type="radio" name="ill" id="ill0" value="ill0"></td>
+                <th><label for="ill0">Assertive</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="ill" id="ill1" value="ill1"></td>
+                <th><label for="ill1">Directive</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="ill" id="ill2" value="ill2"></td>
+                <th><label for="ill2">Declarative</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="ill" id="ill3" value="ill3"></td>
+                <th><label for="ill3">Interrogative</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="ill" id="ill4" value="ill4"></td>
+                <th><label for="ill4">Verificative</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="ill" id="ill5" value="ill5"></td>
+                <th><label for="ill5">Admonitive</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="ill" id="ill6" value="ill6"></td>
+                <th><label for="ill6">Potentiative</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="ill" id="ill7" value="ill7"></td>
+                <th><label for="ill7">Hortative</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="ill" id="ill8" value="ill8"></td>
+                <th><label for="ill8">Conjectural</label></th>
+                <td></td>
+            </tr>
+        </table>
+        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        </form>`;
+    let ill = document.getElementsByName("ill");
+    let validation = 0;
+    for (let i = 0; i < 9; i++) {
+        ill[i].addEventListener('click', function() {
+            illModifyer(i);
+            validation = i + 1;
+        });
+    }
+    let next_step = document.getElementById("nextStep");
+    next_step.addEventListener('click', function() {
+        if (validation == 1) {
+            phase8_2b();
+        }
+        phase9(0);
+    });
+}
+
+function illModifyer(i){
+    let illBox = document.getElementById("builderBox9");
+    let illV = ["", "ái", "áu", "éi", "éu", "óu", "ói", "íu", "úi"];
+    illBox.textContent = illV[i];
+}
+
+//Phase 8_2: Validation, which is a subset of the first Illocution
+function phase8_2b() {
+    let guide = document.getElementById("guideText");
+    guide.textContent = `The .`
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `<form>
+        <table>
+            <tr>
+                <td><input type="radio" name="val" id="val0" value="val0"></td>
+                <th><label for="val0">Observational</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="val" id="val1" value="val1"></td>
+                <th><label for="val1">Recollective</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="val" id="val2" value="val2"></td>
+                <th><label for="val2">Purportive</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="val" id="val3" value="val3"></td>
+                <th><label for="val3">Reportive</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="val" id="val4" value="val4"></td>
+                <th><label for="val4">Unspecified</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="val" id="val5" value="val5"></td>
+                <th><label for="val5">Imaginary</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="val" id="val6" value="val6"></td>
+                <th><label for="val6">Conventional</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="val" id="val7" value="val7"></td>
+                <th><label for="val7">Intuitive</label></th>
+                <td></td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="val" id="val8" value="val8"></td>
+                <th><label for="val8">Inferential</label></th>
+                <td></td>
+            </tr>
+        </table>
+        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        </form>`;
+    let val = document.getElementsByName("val");
+    for (let i = 0; i < 9; i++) {
+        val[i].addEventListener('click', function() {
+            valModifyer(i);
+        });
+    }
+    //check the situation for the first validation
+    let next_step = document.getElementById("nextStep");
+    next_step.addEventListener('click', function() {
+        phase9(0);
+    });
+}
+
+function valModifyer(i){
+    let valBox = document.getElementById("builderBox9");
+    let valV = ["á", "â", "é", "í", "êi", "ô", "ó", "û", "ú"];
+    valBox.textContent = valV[i];
+}
+
+//Phase 9: box 8, with a choice between Valence, Aspect, Phase, Level, or Effect. When case is used, case-scope is used, otherwise it's mood. All are on page 5, except case-scope, which is in 4.10. They will all separate into individual functions.
+function phase9(p2) {
+    let guide = document.getElementById("guideText");
+    guide.textContent = `Next comes a choice of what type of verb modification will go in the word.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
@@ -1082,61 +1284,42 @@ function phase9() {
                 <td>The Aspect of the word refers to how it related to the contextual present</td>
             </tr>
         </table>
-        <hr>
-        <table>
-            <tr>
-                <td><input type="radio" name="cMod" id="cMod0" value="cMod0"></td>
-                <th><label for="cMod0">Mood</label></th>
-                <td>The Mood of a word demonstrates whether the speaker is sure of the factuality of the statement, and how true presumptions to the statement are</td>
-            </tr>
-            <tr>
-                <td><input type="radio" name="cMod" id="cMod1" value="cMod1"></td>
-                <th><label for="cMod1">Case-Scope</label></th>
-                <td></td>
-            </tr>
-        </table>
         <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let vMod = document.getElementsByName("vMod");
-    let cMod = document.getElementsByName("cMod");
-    let choice = [0, 0];
+    let choice = 0;
     for (let i = 0; i < 5; i++) {
         vMod[i].addEventListener('click', function() {
-            choice[0] = i + 1;
-        });
-    }
-    for (let i = 0; i < 2; i++) {
-        cMod[i].addEventListener('click', function() {
-            choice[1] = i + 1;
+            choice = i + 1;
         });
     }
     let next_step = document.getElementById("nextStep");
     next_step.addEventListener('click', function() {
-        if (!(choice[0] != 0 && choice[1] != 0)) {
+        if (choice == 0) {
             return;
         }
-        switch (choice[0] - 1) {
+        switch (choice - 1) {
             case 0:
-                phase9_1a(choice[1] - 1);
+                phase9_1a(p2);
                 break;
             case 1:
-                phase9_1b(choice[1] - 1);
+                phase9_1b(p2);
                 break;
             case 2:
-                phase9_1c(choice[1] - 1);
+                phase9_1c(p2);
                 break;
             case 3:
-                phase9_1d(choice[1] - 1);
+                phase9_1d(p2);
                 break;
             case 4:
-                phase9_1e(choice[1] - 1);
+                phase9_1e(p2);
                 break;
         }
     });
 }
 
 //Phase 9: 1a: Valence
-function phase9_1a(choice) {
+function phase9_1a(p2) {
     let guide = document.getElementById("guideText");
     guide.textContent = `The Valence of a word shows what level of participation is performed by other parties in the described scene.`
     let main = document.getElementById("modifyerSelection");
@@ -1198,22 +1381,22 @@ function phase9_1a(choice) {
     }
     let next_step = document.getElementById("nextStep");
     next_step.addEventListener('click', function() {
-        if (choice == 0) {
+        if (p2 == 0) {
             phase9_2a(0);
             return;
         }
-        phase9_2b(1);
+        phase9_2b(0);
     });
 }
 
 function valenceModifyer(i) {
-    let valenceBox = document.getElementById("builderBox8");
+    let valenceBox = document.getElementById("bb8.1");
     let valenceV = ["", "ä", "e", "i", "ëi", "ö", "o", "ü", "u"];
     valenceBox.textContent = valenceV[i];
 }
 
 //Phase 9: 1b: Phase
-function phase9_1b(choice) {
+function phase9_1b(p2) {
     let guide = document.getElementById("guideText");
     guide.textContent = `The Phase of a word refers to the behavior of its duration.`
     let main = document.getElementById("modifyerSelection");
@@ -1275,22 +1458,22 @@ function phase9_1b(choice) {
     }
     let next_step = document.getElementById("nextStep");
     next_step.addEventListener('click', function() {
-        if (choice == 0) {
+        if (p2 == 0) {
             phase9_2a(0);
             return;
         }
-        phase9_2b(1);
+        phase9_2b(0);
     });
 }
 
 function phaseModifyer(i) {
-    let phaseBox = document.getElementById("builderBox8");
+    let phaseBox = document.getElementById("bb8.1");
     let phaseV = ["ai", "au", "ei", "eu", "ëu", "ou", "oi", "iu", "ui"];
     phaseBox.textContent = phaseV[i];
 }
 
 //Phase 9: 1c: Effect
-function phase9_1c(choice) {
+function phase9_1c(p2) {
     let guide = document.getElementById("guideText");
     guide.textContent = `The Effect of the word demonstrates whether the situation benefits an involved party, or is to its detriment.`
     let main = document.getElementById("modifyerSelection");
@@ -1352,22 +1535,22 @@ function phase9_1c(choice) {
     }
     let next_step = document.getElementById("nextStep");
     next_step.addEventListener('click', function() {
-        if (choice == 0) {
+        if (p2 == 0) {
             phase9_2a(0);
             return;
         }
-        phase9_2b(1);
+        phase9_2b(0);
     });
 }
 
 function effectModifyer(i) {
-    let effectBox = document.getElementById("builderBox8");
+    let effectBox = document.getElementById("bb8.1");
     let effectV = ["ia", "ie", "io", "iö", "eë", "uö", "uo", "ue", "ua"];
     effectBox.textContent = effectV[i];
 }
 
 //Phase 9: 1d: Level
-function phase9_1d(choice) {
+function phase9_1d(p2) {
     let guide = document.getElementById("guideText");
     guide.textContent = `The Level of a word describes how closely it is compared to something.`
     let main = document.getElementById("modifyerSelection");
@@ -1429,45 +1612,220 @@ function phase9_1d(choice) {
     }
     let next_step = document.getElementById("nextStep");
     next_step.addEventListener('click', function() {
-        if (choice == 0) {
+        if (p2 == 0) {
             phase9_2a(0);
             return;
         }
-        phase9_2b(1);
+        phase9_2b(0);
     });
 }
 
 function levelModifyer(i) {
-    let levelBox = document.getElementById("builderBox8");
+    let levelBox = document.getElementById("bb8.1");
     let levelV = ["ao", "aö", "eo", "eö", "oë", "öe", "oe", "öa", "oa"];
     levelBox.textContent = levelV[i];
 }
 
 //Phase 9: 1e: Aspect
-function phase9_1e(choice) {
+function phase9_1e(p2) {
     let guide = document.getElementById("guideText");
-    guide.textContent = ``
+    guide.textContent = `The Aspect of the word refers to how it related to the contextual present.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
                 <td><input type="radio" name="aspect" id="aspect0" value="aspect0"></td>
-                <th><label for="aspect0"></label></th>
-                <td></td>
+                <th><label for="aspect0">Retrospective</label></th>
+                <td>The action has been done</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect1" value="aspect1"></td>
+                <th><label for="aspect1">Prospective</label></th>
+                <td>The action will be done</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect2" value="aspect2"></td>
+                <th><label for="aspect2">Habitual</label></th>
+                <td>The action is in a state of continuing</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect3" value="aspect3"></td>
+                <th><label for="aspect3">Progressive</label></th>
+                <td>The action is is currently occurring</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect4" value="aspect4"></td>
+                <th><label for="aspect4">Imminent</label></th>
+                <td>The action will imminently occur</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect5" value="aspect5"></td>
+                <th><label for="aspect5">Precessive</label></th>
+                <td>The action has just occurred</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect6" value="aspect6"></td>
+                <th><label for="aspect6">Regulative</label></th>
+                <td>Party/ies are engaged in the performance of the action</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect7" value="aspect7"></td>
+                <th><label for="aspect7">Summative</label></th>
+                <td>The action has already been performed</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect8" value="aspect8"></td>
+                <th><label for="aspect8">Anticipatory</label></th>
+                <td>The action has not yet been performed</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect9" value="aspect9"></td>
+                <th><label for="aspect9">Resumptive</label></th>
+                <td>The action is resumed</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect10" value="aspect10"></td>
+                <th><label for="aspect10">Cessative</label></th>
+                <td>The action has ceased</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect11" value="aspect11"></td>
+                <th><label for="aspect11">Pausal</label></th>
+                <td>The action has paused</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect12" value="aspect12"></td>
+                <th><label for="aspect12">Regressive</label></th>
+                <td>After a hiatus caused by an intervening event, the action has resumed</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect13" value="aspect13"></td>
+                <th><label for="aspect13">Preclusive</label></th>
+                <td>All steps of the action have been performed together</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect14" value="aspect14"></td>
+                <th><label for="aspect14">Continuative</label></th>
+                <td>The action is still continuing</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect15" value="aspect15"></td>
+                <th><label for="aspect15">Incessative</label></th>
+                <td>The action continues without stopping</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect16" value="aspect16"></td>
+                <th><label for="aspect16">Experiential</label></th>
+                <td>The action occurs at some point in one's experience</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect17" value="aspect17"></td>
+                <th><label for="aspect17">Interruptive</label></th>
+                <td>The action continued until being interrupted</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect18" value="aspect18"></td>
+                <th><label for="aspect18">Preemptive</label></th>
+                <td>The action finally occurred</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect19" value="aspect19"></td>
+                <th><label for="aspect19">Climactic</label></th>
+                <td>The action has occurred for the final time</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect20" value="aspect20"></td>
+                <th><label for="aspect20">Dilatory</label></th>
+                <td>The finishing of the action was delayed</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect21" value="aspect21"></td>
+                <th><label for="aspect21">Temporary</label></th>
+                <td>The action only applies temporarily</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect22" value="aspect22"></td>
+                <th><label for="aspect22">Expenditive</label></th>
+                <td>The action consumes all of the performer’s time</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect23" value="aspect23"></td>
+                <th><label for="aspect23">Limitive</label></th>
+                <td>The action was performed just in time</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect24" value="aspect24"></td>
+                <th><label for="aspect24">Expeditive</label></th>
+                <td>The action was performed in a hurry</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect25" value="aspect25"></td>
+                <th><label for="aspect25">Protractive</label></th>
+                <td>The action has been occurring for a long period of time</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect26" value="aspect26"></td>
+                <th><label for="aspect26">Preparatory</label></th>
+                <td>The action was done in preparation for another action</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect27" value="aspect27"></td>
+                <th><label for="aspect27">Disclusive</label></th>
+                <td>The action reveals a piece of information</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect28" value="aspect28"></td>
+                <th><label for="aspect28">Conclusive</label></th>
+                <td>The attached statement is the direct outcome of the action</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect29" value="aspect29"></td>
+                <th><label for="aspect29">Culminative</label></th>
+                <td>The action is the result of a long set of steps</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect30" value="aspect30"></td>
+                <th><label for="aspect30">Intermediative</label></th>
+                <td>The action occurred at some point during another event</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect31" value="aspect31"></td>
+                <th><label for="aspect31">Tardative</label></th>
+                <td>The action loses intensity over time</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect32" value="aspect32"></td>
+                <th><label for="aspect32">Transitional</label></th>
+                <td>The action is the first step in a preparatory process</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect33" value="aspect33"></td>
+                <th><label for="aspect33">Intercommutative</label></th>
+                <td>The action is done in reciprocation</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect34" value="aspect34"></td>
+                <th><label for="aspect34">Motive</label></th>
+                <td>Participation in the action requires that party/ies be absent from the present context</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="aspect" id="aspect35" value="aspect35"></td>
+                <th><label for="aspect35">Sequential</label></th>
+                <td>The action is a set of identical instances of one action, that together progress along some goal</td>
             </tr>
         </table>
         <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let aspect = document.getElementsByName("aspect");
-    for (let i = 0; i < 9; i++) {
+    for (let i = 0; i < 36; i++) {
         aspect[i].addEventListener('click', function() {
             aspectModifyer(i);
         });
     }
     let next_step = document.getElementById("nextStep");
     next_step.addEventListener('click', function() {
-        if (choice == 0) {
-            phase9_2a(0);
+        if (p2 == 0) {
+            phase9_2a(1);
             return;
         }
         phase9_2b(1);
@@ -1475,149 +1833,174 @@ function phase9_1e(choice) {
 }
 
 function aspectModifyer(i) {
-    let aspectBox = document.getElementById("builderBox8");
-    let aspectV = [];
+    let aspectBox = document.getElementById("bb8.1");
+    let aspectV = ["a", "ä", "e", "i", "ëi", "ö", "o", "ü", "u",
+        "ai", "au", "ei", "eu", "ëu", "ou", "oi", "iu", "ui",
+        "ia", "ie", "io", "iö", "eë", "uö", "uo", "ue", "ua",
+        "ao", "aö", "eo", "eö", "oë", "öe", "oe", "öa", "oa"
+    ];
     aspectBox.textContent = aspectV[i];
 }
 
 //Phase 9: 2a: Mood
-function phase9_2a(choice) {
+function phase9_2a(aspect) {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The Valence of a word shows what level of participation is performed by other parties in the described scene.`
+    guide.textContent = `The Mood of a word demonstrates whether the speaker is sure of the factuality of the statement, and how true presumptions to the statement are.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="valence" id="valence0" value="valence0"></td>
-                <th><label for="valence0">Monoactive</label></th>
-                <td>No other parties are participating</td>
+                <td><input type="radio" name="mood" id="mood0" value="mood0"></td>
+                <th><label for="mood0">Factual</label></th>
+                <td>The statement is certain and any underlying presumption are true</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence1" value="valence01"></td>
-                <th><label for="valence1">Parallel</label></th>
-                <td>A second party is doing the same action as the subject</td>
+                <td><input type="radio" name="mood" id="mood1" value="mood1"></td>
+                <th><label for="mood1">Subjunctive</label></th>
+                <td>The statement is uncertain, but the underlying presumptions are certain</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence2" value="valence2"></td>
-                <th><label for="valence2">Corollary</label></th>
-                <td>A second party is doing a different action at the same time as the subject</td>
+                <td><input type="radio" name="mood" id="mood2" value="mood2"></td>
+                <th><label for="mood2">Assumptive</label></th>
+                <td>Whether the statement will be true or not depends on the currently unknown underlying conditions</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence3" value="valence3"></td>
-                <th><label for="valence3">Reciprocal</label></th>
-                <td>The parties are doing an action together</td>
+                <td><input type="radio" name="mood" id="mood3" value="mood3"></td>
+                <th><label for="mood3">Speculative</label></th>
+                <td>The underlying conditions are of unknown status, and if true, the statement would still be uncertain</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence4" value="valence4"></td>
-                <th><label for="valence4">Complementary</label></th>
-                <td>A second party does a complimentary action to that of the subject</td>
+                <td><input type="radio" name="mood" id="mood4" value="mood4"></td>
+                <th><label for="mood4">Counterfactive</label></th>
+                <td>The underlying conditions are false but if they were true, the statement would be true</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence5" value="valence5"></td>
-                <th><label for="valence5">Duplicative</label></th>
-                <td>A second party copies the action of the subject</td>
-            </tr>
-            <tr>
-                <td><input type="radio" name="valence" id="valence6" value="valence6"></td>
-                <th><label for="valence6">Demonstrative</label></th>
-                <td>The subject demonstrates how to perform an action to a second party</td>
-            </tr>
-            <tr>
-                <td><input type="radio" name="valence" id="valence7" value="valence7"></td>
-                <th><label for="valence7">Contingent</label></th>
-                <td>The subject performs an action, with the intent that a second party performs a sequential next action</td>
-            </tr>
-            <tr>
-                <td><input type="radio" name="valence" id="valence8" value="valence8"></td>
-                <th><label for="valence8">Participative</label></th>
-                <td>Both parties participated in an action together</td>
+                <td><input type="radio" name="mood" id="mood5" value="mood5"></td>
+                <th><label for="mood5">Hypothetical</label></th>
+                <td>The underlying conditions are false, and even if they were true, it is unknown whether or not the statement would be true</td>
             </tr>
         </table>
         <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
-    let valence = document.getElementsByName("valence");
-    for (let i = 0; i < 9; i++) {
-        valence[i].addEventListener('click', function() {
-            valenceModifyer(i);
+    let mood = document.getElementsByName("mood");
+    for (let i = 0; i < 6; i++) {
+        mood[i].addEventListener('click', function() {
+            moodModifyer(i, aspect);
         });
     }
     let next_step = document.getElementById("nextStep");
-    next_step.addEventListener('click', function() {
-        if (choice == 0) {
-            phase9_2a(0);
-            return;
-        }
-        phase9_2b(1);
-    });
+    next_step.addEventListener('click', phase10);
+}
+
+function moodModifyer(i, aspect) {
+    let moodBox = document.getElementById("bb8.2");
+    let vowel = document.getElementById("bb8.1").textContent;
+    if (vowel == "" && i == 0) {
+        moodBox.textContent = "";
+        return;
+    }
+    let moodC = []
+    if (aspect == 0) {
+        moodC = ["h", "hl", "hr", "hm", "hn", "hň"];
+    }
+    else {
+        moodC = ["w", "hw", "hrw", "hmv", "hnv", "hňv"]
+    }
+    moodBox.textContent = moodC[i];
 }
 
 //Phase 9: 2b: Case-Scope
-function phase9_2b(choice) {
+function phase9_2b(aspect) {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The Valence of a word shows what level of participation is performed by other parties in the described scene.`
+    guide.textContent = `The Case-Scope of your word shows what effect the case used by the word has on adjacent words.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="valence" id="valence0" value="valence0"></td>
-                <th><label for="valence0">Monoactive</label></th>
-                <td>No other parties are participating</td>
+                <td><input type="radio" name="cscope" id="cscope0" value="cscope0"></td>
+                <th><label for="cscope0">Natural</label></th>
+                <td>The case is given by another word, or otherwise, this is the main subject of the verb. If you chose a case of the Relational or Appositive cases, this scope should be selected</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence1" value="valence01"></td>
-                <th><label for="valence1">Parallel</label></th>
-                <td>A second party is doing the same action as the subject</td>
+                <td><input type="radio" name="cscope" id="cscope1" value="cscope1"></td>
+                <th><label for="cscope1">Antecedent</label></th>
+                <td>The case of the word applies to all other unmarked words</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence2" value="valence2"></td>
-                <th><label for="valence2">Corollary</label></th>
-                <td>A second party is doing a different action at the same time as the subject</td>
+                <td><input type="radio" name="cscope" id="cscope2" value="cscope2"></td>
+                <th><label for="cscope2">Subaltern</label></th>
+                <td>The clauses of words with the Qualifier case-scope refer to this</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence3" value="valence3"></td>
-                <th><label for="valence3">Reciprocal</label></th>
-                <td>The parties are doing an action together</td>
+                <td><input type="radio" name="cscope" id="cscope3" value="cscope3"></td>
+                <th><label for="cscope3">Qualifier</label></th>
+                <td>This word refers to words with the Subaltern case-scope</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence4" value="valence4"></td>
-                <th><label for="valence4">Complementary</label></th>
-                <td>A second party does a complimentary action to that of the subject</td>
+                <td><input type="radio" name="cscope" id="cscope4" value="cscope4"></td>
+                <th><label for="cscope4">Precedent</label></th>
+                <td>The case of this word associates only with the immediate next word</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence5" value="valence5"></td>
-                <th><label for="valence5">Duplicative</label></th>
-                <td>A second party copies the action of the subject</td>
-            </tr>
-            <tr>
-                <td><input type="radio" name="valence" id="valence6" value="valence6"></td>
-                <th><label for="valence6">Demonstrative</label></th>
-                <td>The subject demonstrates how to perform an action to a second party</td>
-            </tr>
-            <tr>
-                <td><input type="radio" name="valence" id="valence7" value="valence7"></td>
-                <th><label for="valence7">Contingent</label></th>
-                <td>The subject performs an action, with the intent that a second party performs a sequential next action</td>
-            </tr>
-            <tr>
-                <td><input type="radio" name="valence" id="valence8" value="valence8"></td>
-                <th><label for="valence8">Participative</label></th>
-                <td>Both parties participated in an action together</td>
+                <td><input type="radio" name="cscope" id="cscope5" value="cscope5"></td>
+                <th><label for="cscope5">Successive</label></th>
+                <td>The case of this word associates only with the immediately previous word</td>
             </tr>
         </table>
         <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
-    let valence = document.getElementsByName("valence");
+    let cscope = document.getElementsByName("cscope");
     for (let i = 0; i < 9; i++) {
-        valence[i].addEventListener('click', function() {
-            valenceModifyer(i);
+        cscope[i].addEventListener('click', function() {
+            moodModifyer(i, aspect);// has the same inserts as case-scope
         });
     }
     let next_step = document.getElementById("nextStep");
-    next_step.addEventListener('click', function() {
-        if (choice == 0) {
-            phase9_2a(0);
-            return;
-        }
-        phase9_2b(1);
-    });
+    next_step.addEventListener('click', phase10);
+}
+
+//Phase 10: ____
+function phase10() {
+    let guide = document.getElementById("guideText");
+    guide.textContent = `The affiliation of your word will refer to the purposes of the individual internal parts of the subject.`
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `<form>
+        <table>
+            <tr>
+                <td><input type="radio" name="affil" id="affil0" value="affil0"></td>
+                <th><label for="affil0">Consolidative</label></th>
+                <td>The internal parts are naturally occuring, and their individual functions are irrelevant or shared</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="affil" id="affil1" value="affil1"></td>
+                <th><label for="affil1">Associative</label></th>
+                <td>The internal parts share a common function and goal</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="affil" id="affil2" value="affil2"></td>
+                <th><label for="affil2">Coalescent</label></th>
+                <td>The internal parts have different functions, each of which serves a common goal</td>
+            </tr>
+            <tr>
+                <td><input type="radio" name="affil" id="affil3" value="affil3"></td>
+                <th><label for="affil3">Variative</label></th>
+                <td>The internal parts have different functions, with different goals</td>
+            </tr>
+        </table>
+        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        </form>`;
+    let affil = document.getElementsByName("affil");
+    for (let i = 0; i < 4; i++) {
+        affil[i].addEventListener('click', function() {
+            affilModifyer(i);
+        });
+    }
+    let next_step = document.getElementById("nextStep");
+    next_step.addEventListener('click', phase4);
+}
+
+function ____Modifyer(i){
+    let affilBox = document.getElementById("bb6.1");
+    let affilV = ["", "l", "r", "ř"];
+    affilBox.textContent = affilV[i];
 }
