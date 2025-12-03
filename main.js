@@ -19,10 +19,10 @@ document.addEventListener('DOMContentLoaded', function(){
     nav9.addEventListener("click", phase9);*/
     //phase1();
     //#####TESTING ONLY##### replacing default phase1() with whichever phase is being worked on
-    phase8_2();
+    phase10();
 });
 
-//Still needs to be dealth with: 1.2, 2.2, 3.6.1, 3.10, 4.2.11-4.2.12, cases change where box8 has y or w, 4.7.7, 4.9.7, 4.11, 5.1.4, 5.2.7, 5.5.3, what happens with the first valence, alternative forms of effect and third column aspect, when does mood become y instead of w, 5.7.2, 5.8, format
+//Still needs to be dealth with: 1.2, 2.2, 3.6.1, 3.10, 4.2.11-4.2.12, cases change where box8 has y or w, 4.7.7, 4.9.7, 4.11, 5.1.4, 5.2.7, 5.5.3, what happens with the first valence, alternative forms of effect and third column aspect, when does mood become y instead of w, 5.7.2, 5.8, format, why the first validation's vowel is placed in parentheses, 6.2-end, 7.6-7
 
 //Phase 1: The root and stem, also specification
 function phase1() {
@@ -35,22 +35,22 @@ function phase1() {
         <br>
         <p>Next, pick your stem. There will be three shown, or you could pick "stem zero" to refer to the overall concept of your root.</p>
         <table>
-            <tr>
+            
                 <td><input type="radio" name="stem" id="stem0" value="stem0"></td>
                 <th><label for="stem0">Stem 0</label></th>
                 <td>TODO: See if you can summarize each of the stems</td>
             </tr>
-            <tr>
+            
                 <td><input type="radio" name="stem" id="stem1" value="stem1"></td>
                 <th><label for="stem1">Stem 1</label></th>
                 <td></td>
             </tr>
-            <tr>
+            
                 <td><input type="radio" name="stem" id="stem2" value="stem2"></td>
                 <th><label for="stem2">Stem 2</label></th>
                 <td></td>
             </tr>
-            <tr>
+            
                 <td><input type="radio" name="stem" id="stem3" value="stem3"></td>
                 <th><label for="stem3">Stem 3</label></th>
                 <td></td>
@@ -59,22 +59,22 @@ function phase1() {
         </table>
         <p>Finally, pick your specification. This refers to </p>
         <table>
-            <tr>
+            
                 <td><input type="radio" name="spec" id="spec0" value="spec0"></td>
                 <th><label for="spec0">Basic</label></th>
                 <td>Instance(s) or occurence(s) of this existing</td>
             </tr>
-            <tr>
+            
                 <td><input type="radio" name="spec" id="spec1" value="spec1"></td>
                 <th><label for="spec1">Contential</label></th>
                 <td>The content or concept of this</td>
             </tr>
-            <tr>
+            
                 <td><input type="radio" name="spec" id="spec2" value="spec2"></td>
                 <th><label for="spec2">Constitutive</label></th>
                 <td>The form or realization of this</td>
             </tr>
-            <tr>
+            
                 <td><input type="radio" name="spec" id="spec3" value="spec3"></td>
                 <th><label for="spec3">Objective</label></th>
                 <td>The means of an occurence, the subject of an occurence, the result of an occurence, or the prty involved in an occurence</td>
@@ -1109,47 +1109,47 @@ function phase8_2() {
             <tr>
                 <td><input type="radio" name="ill" id="ill0" value="ill0"></td>
                 <th><label for="ill0">Assertive</label></th>
-                <td></td>
+                <td>The statement is a true claim about the world</td>
             </tr>
             <tr>
                 <td><input type="radio" name="ill" id="ill1" value="ill1"></td>
                 <th><label for="ill1">Directive</label></th>
-                <td></td>
+                <td>The statement is a claim of commitment or a command</td>
             </tr>
             <tr>
                 <td><input type="radio" name="ill" id="ill2" value="ill2"></td>
                 <th><label for="ill2">Declarative</label></th>
-                <td></td>
+                <td>The statement is a declaration</td>
             </tr>
             <tr>
                 <td><input type="radio" name="ill" id="ill3" value="ill3"></td>
                 <th><label for="ill3">Interrogative</label></th>
-                <td></td>
+                <td>The statement is made as a question for more information</td>
             </tr>
             <tr>
                 <td><input type="radio" name="ill" id="ill4" value="ill4"></td>
                 <th><label for="ill4">Verificative</label></th>
-                <td></td>
+                <td>The statement is made as a question for a boolean question</td>
             </tr>
             <tr>
                 <td><input type="radio" name="ill" id="ill5" value="ill5"></td>
                 <th><label for="ill5">Admonitive</label></th>
-                <td></td>
+                <td>The statement is made as a warning</td>
             </tr>
             <tr>
                 <td><input type="radio" name="ill" id="ill6" value="ill6"></td>
                 <th><label for="ill6">Potentiative</label></th>
-                <td></td>
+                <td>The statement is something that is hoped to occur</td>
             </tr>
             <tr>
                 <td><input type="radio" name="ill" id="ill7" value="ill7"></td>
                 <th><label for="ill7">Hortative</label></th>
-                <td></td>
+                <td>The statement is something that is wished for, but is not possible</td>
             </tr>
             <tr>
                 <td><input type="radio" name="ill" id="ill8" value="ill8"></td>
                 <th><label for="ill8">Conjectural</label></th>
-                <td></td>
+                <td>If the statement were true, then some attached statement would be true</td>
             </tr>
         </table>
         <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
@@ -1166,6 +1166,7 @@ function phase8_2() {
     next_step.addEventListener('click', function() {
         if (validation == 1) {
             phase8_2b();
+            return;
         }
         phase9(0);
     });
@@ -1180,54 +1181,54 @@ function illModifyer(i){
 //Phase 8_2: Validation, which is a subset of the first Illocution
 function phase8_2b() {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The .`
+    guide.textContent = `Since you chose the Assertive illocution, you need to add a Validation. This demonstrates where you know this true statement about the world from.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
                 <td><input type="radio" name="val" id="val0" value="val0"></td>
                 <th><label for="val0">Observational</label></th>
-                <td></td>
+                <td>Present sensory knowledge or experience</td>
             </tr>
             <tr>
                 <td><input type="radio" name="val" id="val1" value="val1"></td>
                 <th><label for="val1">Recollective</label></th>
-                <td></td>
+                <td>Past sensory knowledge or experience</td>
             </tr>
             <tr>
                 <td><input type="radio" name="val" id="val2" value="val2"></td>
                 <th><label for="val2">Purportive</label></th>
-                <td></td>
+                <td>Knowledge from a potentially verifiable third party source</td>
             </tr>
             <tr>
                 <td><input type="radio" name="val" id="val3" value="val3"></td>
                 <th><label for="val3">Reportive</label></th>
-                <td></td>
+                <td>Knowledge directly from a third party source</td>
             </tr>
             <tr>
                 <td><input type="radio" name="val" id="val4" value="val4"></td>
                 <th><label for="val4">Unspecified</label></th>
-                <td></td>
+                <td>Deliberately unspecified source</td>
             </tr>
             <tr>
                 <td><input type="radio" name="val" id="val5" value="val5"></td>
                 <th><label for="val5">Imaginary</label></th>
-                <td></td>
+                <td>The statement is false</td>
             </tr>
             <tr>
                 <td><input type="radio" name="val" id="val6" value="val6"></td>
                 <th><label for="val6">Conventional</label></th>
-                <td></td>
+                <td>Collectively agreed upon traditional knowledge</td>
             </tr>
             <tr>
                 <td><input type="radio" name="val" id="val7" value="val7"></td>
                 <th><label for="val7">Intuitive</label></th>
-                <td></td>
+                <td>Derived from intuition</td>
             </tr>
             <tr>
                 <td><input type="radio" name="val" id="val8" value="val8"></td>
                 <th><label for="val8">Inferential</label></th>
-                <td></td>
+                <td>Inferred from evidence</td>
             </tr>
         </table>
         <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
@@ -1959,48 +1960,107 @@ function phase9_2b(aspect) {
     next_step.addEventListener('click', phase10);
 }
 
-//Phase 10: ____
+//Phase 10: Affix(es)
 function phase10() {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The affiliation of your word will refer to the purposes of the individual internal parts of the subject.`
+    guide.innerHTML = `Now, you can add additional affixes to give more information about the scene described by your word. The list of affixes can be found <a href="https://ithkuil.net/newithkuil_affixes.pdf">here</a>.`
     let main = document.getElementById("modifyerSelection");
-    main.innerHTML = `<form>
+    main.innerHTML = `<p>If you've chosen an affix that you want to add, enter it below:</p>
+    <form>
+        <input type="text" id="affix" placeholder="-xmpl">
+        <p>You can choose one of the degrees given for the affix in the document to interpret the affix, or choose degree 0 if you want to indicate the entire overall concept of the affix, in situations where it would make sense.</p>
+            <input type="radio" name="degree" id="degree0" value="degree0"><label for="degree0">0</label>
+            <input type="radio" name="degree" id="degree1" value="degree1"><label for="degree1">1</label>
+            <input type="radio" name="degree" id="degree2" value="degree2"><label for="degree2">2</label>
+            <input type="radio" name="degree" id="degree3" value="degree3"><label for="degree3">3</label>
+            <input type="radio" name="degree" id="degree4" value="degree4"><label for="degree4">4</label>
+            <input type="radio" name="degree" id="degree5" value="degree5"><label for="degree5">5</label>
+            <input type="radio" name="degree" id="degree6" value="degree6"><label for="degree6">6</label>
+            <input type="radio" name="degree" id="degree7" value="degree7"><label for="degree7">7</label>
+            <input type="radio" name="degree" id="degree8" value="degree8"><label for="degree8">8</label>
+            <input type="radio" name="degree" id="degree9" value="degree9"><label for="degree9">9</label>
+        <p>Then, choose the type of the affix:</p>
         <table>
             <tr>
-                <td><input type="radio" name="affil" id="affil0" value="affil0"></td>
-                <th><label for="affil0">Consolidative</label></th>
-                <td>The internal parts are naturally occuring, and their individual functions are irrelevant or shared</td>
+                <td><input type="radio" name="affixtype" id="affixtype0" value="affixtype0"></td>
+                <th><label for="affixtype0">Type 1</label></th>
+                <td>The affix merely incidentally describes the word</td>
             </tr>
             <tr>
-                <td><input type="radio" name="affil" id="affil1" value="affil1"></td>
-                <th><label for="affil1">Associative</label></th>
-                <td>The internal parts share a common function and goal</td>
+                <td><input type="radio" name="affixtype" id="affixtype1" value="affixtype1"></td>
+                <th><label for="affixtype1">Type 2</label></th>
+                <td>The  affix's description of the word is integral to its meaning</td>
             </tr>
             <tr>
-                <td><input type="radio" name="affil" id="affil2" value="affil2"></td>
-                <th><label for="affil2">Coalescent</label></th>
-                <td>The internal parts have different functions, each of which serves a common goal</td>
-            </tr>
-            <tr>
-                <td><input type="radio" name="affil" id="affil3" value="affil3"></td>
-                <th><label for="affil3">Variative</label></th>
-                <td>The internal parts have different functions, with different goals</td>
+                <td><input type="radio" name="affixtype" id="affixtype2" value="affixtype2"></td>
+                <th><label for="affixtype2">Type 3</label></th>
+                <td>The meaning of the affix describes the next affix, unless it's the last affix used, in which case it applies to the affix directly before it</td>
             </tr>
         </table>
+        <p>Additionally, please check the box below if the affix is meant to only apply to the stem of the word, not to the rest of the word's meaning as well.</p>
+        <input type="checkbox" name="slot" id="slot">
+        <br>
+        <button id="add">Add affix to word</button>
+        <br>
         <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
-    let affil = document.getElementsByName("affil");
-    for (let i = 0; i < 4; i++) {
-        affil[i].addEventListener('click', function() {
-            affilModifyer(i);
-        });
-    }
+    let add = document.getElementById("add");
+    add.addEventListener('click', affixModifyer);
     let next_step = document.getElementById("nextStep");
     next_step.addEventListener('click', phase4);
 }
 
-function ____Modifyer(i){
-    let affilBox = document.getElementById("bb6.1");
-    let affilV = ["", "l", "r", "ř"];
-    affilBox.textContent = affilV[i];
+function affixModifyer(){
+    let affixV = [
+        ["ae", "a", "ä", "e", "i", "ëi", "ö", "o", "ü", "u"],
+        ["ea", "ai", "au", "ei", "eu", "ëu", "ou", "oi", "iu", "ui"],
+        ["üo", "ia", "ie", "io", "iö", "eë", "uö", "uo", "ue", "ua"]
+    ];
+    let boxChooser = document.getElementById("slot");
+    if(!boxChooser.checked) {//case: slot 7
+        let affixBox = document.getElementById("builderBox7");
+        try {
+            let prior = document.getElementById("bb6.4").textContent;
+            if (prior == "") {
+                prior = document.getElementById("bb6.3").textContent;
+                if (prior == "") {
+                    prior = document.getElementById("bb6.2").textContent;
+                    if (prior == "") {
+                        prior = document.getElementById("bb6.1").textContent;
+                    }
+                }
+            }
+        }
+        catch (e) {
+            let prior = document.getElementById("builderBox6");
+        }
+        if (prior == "y" || prior == "w") {
+            affixV[2] = ["üo", "uä", "uë", "üä", "üë", "eë", "öë", "öä", "ië", "iä"]
+        }
+        let affixstem = document.getElementById("affix").value;
+        if (affixstem.substring(0, 1) = "-") {
+            affixstem = affixstem.substring(1, affixstem.length - 1);
+        }
+        let current = affixBox.textContent;
+        let type = document.getElementsByName("affixtype");
+        let degree = document.getElementsByName("degree");
+        let typeSelector = 0;
+        let degreeSelector = 0;
+        for (let i = 0; i < 3; i++) {
+            if (type[i].checked) {
+                typeSelector = i;
+                break;
+            }
+        }
+        for (let i = 0; i < 10; i++) {
+            if (degree[i].checked) {
+                degreeSelector = i;
+                break;
+            }
+        }
+        affixBox.textContent = current + affixV[typeSelector][degreeSelector] + affixstem;
+    }
+    else {//case: slot 5 - same as slot 7, but the c and v switch
+
+    }
 }
