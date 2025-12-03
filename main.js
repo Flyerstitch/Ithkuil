@@ -19,10 +19,10 @@ document.addEventListener('DOMContentLoaded', function(){
     nav9.addEventListener("click", phase9);*/
     //phase1();
     //#####TESTING ONLY##### replacing default phase1() with whichever phase is being worked on
-    phase10();
+    phase1();
 });
 
-//Still needs to be dealth with: 1.2, 2.2, 3.6.1, 3.10, 4.2.11-4.2.12, cases change where box8 has y or w, 4.7.7, 4.9.7, 4.11, 5.1.4, 5.2.7, 5.5.3, what happens with the first valence, alternative forms of effect and third column aspect, when does mood become y instead of w, 5.7.2, 5.8, format, why the first validation's vowel is placed in parentheses, 6.2-end, 7.6-7
+//Still needs to be dealth with: 1.2, 2.2, 3.6.1, 3.10, 4.2.11-4.2.12, cases change where box8 has y or w, 4.7.7, 4.9.7, 4.11, 5.1.4, 5.2.7, 5.5.3, what happens with the first valence, alternative forms of effect and third column aspect, when does mood become y instead of w, 5.7.2, 5.8, format, why the first validation's vowel is placed in parentheses, 6.2-end, 7.6-7, 8, 9, 10, 11
 
 //Phase 1: The root and stem, also specification
 function phase1() {
@@ -652,10 +652,10 @@ function functModifyer(tracker){
     functBox.textContent = functMatrix[tracker[0] - 1][tracker[1] - 1][tracker[2] - 1];
 }
 
-//Phase 8: the choice between case, illocution (validation is only on the first illocution), and format
+//Phase 8: the choice between case and illocution (validation is only on the first illocution)
 function phase8() {
     let guide = document.getElementById("guideText");
-    guide.textContent = `Now, you need to choose whether your word will use case, illocution, or format.`
+    guide.textContent = `Now, you need to choose whether your word will use case or illocution.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
@@ -669,17 +669,12 @@ function phase8() {
                 <th><label for="choice1">Illocution</label></th>
                 <td>The Illocution refers to the purpose of the statement being made</td>
             </tr>
-            <tr>
-                <td><input type="radio" name="choice" id="choice2" value="choice2"></td>
-                <th><label for="choice2">Format</label></th>
-                <td></td>
-            </tr>
         </table>
         <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let choice = document.getElementsByName("choice");
     let chooser = 0;
-    for (let i = 0; i < 3; i++) {
+    for (let i = 0; i < 2; i++) {
         choice[i].addEventListener('click', function() {
             chooser = i + 1;
         });
@@ -692,9 +687,6 @@ function phase8() {
                 break;
             case 2:
                 phase8_2();
-                break;
-            case 3:
-                //#####TODO#####
                 break;
         }
     });
@@ -2017,10 +2009,31 @@ function affixModifyer(){
         ["üo", "ia", "ie", "io", "iö", "eë", "uö", "uo", "ue", "ua"]
     ];
     let boxChooser = document.getElementById("slot");
+    let type = document.getElementsByName("affixtype");
+    let degree = document.getElementsByName("degree");
+    let typeSelector = 0;
+    let degreeSelector = 0;
+    for (let i = 0; i < 3; i++) {
+        if (type[i].checked) {
+            typeSelector = i;
+            break;
+        }
+    }
+    for (let i = 0; i < 10; i++) {
+        if (degree[i].checked) {
+            degreeSelector = i;
+            break;
+        }
+    }
+    let affixstem = document.getElementById("affix").value;
+    if (affixstem.substring(0, 1) = "-") {
+        affixstem = affixstem.substring(1, affixstem.length - 1);
+    }
     if(!boxChooser.checked) {//case: slot 7
         let affixBox = document.getElementById("builderBox7");
+        let prior;
         try {
-            let prior = document.getElementById("bb6.4").textContent;
+            prior = document.getElementById("bb6.4").textContent;
             if (prior == "") {
                 prior = document.getElementById("bb6.3").textContent;
                 if (prior == "") {
@@ -2032,35 +2045,22 @@ function affixModifyer(){
             }
         }
         catch (e) {
-            let prior = document.getElementById("builderBox6");
+            prior = document.getElementById("builderBox6");
         }
         if (prior == "y" || prior == "w") {
-            affixV[2] = ["üo", "uä", "uë", "üä", "üë", "eë", "öë", "öä", "ië", "iä"]
-        }
-        let affixstem = document.getElementById("affix").value;
-        if (affixstem.substring(0, 1) = "-") {
-            affixstem = affixstem.substring(1, affixstem.length - 1);
+            affixV[2] = ["üo", "uä", "uë", "üä", "üë", "eë", "öë", "öä", "ië", "iä"];
         }
         let current = affixBox.textContent;
-        let type = document.getElementsByName("affixtype");
-        let degree = document.getElementsByName("degree");
-        let typeSelector = 0;
-        let degreeSelector = 0;
-        for (let i = 0; i < 3; i++) {
-            if (type[i].checked) {
-                typeSelector = i;
-                break;
-            }
-        }
-        for (let i = 0; i < 10; i++) {
-            if (degree[i].checked) {
-                degreeSelector = i;
-                break;
-            }
-        }
         affixBox.textContent = current + affixV[typeSelector][degreeSelector] + affixstem;
     }
     else {//case: slot 5 - same as slot 7, but the c and v switch
-
+        let affixBox = document.getElementById("builderBox5");
+        let prior = document.getElementById("builderBox4").textContent;
+        prior = prior.substring(prior.length - 2);
+        if (prior == "y" || prior == "w") {
+            affixV[2] = ["üo", "uä", "uë", "üä", "üë", "eë", "öë", "öä", "ië", "iä"];
+        }
+        let current = affixBox.textContent;
+        affixBox.textContent = current + affixstem + affixV[typeSelector][degreeSelector];
     }
 }
