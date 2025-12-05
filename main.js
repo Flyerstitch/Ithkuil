@@ -31,56 +31,52 @@ function phase1() {
     guide.innerHTML = `To start, you need a root from the <a href="https://ithkuil.net/newithkuil_lexicon.pdf">Lexicon</a>. This will encompass the main noun or verb that is your subject.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form id="rootForm">
-        <input type="text" id="root" placeholder="root">
+        <input type="text" class="form-control" id="root" placeholder="root">
         <br>
         <p>Next, pick your stem. There will be three shown, or you could pick "stem zero" to refer to the overall concept of your root.</p>
         <table>
-            
-                <td><input type="radio" name="stem" id="stem0" value="stem0"></td>
-                <th><label for="stem0">Stem 0</label></th>
-                <td>TODO: See if you can summarize each of the stems</td>
+            <tr>
+                <td><input type="radio" class="form-check-input" name="stem" id="stem0" value="stem0"></td>
+                <th><label class="form-check-label" for="stem0">Stem 0</label></th>
             </tr>
-            
-                <td><input type="radio" name="stem" id="stem1" value="stem1"></td>
-                <th><label for="stem1">Stem 1</label></th>
-                <td></td>
+            <tr>
+                <td><input type="radio" class="form-check-input" name="stem" id="stem1" value="stem1"></td>
+                <th><label class="form-check-label" for="stem1">Stem 1</label></th>
             </tr>
-            
-                <td><input type="radio" name="stem" id="stem2" value="stem2"></td>
-                <th><label for="stem2">Stem 2</label></th>
-                <td></td>
+            <tr>
+                <td><input type="radio" class="form-check-input" name="stem" id="stem2" value="stem2"></td>
+                <th><label class="form-check-label" for="stem2">Stem 2</label></th>
             </tr>
-            
-                <td><input type="radio" name="stem" id="stem3" value="stem3"></td>
-                <th><label for="stem3">Stem 3</label></th>
-                <td></td>
+            <tr>
+                <td><input type="radio" class="form-check-input" name="stem" id="stem3" value="stem3"></td>
+                <th><label class="form-check-label" for="stem3">Stem 3</label></th>
             </tr>
-            
         </table>
-        <p>Finally, pick your specification. This refers to </p>
+        <br>
+        <p>Finally, pick your specification. This refers to how the meaning of the stem should be interpreted in relation to the rest of the statement.</p>
         <table>
-            
-                <td><input type="radio" name="spec" id="spec0" value="spec0"></td>
-                <th><label for="spec0">Basic</label></th>
+            <tr>
+                <td><input type="radio" class="form-check-input" name="spec" id="spec0" value="spec0"></td>
+                <th><label class="form-check-label" for="spec0">Basic</label></th>
                 <td>Instance(s) or occurence(s) of this existing</td>
             </tr>
-            
-                <td><input type="radio" name="spec" id="spec1" value="spec1"></td>
-                <th><label for="spec1">Contential</label></th>
+            <tr>
+                <td><input type="radio" class="form-check-input" name="spec" id="spec1" value="spec1"></td>
+                <th><label class="form-check-label" for="spec1">Contential</label></th>
                 <td>The content or concept of this</td>
             </tr>
-            
-                <td><input type="radio" name="spec" id="spec2" value="spec2"></td>
-                <th><label for="spec2">Constitutive</label></th>
+            <tr>
+                <td><input type="radio" class="form-check-input" name="spec" id="spec2" value="spec2"></td>
+                <th><label class="form-check-label" for="spec2">Constitutive</label></th>
                 <td>The form or realization of this</td>
             </tr>
-            
-                <td><input type="radio" name="spec" id="spec3" value="spec3"></td>
-                <th><label for="spec3">Objective</label></th>
-                <td>The means of an occurence, the subject of an occurence, the result of an occurence, or the prty involved in an occurence</td>
+            <tr>
+                <td><input type="radio" class="form-check-input" name="spec" id="spec3" value="spec3"></td>
+                <th><label class="form-check-label" for="spec3">Objective</label></th>
+                <td>The means of an occurence, the subject of an occurence, the result of an occurence, or the party involved in an occurence</td>
             </tr>
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         
         </form>`;
     let rootBox = document.getElementById("builderBox3");
@@ -136,58 +132,58 @@ function phase2() {
         <p>First, select your plexity. This refers to whether the internal structure of the subject is considered as whole, two-halved, or multi-parted.</p>
         <table>
             <tr>
-                <td><input type="radio" name="plex" id="plex0" value="plex0"></td>
-                <th><label for="plex0">Uniplex</label></th>
+                <td><input type="radio" class="form-check-input" name="plex" id="plex0" value="plex0"></td>
+                <th><label class="form-check-label" for="plex0">Uniplex</label></th>
                 <td>Internally unified</td>
             </tr>
             <tr>
-                <td><input type="radio" name="plex" id="plex1" value="plex1"></td>
-                <th><label for="plex1">Duplex</label></th>
+                <td><input type="radio" class="form-check-input" name="plex" id="plex1" value="plex1"></td>
+                <th><label class="form-check-label" for="plex1">Duplex</label></th>
                 <td>Binary or two-halved in nature</td>
             </tr>
             <tr>
-                <td><input type="radio" name="plex" id="plex2" value="plex2"></td>
-                <th><label for="plex2">Multiplex</label></th>
+                <td><input type="radio" class="form-check-input" name="plex" id="plex2" value="plex2"></td>
+                <th><label class="form-check-label" for="plex2">Multiplex</label></th>
                 <td>Multi-parted</td>
             </tr>
         </table>
         <p>Next, is the separability of the internal structure. This refers to whether the different parts of the internal structure of the subject are considered to be individually separate, connected to each other, or fused together. This does not apply to Uniplex, and may be skipped with Duplex.</p>
         <table>
             <tr>
-                <td><input type="radio" name="separability" id="separability0" value="separability0"></td>
-                <th><label for="separability0">Separate</label></th>
+                <td><input type="radio" class="form-check-input" name="separability" id="separability0" value="separability0"></td>
+                <th><label class="form-check-label" for="separability0">Separate</label></th>
                 <td>Internal parts are mutually separate</td>
             </tr>
             <tr>
-                <td><input type="radio" name="separability" id="separability1" value="separability1"></td>
-                <th><label for="separability1">Connected</label></th>
+                <td><input type="radio" class="form-check-input" name="separability" id="separability1" value="separability1"></td>
+                <th><label class="form-check-label" for="separability1">Connected</label></th>
                 <td>Internal parts are connected together</td>
             </tr>
             <tr>
-                <td><input type="radio" name="separability" id="separability2" value="separability2"></td>
-                <th><label for="separability2">Fused</label></th>
+                <td><input type="radio" class="form-check-input" name="separability" id="separability2" value="separability2"></td>
+                <th><label class="form-check-label" for="separability2">Fused</label></th>
                 <td>Internal parts are fused together</td>
             </tr>
         </table>
         <p>Lastly in Configuration is the similarity. This refers to how similar the internal parts of the subject are to each other. This does not apply to Uniplex, and may be skipped with Duplex. If either separability or similarity are skipped with Duplex, the other must be skipped as well.</p>
         <table>
             <tr>
-                <td><input type="radio" name="similarity" id="similarity0" value="similarity0"></td>
-                <th><label for="similarity0">Similar</label></th>
+                <td><input type="radio" class="form-check-input" name="similarity" id="similarity0" value="similarity0"></td>
+                <th><label class="form-check-label" for="similarity0">Similar</label></th>
                 <td>Internal parts are physically similar</td>
             </tr>
             <tr>
-                <td><input type="radio" name="similarity" id="similarity1" value="similarity1"></td>
-                <th><label for="similarity1">Dissimilar</label></th>
+                <td><input type="radio" class="form-check-input" name="similarity" id="similarity1" value="similarity1"></td>
+                <th><label class="form-check-label" for="similarity1">Dissimilar</label></th>
                 <td>Internal parts are physically dissimilar</td>
             </tr>
             <tr>
-                <td><input type="radio" name="similarity" id="similarity2" value="similarity2"></td>
-                <th><label for="similarity2">Fuzzy</label></th>
+                <td><input type="radio" class="form-check-input" name="similarity" id="similarity2" value="similarity2"></td>
+                <th><label class="form-check-label" for="similarity2">Fuzzy</label></th>
                 <td>Similarity of internal parts is subjective, unascertainable, irrelevant, or not easily definable</td>
             </tr>
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let plex = document.getElementsByName("plex");
     let separability = document.getElementsByName("separability");
@@ -267,27 +263,27 @@ function phase3() {
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="affil" id="affil0" value="affil0"></td>
-                <th><label for="affil0">Consolidative</label></th>
+                <td><input type="radio" class="form-check-input" name="affil" id="affil0" value="affil0"></td>
+                <th><label class="form-check-label" for="affil0">Consolidative</label></th>
                 <td>The internal parts are naturally occuring, and their individual functions are irrelevant or shared</td>
             </tr>
             <tr>
-                <td><input type="radio" name="affil" id="affil1" value="affil1"></td>
-                <th><label for="affil1">Associative</label></th>
+                <td><input type="radio" class="form-check-input" name="affil" id="affil1" value="affil1"></td>
+                <th><label class="form-check-label" for="affil1">Associative</label></th>
                 <td>The internal parts share a common function and goal</td>
             </tr>
             <tr>
-                <td><input type="radio" name="affil" id="affil2" value="affil2"></td>
-                <th><label for="affil2">Coalescent</label></th>
+                <td><input type="radio" class="form-check-input" name="affil" id="affil2" value="affil2"></td>
+                <th><label class="form-check-label" for="affil2">Coalescent</label></th>
                 <td>The internal parts have different functions, each of which serves a common goal</td>
             </tr>
             <tr>
-                <td><input type="radio" name="affil" id="affil3" value="affil3"></td>
-                <th><label for="affil3">Variative</label></th>
+                <td><input type="radio" class="form-check-input" name="affil" id="affil3" value="affil3"></td>
+                <th><label class="form-check-label" for="affil3">Variative</label></th>
                 <td>The internal parts have different functions, with different goals</td>
             </tr>
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let affil = document.getElementsByName("affil");
     for (let i = 0; i < 4; i++) {
@@ -313,40 +309,40 @@ function phase4() {
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="perspective" id="perspective0" value="perspective0"></td>
-                <th><label for="perspective0">Monadic</label></th>
+                <td><input type="radio" class="form-check-input" name="perspective" id="perspective0" value="perspective0"></td>
+                <th><label class="form-check-label" for="perspective0">Monadic</label></th>
                 <td>There is only one instance of the subject</td>
             </tr>
             <tr>
-                <td><input type="radio" name="perspective" id="perspective1" value="perspective1"></td>
-                <th><label for="perspective1">Agglomerative</label></th>
+                <td><input type="radio" class="form-check-input" name="perspective" id="perspective1" value="perspective1"></td>
+                <th><label class="form-check-label" for="perspective1">Agglomerative</label></th>
                 <td>There are some positive amount of instance(s) of the subject</td>
             </tr>
             <tr>
-                <td><input type="radio" name="perspective" id="perspective2" value="perspective2"></td>
-                <th><label for="perspective2">Nomic</label></th>
+                <td><input type="radio" class="form-check-input" name="perspective" id="perspective2" value="perspective2"></td>
+                <th><label class="form-check-label" for="perspective2">Nomic</label></th>
                 <td>A general statement concerning all instances of the subject</td>
             </tr>
             <tr>
-                <td><input type="radio" name="perspective" id="perspective3" value="perspective3"></td>
-                <th><label for="perspective3">Abstract</label></th>
+                <td><input type="radio" class="form-check-input" name="perspective" id="perspective3" value="perspective3"></td>
+                <th><label class="form-check-label" for="perspective3">Abstract</label></th>
                 <td>A general statement about the subject as a concept</td>
             </tr>
         </table>
         <p>Next to be considered is the Essence. This refers to whether the subject is a definite reality, or a hypothetical representation of a possible instance of the concept.</p>
         <table>
             <tr>
-                <td><input type="radio" name="essence" id="essence0" value="essence0"></td>
-                <th><label for="essence0">Normal</label></th>
+                <td><input type="radio" class="form-check-input" name="essence" id="essence0" value="essence0"></td>
+                <th><label class="form-check-label" for="essence0">Normal</label></th>
                 <td>The subject is real</td>
             </tr>
             <tr>
-                <td><input type="radio" name="essence" id="essence1" value="essence1"></td>
-                <th><label for="essence1">Representative</label></th>
+                <td><input type="radio" class="form-check-input" name="essence" id="essence1" value="essence1"></td>
+                <th><label class="form-check-label" for="essence1">Representative</label></th>
                 <td>The subject is a hypothetical consideration of a possible occurence</td>
             </tr>
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let perspective = document.getElementsByName("perspective");
     let essence = document.getElementsByName("essence");
@@ -387,37 +383,37 @@ function phase5() {
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="ext" id="ext0" value="ext0"></td>
-                <th><label for="ext0">Deliminative</label></th>
+                <td><input type="radio" class="form-check-input" name="ext" id="ext0" value="ext0"></td>
+                <th><label class="form-check-label" for="ext0">Deliminative</label></th>
                 <td>The subject is being considered in its entirety, as a fully defined concept</td>
             </tr>
             <tr>
-                <td><input type="radio" name="ext" id="ext1" value="ext1"></td>
-                <th><label for="ext1">Proximal</label></th>
+                <td><input type="radio" class="form-check-input" name="ext" id="ext1" value="ext1"></td>
+                <th><label class="form-check-label" for="ext1">Proximal</label></th>
                 <td>Only an unspecified portion of the subject is being considered</td>
             </tr>
             <tr>
-                <td><input type="radio" name="ext" id="ext2" value="ext2"></td>
-                <th><label for="ext2">Inceptive</label></th>
+                <td><input type="radio" class="form-check-input" name="ext" id="ext2" value="ext2"></td>
+                <th><label class="form-check-label" for="ext2">Inceptive</label></th>
                 <td>The beginning of the concept is being considered, as a definite beginning</td>
             </tr>
             <tr>
-                <td><input type="radio" name="ext" id="ext3" value="ext3"></td>
-                <th><label for="ext3">Attenuative</label></th>
+                <td><input type="radio" class="form-check-input" name="ext" id="ext3" value="ext3"></td>
+                <th><label class="form-check-label" for="ext3">Attenuative</label></th>
                 <td>The end of the concept is being considered, as a definite end</td>
             </tr>
             <tr>
-                <td><input type="radio" name="ext" id="ext4" value="ext4"></td>
-                <th><label for="ext4">Graduative</label></th>
+                <td><input type="radio" class="form-check-input" name="ext" id="ext4" value="ext4"></td>
+                <th><label class="form-check-label" for="ext4">Graduative</label></th>
                 <td>The beginning of the concept is being considered, as a gradual beginning</td>
             </tr>
             <tr>
-                <td><input type="radio" name="ext" id="ext5" value="ext5"></td>
-                <th><label for="ext5">Depletive</label></th>
+                <td><input type="radio" class="form-check-input" name="ext" id="ext5" value="ext5"></td>
+                <th><label class="form-check-label" for="ext5">Depletive</label></th>
                 <td>The end of the concept is being concerned, as a gradual end</td>
             </tr>            
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let ext = document.getElementsByName("ext");
     for (let i = 0; i < 6; i++) {
@@ -494,17 +490,17 @@ function phase6() {
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="vers" id="vers0" value="vers0"></td>
-                <th><label for="vers0">Processual</label></th>
+                <td><input type="radio" class="form-check-input" name="vers" id="vers0" value="vers0"></td>
+                <th><label class="form-check-label" for="vers0">Processual</label></th>
                 <td>The subject is an end to itself</td>
             </tr>
             <tr>
-                <td><input type="radio" name="vers" id="vers1" value="vers1"></td>
-                <th><label for="vers1">Completive</label></th>
+                <td><input type="radio" class="form-check-input" name="vers" id="vers1" value="vers1"></td>
+                <th><label class="form-check-label" for="vers1">Completive</label></th>
                 <td>The subject is intended to achieve a result</td>
             </tr>
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let vers = document.getElementsByName("vers");
     for (let i = 0; i < 2; i++) {
@@ -553,7 +549,7 @@ function versModifyer(i){
     }
 }
 
-//Phase 7: Version
+//Phase 7: Function
 function phase7() {
     let guide = document.getElementById("guideText");
     guide.textContent = `The Function of your word shows whether the subject is a static state or changes dynamically.`
@@ -561,40 +557,40 @@ function phase7() {
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="funct" id="funct0" value="funct0"></td>
-                <th><label for="funct0">Stative</label></th>
+                <td><input type="radio" class="form-check-input" name="funct" id="funct0" value="funct0"></td>
+                <th><label class="form-check-label" for="funct0">Stative</label></th>
                 <td>The subject is a static state</td>
             </tr>
             <tr>
-                <td><input type="radio" name="funct" id="funct1" value="funct1"></td>
-                <th><label for="funct1">Dynamic</label></th>
+                <td><input type="radio" class="form-check-input" name="funct" id="funct1" value="funct1"></td>
+                <th><label class="form-check-label" for="funct1">Dynamic</label></th>
                 <td>The subect has change intrinsic to it</td>
             </tr>
         </table>
         <p>The context of your word refers to the characteristics of features being implied by the word.</p>
         <table>
             <tr>
-                <td><input type="radio" name="cont" id="cont0" value="cont0"></td>
-                <th><label for="cont0">Existential</label></th>
+                <td><input type="radio" class="form-check-input" name="cont" id="cont0" value="cont0"></td>
+                <th><label class="form-check-label" for="cont0">Existential</label></th>
                 <td>The subject has a physical, objective existence</td>
             </tr>
             <tr>
-                <td><input type="radio" name="cont" id="cont1" value="cont1"></td>
-                <th><label for="cont1">Functional</label></th>
+                <td><input type="radio" class="form-check-input" name="cont" id="cont1" value="cont1"></td>
+                <th><label class="form-check-label" for="cont1">Functional</label></th>
                 <td>The subject has subjective, contextual significance</td>
             </tr>
             <tr>
-                <td><input type="radio" name="cont" id="cont2" value="cont2"></td>
-                <th><label for="cont2">Representational</label></th>
+                <td><input type="radio" class="form-check-input" name="cont" id="cont2" value="cont2"></td>
+                <th><label class="form-check-label" for="cont2">Representational</label></th>
                 <td>The subject has metaphorical or symbolic meaning, as opposed to refering to its literal interpretation</td>
             </tr>
             <tr>
-                <td><input type="radio" name="cont" id="cont3" value="cont3"></td>
-                <th><label for="cont3">Amalgamative</label></th>
+                <td><input type="radio" class="form-check-input" name="cont" id="cont3" value="cont3"></td>
+                <th><label class="form-check-label" for="cont3">Amalgamative</label></th>
                 <td>The subject has significance both as itself and as a representation of all instances of the subject</td>
             </tr>
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let funct = document.getElementsByName("funct");
     let cont = document.getElementsByName("cont");
@@ -660,17 +656,17 @@ function phase8() {
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="choice" id="choice0" value="choice0"></td>
-                <th><label for="choice0">Case</label></th>
+                <td><input type="radio" class="form-check-input" name="choice" id="choice0" value="choice0"></td>
+                <th><label class="form-check-label" for="choice0">Case</label></th>
                 <td>The Case refers to what roles nouns take in the scene described by your word</td>
             </tr>
             <tr>
-                <td><input type="radio" name="choice" id="choice1" value="choice1"></td>
-                <th><label for="choice1">Illocution</label></th>
+                <td><input type="radio" class="form-check-input" name="choice" id="choice1" value="choice1"></td>
+                <th><label class="form-check-label" for="choice1">Illocution</label></th>
                 <td>The Illocution refers to the purpose of the statement being made</td>
             </tr>
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let choice = document.getElementsByName("choice");
     let chooser = 0;
@@ -701,368 +697,368 @@ function phase8_1() {
         <p>Transrelative cases classify nouns in relation to an action.</p>
             <table>
                 <tr>
-                    <td><input type="radio" name="case" id="case0" value="case0"></td>
-                    <th><label for="case0">Thematic</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case0" value="case0"></td>
+                    <th><label class="form-check-label" for="case0">Thematic</label></th>
                     <td>A participant that does not undergo any change of state</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case1" value="case1"></td>
-                    <th><label for="case1">Instrumental</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case1" value="case1"></td>
+                    <th><label class="form-check-label" for="case1">Instrumental</label></th>
                     <td>A means through which an effect is implemented</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case2" value="case2"></td>
-                    <th><label for="case2">Absolutive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case2" value="case2"></td>
+                    <th><label class="form-check-label" for="case2">Absolutive</label></th>
                     <td>The subject to which an event is done</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case3" value="case3"></td>
-                    <th><label for="case3">Affective</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case3" value="case3"></td>
+                    <th><label class="form-check-label" for="case3">Affective</label></th>
                     <td>The subject that experiences some change to its own state</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case4" value="case4"></td>
-                    <th><label for="case4">Stimulative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case4" value="case4"></td>
+                    <th><label class="form-check-label" for="case4">Stimulative</label></th>
                     <td>The party that triggers an existential state on another party</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case5" value="case5"></td>
-                    <th><label for="case5">Effectuative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case5" value="case5"></td>
+                    <th><label class="form-check-label" for="case5">Effectuative</label></th>
                     <td>The party that enables an event to occur</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case6" value="case6"></td>
-                    <th><label for="case6">Ergative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case6" value="case6"></td>
+                    <th><label class="form-check-label" for="case6">Ergative</label></th>
                     <td>The agent that causes an event which changes the state of another party</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case7" value="case7"></td>
-                    <th><label for="case7">Dative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case7" value="case7"></td>
+                    <th><label class="form-check-label" for="case7">Dative</label></th>
                     <td>The recipient of an action or item</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case8" value="case8"></td>
-                    <th><label for="case8">Inducive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case8" value="case8"></td>
+                    <th><label class="form-check-label" for="case8">Inducive</label></th>
                     <td>A party that causes a change of state to itself</td>
                 </tr>
             </table>
         <p>Apositive cases designate a state of possession, and classify the status of this possession.</p>
             <table>
                 <tr>
-                    <td><input type="radio" name="case" id="case9" value="case9"></td>
-                    <th><label for="case9">Possessive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case9" value="case9"></td>
+                    <th><label class="form-check-label" for="case9">Possessive</label></th>
                     <td>The subject currently has possession of another noun, which can be terminated</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case10" value="case10"></td>
-                    <th><label for="case10">Proprietive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case10" value="case10"></td>
+                    <th><label class="form-check-label" for="case10">Proprietive</label></th>
                     <td>The subject is the owner of another noun</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case11" value="case11"></td>
-                    <th><label for="case11">Genitive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case11" value="case11"></td>
+                    <th><label class="form-check-label" for="case11">Genitive</label></th>
                     <td>The subject has interminable possession or association with another noun</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case12" value="case12"></td>
-                    <th><label for="case12">Attributive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case12" value="case12"></td>
+                    <th><label class="form-check-label" for="case12">Attributive</label></th>
                     <td>The subject is the experiencer of an effect</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case13" value="case13"></td>
-                    <th><label for="case13">Productive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case13" value="case13"></td>
+                    <th><label class="form-check-label" for="case13">Productive</label></th>
                     <td>The subject is the creator of another noun</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case14" value="case14"></td>
-                    <th><label for="case14">Interpretative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case14" value="case14"></td>
+                    <th><label class="form-check-label" for="case14">Interpretative</label></th>
                     <td>The subject is a filter through which another noun is subjectively interpreted</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case15" value="case15"></td>
-                    <th><label for="case15">Originative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case15" value="case15"></td>
+                    <th><label class="form-check-label" for="case15">Originative</label></th>
                     <td>The subject is the source of another noun</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case16" value="case16"></td>
-                    <th><label for="case16">Interdependent</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case16" value="case16"></td>
+                    <th><label class="form-check-label" for="case16">Interdependent</label></th>
                     <td>The subject is in a mutually dependant relationship with another noun</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case17" value="case17"></td>
-                    <th><label for="case17">Partitive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case17" value="case17"></td>
+                    <th><label class="form-check-label" for="case17">Partitive</label></th>
                     <td>The subject is quantified within another noun</td>
                 </tr>
             </table>
         <p>Associative cases designate nouns that desribe other nouns.</p>
             <table>
                 <tr>
-                    <td><input type="radio" name="case" id="case18" value="case18"></td>
-                    <th><label for="case18">Applicative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case18" value="case18"></td>
+                    <th><label class="form-check-label" for="case18">Applicative</label></th>
                     <td>The subject is the intended use of another noun</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case19" value="case19"></td>
-                    <th><label for="case19">Purposive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case19" value="case19"></td>
+                    <th><label class="form-check-label" for="case19">Purposive</label></th>
                     <td>The subject is the general use of another noun</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case20" value="case20"></td>
-                    <th><label for="case20">Transmissive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case20" value="case20"></td>
+                    <th><label class="form-check-label" for="case20">Transmissive</label></th>
                     <td>The subject for whom another noun is intended to be the benefit or detriment</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case21" value="case21"></td>
-                    <th><label for="case21">Deferential</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case21" value="case21"></td>
+                    <th><label class="form-check-label" for="case21">Deferential</label></th>
                     <td>The subject for whom something is done in deference towards</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case22" value="case22"></td>
-                    <th><label for="case22">Contrastive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case22" value="case22"></td>
+                    <th><label class="form-check-label" for="case22">Contrastive</label></th>
                     <td>The subject is the expected subject to be used in the described scene, but is replaced by another noun</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case23" value="case23"></td>
-                    <th><label for="case23">Transpositive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case23" value="case23"></td>
+                    <th><label class="form-check-label" for="case23">Transpositive</label></th>
                     <td>Something is done by another noun in place of the subject doing it</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case24" value="case24"></td>
-                    <th><label for="case24">Commutative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case24" value="case24"></td>
+                    <th><label class="form-check-label" for="case24">Commutative</label></th>
                     <td>The subject is recieved in exchange for something else</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case25" value="case25"></td>
-                    <th><label for="case25">Comparitive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case25" value="case25"></td>
+                    <th><label class="form-check-label" for="case25">Comparitive</label></th>
                     <td>The subject acts in a certain way that is different than other nouns</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case26" value="case26"></td>
-                    <th><label for="case26">Considerative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case26" value="case26"></td>
+                    <th><label class="form-check-label" for="case26">Considerative</label></th>
                     <td>The subject is attributed a given view</td>
                 </tr>
             </table>
         <p>Adverbial cases mark nouns that act as adverbs to other words.</p>
             <table>
                 <tr>
-                    <td><input type="radio" name="case" id="case27" value="case27"></td>
-                    <th><label for="case27">Functive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case27" value="case27"></td>
+                    <th><label class="form-check-label" for="case27">Functive</label></th>
                     <td>The subject characterizes the manner in which an action is performed</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case28" value="case28"></td>
-                    <th><label for="case28">Transformative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case28" value="case28"></td>
+                    <th><label class="form-check-label" for="case28">Transformative</label></th>
                     <td>The subject is the end state of another object after a process</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case29" value="case29"></td>
-                    <th><label for="case29">Classificative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case29" value="case29"></td>
+                    <th><label class="form-check-label" for="case29">Classificative</label></th>
                     <td>The subject is a manner in which arranging is peformed</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case30" value="case30"></td>
-                    <th><label for="case30">Resultative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case30" value="case30"></td>
+                    <th><label class="form-check-label" for="case30">Resultative</label></th>
                     <td>The subject is the result of a prior state or action</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case31" value="case31"></td>
-                    <th><label for="case31">Consumptive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case31" value="case31"></td>
+                    <th><label class="form-check-label" for="case31">Consumptive</label></th>
                     <td>The subject is a consumed resource used in an action</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case32" value="case32"></td>
-                    <th><label for="case32">Concessive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case32" value="case32"></td>
+                    <th><label class="form-check-label" for="case32">Concessive</label></th>
                     <td>An action happened despite the existence of this subject</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case33" value="case33"></td>
-                    <th><label for="case33">Aversive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case33" value="case33"></td>
+                    <th><label class="form-check-label" for="case33">Aversive</label></th>
                     <td>An action happened to avoid the subject</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case34" value="case34"></td>
-                    <th><label for="case34">Conversive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case34" value="case34"></td>
+                    <th><label class="form-check-label" for="case34">Conversive</label></th>
                     <td>The subject is the exception to a statement</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case35" value="case35"></td>
-                    <th><label for="case35">Situative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case35" value="case35"></td>
+                    <th><label class="form-check-label" for="case35">Situative</label></th>
                     <td>The subject is a contextual cause for a given state</td>
                 </tr>
             </table>
         <p>Relational cases demonstrate a reltionship to other words.</p>
             <table>
                 <tr>
-                    <td><input type="radio" name="case" id="case36" value="case36"></td>
-                    <th><label for="case36">Pertinential</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case36" value="case36"></td>
+                    <th><label class="form-check-label" for="case36">Pertinential</label></th>
                     <td>A given word concerns the subject</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case37" value="case37"></td>
-                    <th><label for="case37">Descriptive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case37" value="case37"></td>
+                    <th><label class="form-check-label" for="case37">Descriptive</label></th>
                     <td>The subject characterizes another word</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case38" value="case38"></td>
-                    <th><label for="case38">Correlative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case38" value="case38"></td>
+                    <th><label class="form-check-label" for="case38">Correlative</label></th>
                     <td>The subject correlates with another word</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case39" value="case39"></td>
-                    <th><label for="case39">Compositive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case39" value="case39"></td>
+                    <th><label class="form-check-label" for="case39">Compositive</label></th>
                     <td>Another word is composed of the subject</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case40" value="case40"></td>
-                    <th><label for="case40">Comitative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case40" value="case40"></td>
+                    <th><label class="form-check-label" for="case40">Comitative</label></th>
                     <td>The subject accompanies another word</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case41" value="case41"></td>
-                    <th><label for="case41">Utilitative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case41" value="case41"></td>
+                    <th><label class="form-check-label" for="case41">Utilitative</label></th>
                     <td>The subject is being used by another word</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case42" value="case42"></td>
-                    <th><label for="case42">Predicative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case42" value="case42"></td>
+                    <th><label class="form-check-label" for="case42">Predicative</label></th>
                     <td>Another word depends upon the subject</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case43" value="case43"></td>
-                    <th><label for="case43">Relative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case43" value="case43"></td>
+                    <th><label class="form-check-label" for="case43">Relative</label></th>
                     <td>The subject is relative to another word</td>
                 </tr>
             </table>
         <p>Affinitive cases act as miscillaneous descriptors.</p>
             <table>
                 <tr>
-                    <td><input type="radio" name="case" id="case44" value="case44"></td>
-                    <th><label for="case44">Activative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case44" value="case44"></td>
+                    <th><label class="form-check-label" for="case44">Activative</label></th>
                     <td>The subject experiences a state of want</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case45" value="case45"></td>
-                    <th><label for="case45">Assimilative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case45" value="case45"></td>
+                    <th><label class="form-check-label" for="case45">Assimilative</label></th>
                     <td>The subject is compared to something which it is not</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case46" value="case46"></td>
-                    <th><label for="case46">Essive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case46" value="case46"></td>
+                    <th><label class="form-check-label" for="case46">Essive</label></th>
                     <td>The subject is compared to something which it is</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case47" value="case47"></td>
-                    <th><label for="case47">Terminative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case47" value="case47"></td>
+                    <th><label class="form-check-label" for="case47">Terminative</label></th>
                     <td>The subject is the goal of an action</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case48" value="case48"></td>
-                    <th><label for="case48">Selective</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case48" value="case48"></td>
+                    <th><label class="form-check-label" for="case48">Selective</label></th>
                     <td>The subject is a characteristic by which an action repeats</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case49" value="case49"></td>
-                    <th><label for="case49">Conformative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case49" value="case49"></td>
+                    <th><label class="form-check-label" for="case49">Conformative</label></th>
                     <td>An action is done in conformance with the subject</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case50" value="case50"></td>
-                    <th><label for="case50">Dependent</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case50" value="case50"></td>
+                    <th><label class="form-check-label" for="case50">Dependent</label></th>
                     <td>An event will only occur if the the subject occurs</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case51" value="case51"></td>
-                    <th><label for="case51">Vocative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case51" value="case51"></td>
+                    <th><label class="form-check-label" for="case51">Vocative</label></th>
                     <td>The subject is being addressed</td>
                 </tr>
             </table>
         <p>Spatio-Temporal cases of the first group refer to positions in space, although they can be used metaphorically in temporal senses.</p>
             <table>
                 <tr>
-                    <td><input type="radio" name="case" id="case52" value="case52"></td>
-                    <th><label for="case52">Locative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case52" value="case52"></td>
+                    <th><label class="form-check-label" for="case52">Locative</label></th>
                     <td>Something is situated or occurs in the subject</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case53" value="case53"></td>
-                    <th><label for="case53">Attendant</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case53" value="case53"></td>
+                    <th><label class="form-check-label" for="case53">Attendant</label></th>
                     <td>Something happens in the presence of the subject</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case54" value="case54"></td>
-                    <th><label for="case54">Allative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case54" value="case54"></td>
+                    <th><label class="form-check-label" for="case54">Allative</label></th>
                     <td>The subject is the target towards which an action is occuring</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case55" value="case55"></td>
-                    <th><label for="case55">Ablative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case55" value="case55"></td>
+                    <th><label class="form-check-label" for="case55">Ablative</label></th>
                     <td>The subject is the origin from which an action is receding</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case56" value="case56"></td>
-                    <th><label for="case56">Orientative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case56" value="case56"></td>
+                    <th><label class="form-check-label" for="case56">Orientative</label></th>
                     <td>The subject is the face towards which an action occurs</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case57" value="case57"></td>
-                    <th><label for="case57">Interrelative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case57" value="case57"></td>
+                    <th><label class="form-check-label" for="case57">Interrelative</label></th>
                     <td>Something happens in a location defined through spatial relation to the subject</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case58" value="case58"></td>
-                    <th><label for="case58">Intrative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case58" value="case58"></td>
+                    <th><label class="form-check-label" for="case58">Intrative</label></th>
                     <td>The subject is the boundary to an action</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case59" value="case59"></td>
-                    <th><label for="case59">Navigative</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case59" value="case59"></td>
+                    <th><label class="form-check-label" for="case59">Navigative</label></th>
                     <td>An action occurs along the subject</td>
                 </tr>
             </table>
         <p>Spatio-Temporal cases of the second group refer to positions in time, although they can be used metaphorically in spatial senses.</p>
             <table>
                 <tr>
-                    <td><input type="radio" name="case" id="case60" value="case60"></td>
-                    <th><label for="case60">Concursive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case60" value="case60"></td>
+                    <th><label class="form-check-label" for="case60">Concursive</label></th>
                     <td>The subject is the period of time during which an action occurs</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case61" value="case61"></td>
-                    <th><label for="case61">Assessive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case61" value="case61"></td>
+                    <th><label class="form-check-label" for="case61">Assessive</label></th>
                     <td>The subject is an increment of time or space per which an action occurs</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case62" value="case62"></td>
-                    <th><label for="case62">Periodic</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case62" value="case62"></td>
+                    <th><label class="form-check-label" for="case62">Periodic</label></th>
                     <td>The subject is a time frame in which an event occurs</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case63" value="case63"></td>
-                    <th><label for="case63">Prolapsive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case63" value="case63"></td>
+                    <th><label class="form-check-label" for="case63">Prolapsive</label></th>
                     <td>An event lasts the duration of the subject</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case64" value="case64"></td>
-                    <th><label for="case64">Precursive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case64" value="case64"></td>
+                    <th><label class="form-check-label" for="case64">Precursive</label></th>
                     <td>An event occurs before the subject</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case65" value="case65"></td>
-                    <th><label for="case65">Postcursive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case65" value="case65"></td>
+                    <th><label class="form-check-label" for="case65">Postcursive</label></th>
                     <td>An event occurs after the subject</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case66" value="case66"></td>
-                    <th><label for="case66">Elapsive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case66" value="case66"></td>
+                    <th><label class="form-check-label" for="case66">Elapsive</label></th>
                     <td>An event is separated from the present by the duration of the subject</td>
                 </tr>
                 <tr>
-                    <td><input type="radio" name="case" id="case67" value="case67"></td>
-                    <th><label for="case67">Prolimitive</label></th>
+                    <td><input type="radio" class="form-check-input" name="case" id="case67" value="case67"></td>
+                    <th><label class="form-check-label" for="case67">Prolimitive</label></th>
                     <td>An event terminates by the end of the subject</td>
                 </tr>
             </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let cases = document.getElementsByName("case");
     for (let i = 0; i < 68; i++) {
@@ -1099,52 +1095,52 @@ function phase8_2() {
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="ill" id="ill0" value="ill0"></td>
-                <th><label for="ill0">Assertive</label></th>
+                <td><input type="radio" class="form-check-input" name="ill" id="ill0" value="ill0"></td>
+                <th><label class="form-check-label" for="ill0">Assertive</label></th>
                 <td>The statement is a true claim about the world</td>
             </tr>
             <tr>
-                <td><input type="radio" name="ill" id="ill1" value="ill1"></td>
-                <th><label for="ill1">Directive</label></th>
+                <td><input type="radio" class="form-check-input" name="ill" id="ill1" value="ill1"></td>
+                <th><label class="form-check-label" for="ill1">Directive</label></th>
                 <td>The statement is a claim of commitment or a command</td>
             </tr>
             <tr>
-                <td><input type="radio" name="ill" id="ill2" value="ill2"></td>
-                <th><label for="ill2">Declarative</label></th>
+                <td><input type="radio" class="form-check-input" name="ill" id="ill2" value="ill2"></td>
+                <th><label class="form-check-label" for="ill2">Declarative</label></th>
                 <td>The statement is a declaration</td>
             </tr>
             <tr>
-                <td><input type="radio" name="ill" id="ill3" value="ill3"></td>
-                <th><label for="ill3">Interrogative</label></th>
+                <td><input type="radio" class="form-check-input" name="ill" id="ill3" value="ill3"></td>
+                <th><label class="form-check-label" for="ill3">Interrogative</label></th>
                 <td>The statement is made as a question for more information</td>
             </tr>
             <tr>
-                <td><input type="radio" name="ill" id="ill4" value="ill4"></td>
-                <th><label for="ill4">Verificative</label></th>
+                <td><input type="radio" class="form-check-input" name="ill" id="ill4" value="ill4"></td>
+                <th><label class="form-check-label" for="ill4">Verificative</label></th>
                 <td>The statement is made as a question for a boolean question</td>
             </tr>
             <tr>
-                <td><input type="radio" name="ill" id="ill5" value="ill5"></td>
-                <th><label for="ill5">Admonitive</label></th>
+                <td><input type="radio" class="form-check-input" name="ill" id="ill5" value="ill5"></td>
+                <th><label class="form-check-label" for="ill5">Admonitive</label></th>
                 <td>The statement is made as a warning</td>
             </tr>
             <tr>
-                <td><input type="radio" name="ill" id="ill6" value="ill6"></td>
-                <th><label for="ill6">Potentiative</label></th>
+                <td><input type="radio" class="form-check-input" name="ill" id="ill6" value="ill6"></td>
+                <th><label class="form-check-label" for="ill6">Potentiative</label></th>
                 <td>The statement is something that is hoped to occur</td>
             </tr>
             <tr>
-                <td><input type="radio" name="ill" id="ill7" value="ill7"></td>
-                <th><label for="ill7">Hortative</label></th>
+                <td><input type="radio" class="form-check-input" name="ill" id="ill7" value="ill7"></td>
+                <th><label class="form-check-label" for="ill7">Hortative</label></th>
                 <td>The statement is something that is wished for, but is not possible</td>
             </tr>
             <tr>
-                <td><input type="radio" name="ill" id="ill8" value="ill8"></td>
-                <th><label for="ill8">Conjectural</label></th>
+                <td><input type="radio" class="form-check-input" name="ill" id="ill8" value="ill8"></td>
+                <th><label class="form-check-label" for="ill8">Conjectural</label></th>
                 <td>If the statement were true, then some attached statement would be true</td>
             </tr>
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let ill = document.getElementsByName("ill");
     let validation = 0;
@@ -1178,52 +1174,52 @@ function phase8_2b() {
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="val" id="val0" value="val0"></td>
-                <th><label for="val0">Observational</label></th>
+                <td><input type="radio" class="form-check-input" name="val" id="val0" value="val0"></td>
+                <th><label class="form-check-label" for="val0">Observational</label></th>
                 <td>Present sensory knowledge or experience</td>
             </tr>
             <tr>
-                <td><input type="radio" name="val" id="val1" value="val1"></td>
-                <th><label for="val1">Recollective</label></th>
+                <td><input type="radio" class="form-check-input" name="val" id="val1" value="val1"></td>
+                <th><label class="form-check-label" for="val1">Recollective</label></th>
                 <td>Past sensory knowledge or experience</td>
             </tr>
             <tr>
-                <td><input type="radio" name="val" id="val2" value="val2"></td>
-                <th><label for="val2">Purportive</label></th>
+                <td><input type="radio" class="form-check-input" name="val" id="val2" value="val2"></td>
+                <th><label class="form-check-label" for="val2">Purportive</label></th>
                 <td>Knowledge from a potentially verifiable third party source</td>
             </tr>
             <tr>
-                <td><input type="radio" name="val" id="val3" value="val3"></td>
-                <th><label for="val3">Reportive</label></th>
+                <td><input type="radio" class="form-check-input" name="val" id="val3" value="val3"></td>
+                <th><label class="form-check-label" for="val3">Reportive</label></th>
                 <td>Knowledge directly from a third party source</td>
             </tr>
             <tr>
-                <td><input type="radio" name="val" id="val4" value="val4"></td>
-                <th><label for="val4">Unspecified</label></th>
+                <td><input type="radio" class="form-check-input" name="val" id="val4" value="val4"></td>
+                <th><label class="form-check-label" for="val4">Unspecified</label></th>
                 <td>Deliberately unspecified source</td>
             </tr>
             <tr>
-                <td><input type="radio" name="val" id="val5" value="val5"></td>
-                <th><label for="val5">Imaginary</label></th>
+                <td><input type="radio" class="form-check-input" name="val" id="val5" value="val5"></td>
+                <th><label class="form-check-label" for="val5">Imaginary</label></th>
                 <td>The statement is false</td>
             </tr>
             <tr>
-                <td><input type="radio" name="val" id="val6" value="val6"></td>
-                <th><label for="val6">Conventional</label></th>
+                <td><input type="radio" class="form-check-input" name="val" id="val6" value="val6"></td>
+                <th><label class="form-check-label" for="val6">Conventional</label></th>
                 <td>Collectively agreed upon traditional knowledge</td>
             </tr>
             <tr>
-                <td><input type="radio" name="val" id="val7" value="val7"></td>
-                <th><label for="val7">Intuitive</label></th>
+                <td><input type="radio" class="form-check-input" name="val" id="val7" value="val7"></td>
+                <th><label class="form-check-label" for="val7">Intuitive</label></th>
                 <td>Derived from intuition</td>
             </tr>
             <tr>
-                <td><input type="radio" name="val" id="val8" value="val8"></td>
-                <th><label for="val8">Inferential</label></th>
+                <td><input type="radio" class="form-check-input" name="val" id="val8" value="val8"></td>
+                <th><label class="form-check-label" for="val8">Inferential</label></th>
                 <td>Inferred from evidence</td>
             </tr>
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let val = document.getElementsByName("val");
     for (let i = 0; i < 9; i++) {
@@ -1252,32 +1248,32 @@ function phase9(p2) {
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="vMod" id="vMod0" value="vMod0"></td>
-                <th><label for="vMod0">Valence</label></th>
+                <td><input type="radio" class="form-check-input" name="vMod" id="vMod0" value="vMod0"></td>
+                <th><label class="form-check-label" for="vMod0">Valence</label></th>
                 <td>The Valence of a word shows what level of participation is performed by other parties in the described scene</td>
             </tr>
             <tr>
-                <td><input type="radio" name="vMod" id="vMod1" value="vMod1"></td>
-                <th><label for="vMod1">Phase</label></th>
+                <td><input type="radio" class="form-check-input" name="vMod" id="vMod1" value="vMod1"></td>
+                <th><label class="form-check-label" for="vMod1">Phase</label></th>
                 <td>The Phase of a word refers to the behavior of its duration</td>
             </tr>
             <tr>
-                <td><input type="radio" name="vMod" id="vMod2" value="vMod2"></td>
-                <th><label for="vMod2">Effect</label></th>
+                <td><input type="radio" class="form-check-input" name="vMod" id="vMod2" value="vMod2"></td>
+                <th><label class="form-check-label" for="vMod2">Effect</label></th>
                 <td>The Effect of the word demonstrates whether the situation benefits an involved party, or is to its detriment</td>
             </tr>
             <tr>
-                <td><input type="radio" name="vMod" id="vMod3" value="vMod3"></td>
-                <th><label for="vMod3">Level</label></th>
+                <td><input type="radio" class="form-check-input" name="vMod" id="vMod3" value="vMod3"></td>
+                <th><label class="form-check-label" for="vMod3">Level</label></th>
                 <td>The Level of a word describes how closely it is compared to something</td>
             </tr>
             <tr>
-                <td><input type="radio" name="vMod" id="vMod4" value="vMod4"></td>
-                <th><label for="vMod4">Aspect</label></th>
+                <td><input type="radio" class="form-check-input" name="vMod" id="vMod4" value="vMod4"></td>
+                <th><label class="form-check-label" for="vMod4">Aspect</label></th>
                 <td>The Aspect of the word refers to how it related to the contextual present</td>
             </tr>
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let vMod = document.getElementsByName("vMod");
     let choice = 0;
@@ -1319,52 +1315,52 @@ function phase9_1a(p2) {
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="valence" id="valence0" value="valence0"></td>
-                <th><label for="valence0">Monoactive</label></th>
+                <td><input type="radio" class="form-check-input" name="valence" id="valence0" value="valence0"></td>
+                <th><label class="form-check-label" for="valence0">Monoactive</label></th>
                 <td>No other parties are participating</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence1" value="valence01"></td>
-                <th><label for="valence1">Parallel</label></th>
+                <td><input type="radio" class="form-check-input" name="valence" id="valence1" value="valence01"></td>
+                <th><label class="form-check-label" for="valence1">Parallel</label></th>
                 <td>A second party is doing the same action as the subject</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence2" value="valence2"></td>
-                <th><label for="valence2">Corollary</label></th>
+                <td><input type="radio" class="form-check-input" name="valence" id="valence2" value="valence2"></td>
+                <th><label class="form-check-label" for="valence2">Corollary</label></th>
                 <td>A second party is doing a different action at the same time as the subject</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence3" value="valence3"></td>
-                <th><label for="valence3">Reciprocal</label></th>
+                <td><input type="radio" class="form-check-input" name="valence" id="valence3" value="valence3"></td>
+                <th><label class="form-check-label" for="valence3">Reciprocal</label></th>
                 <td>The parties are doing an action together</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence4" value="valence4"></td>
-                <th><label for="valence4">Complementary</label></th>
+                <td><input type="radio" class="form-check-input" name="valence" id="valence4" value="valence4"></td>
+                <th><label class="form-check-label" for="valence4">Complementary</label></th>
                 <td>A second party does a complimentary action to that of the subject</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence5" value="valence5"></td>
-                <th><label for="valence5">Duplicative</label></th>
+                <td><input type="radio" class="form-check-input" name="valence" id="valence5" value="valence5"></td>
+                <th><label class="form-check-label" for="valence5">Duplicative</label></th>
                 <td>A second party copies the action of the subject</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence6" value="valence6"></td>
-                <th><label for="valence6">Demonstrative</label></th>
+                <td><input type="radio" class="form-check-input" name="valence" id="valence6" value="valence6"></td>
+                <th><label class="form-check-label" for="valence6">Demonstrative</label></th>
                 <td>The subject demonstrates how to perform an action to a second party</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence7" value="valence7"></td>
-                <th><label for="valence7">Contingent</label></th>
+                <td><input type="radio" class="form-check-input" name="valence" id="valence7" value="valence7"></td>
+                <th><label class="form-check-label" for="valence7">Contingent</label></th>
                 <td>The subject performs an action, with the intent that a second party performs a sequential next action</td>
             </tr>
             <tr>
-                <td><input type="radio" name="valence" id="valence8" value="valence8"></td>
-                <th><label for="valence8">Participative</label></th>
+                <td><input type="radio" class="form-check-input" name="valence" id="valence8" value="valence8"></td>
+                <th><label class="form-check-label" for="valence8">Participative</label></th>
                 <td>Both parties participated in an action together</td>
             </tr>
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let valence = document.getElementsByName("valence");
     for (let i = 0; i < 9; i++) {
@@ -1396,52 +1392,52 @@ function phase9_1b(p2) {
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="phase" id="phase0" value="phase0"></td>
-                <th><label for="phase0">Punctual</label></th>
+                <td><input type="radio" class="form-check-input" name="phase" id="phase0" value="phase0"></td>
+                <th><label class="form-check-label" for="phase0">Punctual</label></th>
                 <td>There is a single instantaneous event</td>
             </tr>
             <tr>
-                <td><input type="radio" name="phase" id="phase1" value="phase1"></td>
-                <th><label for="phase1">Iterative</label></th>
+                <td><input type="radio" class="form-check-input" name="phase" id="phase1" value="phase1"></td>
+                <th><label class="form-check-label" for="phase1">Iterative</label></th>
                 <td>There are multiple iterations of an instantaneous event occurring rapidly</td>
             </tr>
             <tr>
-                <td><input type="radio" name="phase" id="phase2" value="phase2"></td>
-                <th><label for="phase2">Repetitive</label></th>
+                <td><input type="radio" class="form-check-input" name="phase" id="phase2" value="phase2"></td>
+                <th><label class="form-check-label" for="phase2">Repetitive</label></th>
                 <td>There are multiple iterations of a brief event occurring rapidly</td>
             </tr>
             <tr>
-                <td><input type="radio" name="phase" id="phase3" value="phase3"></td>
-                <th><label for="phase3">Intermittent</label></th>
+                <td><input type="radio" class="form-check-input" name="phase" id="phase3" value="phase3"></td>
+                <th><label class="form-check-label" for="phase3">Intermittent</label></th>
                 <td>There are multiple iterations of an instantaneous event occurring with a longer time between them </td>
             </tr>
             <tr>
-                <td><input type="radio" name="phase" id="phase4" value="phase4"></td>
-                <th><label for="phase4">Recurrent</label></th>
+                <td><input type="radio" class="form-check-input" name="phase" id="phase4" value="phase4"></td>
+                <th><label class="form-check-label" for="phase4">Recurrent</label></th>
                 <td>There are multiple iterations of a long event occurring with a long time between then </td>
             </tr>
             <tr>
-                <td><input type="radio" name="phase" id="phase5" value="phase5"></td>
-                <th><label for="phase5">Frequentative</label></th>
+                <td><input type="radio" class="form-check-input" name="phase" id="phase5" value="phase5"></td>
+                <th><label class="form-check-label" for="phase5">Frequentative</label></th>
                 <td>There are multiple iterations of an instantaneous event occurring rapidly, with longer pauses between sets of iterations </td>
             </tr>
             <tr>
-                <td><input type="radio" name="phase" id="phase6" value="phase6"></td>
-                <th><label for="phase6">Fragmentative</label></th>
+                <td><input type="radio" class="form-check-input" name="phase" id="phase6" value="phase6"></td>
+                <th><label class="form-check-label" for="phase6">Fragmentative</label></th>
                 <td>There are multiple iterations of an instantaneous event occurring rapidly, with longer pauses between the sets of iterations of randomly differing lengths </td>
             </tr>
             <tr>
-                <td><input type="radio" name="phase" id="phase7" value="phase7"></td>
-                <th><label for="phase7">Vacilltative</label></th>
+                <td><input type="radio" class="form-check-input" name="phase" id="phase7" value="phase7"></td>
+                <th><label class="form-check-label" for="phase7">Vacilltative</label></th>
                 <td>There are multiple iterations of a long event occurring rapidly, with longer pauses between the sets of iterations of randomly differing lengths </td>
             </tr>
             <tr>
-                <td><input type="radio" name="phase" id="phase8" value="phase8"></td>
-                <th><label for="phase8">Fluctuative</label></th>
+                <td><input type="radio" class="form-check-input" name="phase" id="phase8" value="phase8"></td>
+                <th><label class="form-check-label" for="phase8">Fluctuative</label></th>
                 <td>There are multiple iterations of both long and instantaneous versions of the event, with both short and long pauses between them, in random sequence</td>
             </tr>
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let phase = document.getElementsByName("phase");
     for (let i = 0; i < 9; i++) {
@@ -1473,52 +1469,52 @@ function phase9_1c(p2) {
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="effect" id="effect0" value="effect0"></td>
-                <th><label for="effect0">Beneficial to Speaker</label></th>
+                <td><input type="radio" class="form-check-input" name="effect" id="effect0" value="effect0"></td>
+                <th><label class="form-check-label" for="effect0">Beneficial to Speaker</label></th>
                 <td></td>
             </tr>
             <tr>
-                <td><input type="radio" name="effect" id="effect1" value="effect1"></td>
-                <th><label for="effect1">Beneficial to Addressee</label></th>
+                <td><input type="radio" class="form-check-input" name="effect" id="effect1" value="effect1"></td>
+                <th><label class="form-check-label" for="effect1">Beneficial to Addressee</label></th>
                 <td></td>
             </tr>
             <tr>
-                <td><input type="radio" name="effect" id="effect2" value="effect2"></td>
-                <th><label for="effect2">Beneficial to Third Party</label></th>
+                <td><input type="radio" class="form-check-input" name="effect" id="effect2" value="effect2"></td>
+                <th><label class="form-check-label" for="effect2">Beneficial to Third Party</label></th>
                 <td></td>
             </tr>
             <tr>
-                <td><input type="radio" name="effect" id="effect3" value="effect3"></td>
-                <th><label for="effect3">Beneficial to Self</label></th>
+                <td><input type="radio" class="form-check-input" name="effect" id="effect3" value="effect3"></td>
+                <th><label class="form-check-label" for="effect3">Beneficial to Self</label></th>
                 <td>Beneficial to the word itself</td>
             </tr>
             <tr>
-                <td><input type="radio" name="effect" id="effect4" value="effect4"></td>
-                <th><label for="effect4">Unknown Benefit</label></th>
+                <td><input type="radio" class="form-check-input" name="effect" id="effect4" value="effect4"></td>
+                <th><label class="form-check-label" for="effect4">Unknown Benefit</label></th>
                 <td>The beneficial status is unknown or irrelevant</td>
             </tr>
             <tr>
-                <td><input type="radio" name="effect" id="effect5" value="effect5"></td>
-                <th><label for="effect5">Detrimental to Self</label></th>
+                <td><input type="radio" class="form-check-input" name="effect" id="effect5" value="effect5"></td>
+                <th><label class="form-check-label" for="effect5">Detrimental to Self</label></th>
                 <td>Detrimental to the word itself</td>
             </tr>
             <tr>
-                <td><input type="radio" name="effect" id="effect6" value="effect6"></td>
-                <th><label for="effect6">Detrimental to Third Party</label></th>
+                <td><input type="radio" class="form-check-input" name="effect" id="effect6" value="effect6"></td>
+                <th><label class="form-check-label" for="effect6">Detrimental to Third Party</label></th>
                 <td></td>
             </tr>
             <tr>
-                <td><input type="radio" name="effect" id="effect7" value="effect7"></td>
-                <th><label for="effect7">Detrimental to Addressee</label></th>
+                <td><input type="radio" class="form-check-input" name="effect" id="effect7" value="effect7"></td>
+                <th><label class="form-check-label" for="effect7">Detrimental to Addressee</label></th>
                 <td></td>
             </tr>
             <tr>
-                <td><input type="radio" name="effect" id="effect8" value="effect8"></td>
-                <th><label for="effect8">Detrimental to Speaker</label></th>
+                <td><input type="radio" class="form-check-input" name="effect" id="effect8" value="effect8"></td>
+                <th><label class="form-check-label" for="effect8">Detrimental to Speaker</label></th>
                 <td></td>
             </tr>
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let effect = document.getElementsByName("effect");
     for (let i = 0; i < 9; i++) {
@@ -1550,52 +1546,52 @@ function phase9_1d(p2) {
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="level" id="level0" value="level0"></td>
-                <th><label for="level0">Minimal</label></th>
+                <td><input type="radio" class="form-check-input" name="level" id="level0" value="level0"></td>
+                <th><label class="form-check-label" for="level0">Minimal</label></th>
                 <td>The comparison is minimally possible for the subject</td>
             </tr>
             <tr>
-                <td><input type="radio" name="level" id="level1" value="level1"></td>
-                <th><label for="level1">Subequative</label></th>
+                <td><input type="radio" class="form-check-input" name="level" id="level1" value="level1"></td>
+                <th><label class="form-check-label" for="level1">Subequative</label></th>
                 <td>The standard of the comparison is less than or up to achievable for the subject</td>
             </tr>
             <tr>
-                <td><input type="radio" name="level" id="level2" value="level2"></td>
-                <th><label for="level2">Inferior</label></th>
+                <td><input type="radio" class="form-check-input" name="level" id="level2" value="level2"></td>
+                <th><label class="form-check-label" for="level2">Inferior</label></th>
                 <td>The comparison of the subject is the lowest ever recorded for the standard</td>
             </tr>
             <tr>
-                <td><input type="radio" name="level" id="level3" value="level3"></td>
-                <th><label for="level3">Deficient</label></th>
+                <td><input type="radio" class="form-check-input" name="level" id="level3" value="level3"></td>
+                <th><label class="form-check-label" for="level3">Deficient</label></th>
                 <td>The comparison of the subject is below the standard</td>
             </tr>
             <tr>
-                <td><input type="radio" name="level" id="level4" value="level4"></td>
-                <th><label for="level4">Equative</label></th>
+                <td><input type="radio" class="form-check-input" name="level" id="level4" value="level4"></td>
+                <th><label class="form-check-label" for="level4">Equative</label></th>
                 <td>The comparison is at the standard for the subject</td>
             </tr>
             <tr>
-                <td><input type="radio" name="level" id="level5" value="level5"></td>
-                <th><label for="level5">Surpassive</label></th>
+                <td><input type="radio" class="form-check-input" name="level" id="level5" value="level5"></td>
+                <th><label class="form-check-label" for="level5">Surpassive</label></th>
                 <td>The comparison of the subject is above the standard</td>
             </tr>
             <tr>
-                <td><input type="radio" name="level" id="level6" value="level6"></td>
-                <th><label for="level6">Superlative</label></th>
+                <td><input type="radio" class="form-check-input" name="level" id="level6" value="level6"></td>
+                <th><label class="form-check-label" for="level6">Superlative</label></th>
                 <td>The comparison of the subject is the highest ever recorded for the standard</td>
             </tr>
             <tr>
-                <td><input type="radio" name="level" id="level7" value="level7"></td>
-                <th><label for="level7">Superequative</label></th>
+                <td><input type="radio" class="form-check-input" name="level" id="level7" value="level7"></td>
+                <th><label class="form-check-label" for="level7">Superequative</label></th>
                 <td>The comparison of the subject can be at or above the standard</td>
             </tr>
             <tr>
-                <td><input type="radio" name="level" id="level8" value="level8"></td>
-                <th><label for="level8">Maximal</label></th>
+                <td><input type="radio" class="form-check-input" name="level" id="level8" value="level8"></td>
+                <th><label class="form-check-label" for="level8">Maximal</label></th>
                 <td>The comparison is maximally possible for the subject</td>
             </tr>
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let level = document.getElementsByName("level");
     for (let i = 0; i < 9; i++) {
@@ -1627,187 +1623,187 @@ function phase9_1e(p2) {
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect0" value="aspect0"></td>
-                <th><label for="aspect0">Retrospective</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect0" value="aspect0"></td>
+                <th><label class="form-check-label" for="aspect0">Retrospective</label></th>
                 <td>The action has been done</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect1" value="aspect1"></td>
-                <th><label for="aspect1">Prospective</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect1" value="aspect1"></td>
+                <th><label class="form-check-label" for="aspect1">Prospective</label></th>
                 <td>The action will be done</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect2" value="aspect2"></td>
-                <th><label for="aspect2">Habitual</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect2" value="aspect2"></td>
+                <th><label class="form-check-label" for="aspect2">Habitual</label></th>
                 <td>The action is in a state of continuing</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect3" value="aspect3"></td>
-                <th><label for="aspect3">Progressive</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect3" value="aspect3"></td>
+                <th><label class="form-check-label" for="aspect3">Progressive</label></th>
                 <td>The action is is currently occurring</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect4" value="aspect4"></td>
-                <th><label for="aspect4">Imminent</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect4" value="aspect4"></td>
+                <th><label class="form-check-label" for="aspect4">Imminent</label></th>
                 <td>The action will imminently occur</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect5" value="aspect5"></td>
-                <th><label for="aspect5">Precessive</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect5" value="aspect5"></td>
+                <th><label class="form-check-label" for="aspect5">Precessive</label></th>
                 <td>The action has just occurred</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect6" value="aspect6"></td>
-                <th><label for="aspect6">Regulative</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect6" value="aspect6"></td>
+                <th><label class="form-check-label" for="aspect6">Regulative</label></th>
                 <td>Party/ies are engaged in the performance of the action</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect7" value="aspect7"></td>
-                <th><label for="aspect7">Summative</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect7" value="aspect7"></td>
+                <th><label class="form-check-label" for="aspect7">Summative</label></th>
                 <td>The action has already been performed</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect8" value="aspect8"></td>
-                <th><label for="aspect8">Anticipatory</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect8" value="aspect8"></td>
+                <th><label class="form-check-label" for="aspect8">Anticipatory</label></th>
                 <td>The action has not yet been performed</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect9" value="aspect9"></td>
-                <th><label for="aspect9">Resumptive</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect9" value="aspect9"></td>
+                <th><label class="form-check-label" for="aspect9">Resumptive</label></th>
                 <td>The action is resumed</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect10" value="aspect10"></td>
-                <th><label for="aspect10">Cessative</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect10" value="aspect10"></td>
+                <th><label class="form-check-label" for="aspect10">Cessative</label></th>
                 <td>The action has ceased</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect11" value="aspect11"></td>
-                <th><label for="aspect11">Pausal</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect11" value="aspect11"></td>
+                <th><label class="form-check-label" for="aspect11">Pausal</label></th>
                 <td>The action has paused</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect12" value="aspect12"></td>
-                <th><label for="aspect12">Regressive</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect12" value="aspect12"></td>
+                <th><label class="form-check-label" for="aspect12">Regressive</label></th>
                 <td>After a hiatus caused by an intervening event, the action has resumed</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect13" value="aspect13"></td>
-                <th><label for="aspect13">Preclusive</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect13" value="aspect13"></td>
+                <th><label class="form-check-label" for="aspect13">Preclusive</label></th>
                 <td>All steps of the action have been performed together</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect14" value="aspect14"></td>
-                <th><label for="aspect14">Continuative</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect14" value="aspect14"></td>
+                <th><label class="form-check-label" for="aspect14">Continuative</label></th>
                 <td>The action is still continuing</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect15" value="aspect15"></td>
-                <th><label for="aspect15">Incessative</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect15" value="aspect15"></td>
+                <th><label class="form-check-label" for="aspect15">Incessative</label></th>
                 <td>The action continues without stopping</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect16" value="aspect16"></td>
-                <th><label for="aspect16">Experiential</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect16" value="aspect16"></td>
+                <th><label class="form-check-label" for="aspect16">Experiential</label></th>
                 <td>The action occurs at some point in one's experience</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect17" value="aspect17"></td>
-                <th><label for="aspect17">Interruptive</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect17" value="aspect17"></td>
+                <th><label class="form-check-label" for="aspect17">Interruptive</label></th>
                 <td>The action continued until being interrupted</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect18" value="aspect18"></td>
-                <th><label for="aspect18">Preemptive</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect18" value="aspect18"></td>
+                <th><label class="form-check-label" for="aspect18">Preemptive</label></th>
                 <td>The action finally occurred</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect19" value="aspect19"></td>
-                <th><label for="aspect19">Climactic</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect19" value="aspect19"></td>
+                <th><label class="form-check-label" for="aspect19">Climactic</label></th>
                 <td>The action has occurred for the final time</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect20" value="aspect20"></td>
-                <th><label for="aspect20">Dilatory</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect20" value="aspect20"></td>
+                <th><label class="form-check-label" for="aspect20">Dilatory</label></th>
                 <td>The finishing of the action was delayed</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect21" value="aspect21"></td>
-                <th><label for="aspect21">Temporary</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect21" value="aspect21"></td>
+                <th><label class="form-check-label" for="aspect21">Temporary</label></th>
                 <td>The action only applies temporarily</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect22" value="aspect22"></td>
-                <th><label for="aspect22">Expenditive</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect22" value="aspect22"></td>
+                <th><label class="form-check-label" for="aspect22">Expenditive</label></th>
                 <td>The action consumes all of the performer’s time</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect23" value="aspect23"></td>
-                <th><label for="aspect23">Limitive</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect23" value="aspect23"></td>
+                <th><label class="form-check-label" for="aspect23">Limitive</label></th>
                 <td>The action was performed just in time</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect24" value="aspect24"></td>
-                <th><label for="aspect24">Expeditive</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect24" value="aspect24"></td>
+                <th><label class="form-check-label" for="aspect24">Expeditive</label></th>
                 <td>The action was performed in a hurry</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect25" value="aspect25"></td>
-                <th><label for="aspect25">Protractive</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect25" value="aspect25"></td>
+                <th><label class="form-check-label" for="aspect25">Protractive</label></th>
                 <td>The action has been occurring for a long period of time</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect26" value="aspect26"></td>
-                <th><label for="aspect26">Preparatory</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect26" value="aspect26"></td>
+                <th><label class="form-check-label" for="aspect26">Preparatory</label></th>
                 <td>The action was done in preparation for another action</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect27" value="aspect27"></td>
-                <th><label for="aspect27">Disclusive</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect27" value="aspect27"></td>
+                <th><label class="form-check-label" for="aspect27">Disclusive</label></th>
                 <td>The action reveals a piece of information</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect28" value="aspect28"></td>
-                <th><label for="aspect28">Conclusive</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect28" value="aspect28"></td>
+                <th><label class="form-check-label" for="aspect28">Conclusive</label></th>
                 <td>The attached statement is the direct outcome of the action</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect29" value="aspect29"></td>
-                <th><label for="aspect29">Culminative</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect29" value="aspect29"></td>
+                <th><label class="form-check-label" for="aspect29">Culminative</label></th>
                 <td>The action is the result of a long set of steps</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect30" value="aspect30"></td>
-                <th><label for="aspect30">Intermediative</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect30" value="aspect30"></td>
+                <th><label class="form-check-label" for="aspect30">Intermediative</label></th>
                 <td>The action occurred at some point during another event</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect31" value="aspect31"></td>
-                <th><label for="aspect31">Tardative</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect31" value="aspect31"></td>
+                <th><label class="form-check-label" for="aspect31">Tardative</label></th>
                 <td>The action loses intensity over time</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect32" value="aspect32"></td>
-                <th><label for="aspect32">Transitional</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect32" value="aspect32"></td>
+                <th><label class="form-check-label" for="aspect32">Transitional</label></th>
                 <td>The action is the first step in a preparatory process</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect33" value="aspect33"></td>
-                <th><label for="aspect33">Intercommutative</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect33" value="aspect33"></td>
+                <th><label class="form-check-label" for="aspect33">Intercommutative</label></th>
                 <td>The action is done in reciprocation</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect34" value="aspect34"></td>
-                <th><label for="aspect34">Motive</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect34" value="aspect34"></td>
+                <th><label class="form-check-label" for="aspect34">Motive</label></th>
                 <td>Participation in the action requires that party/ies be absent from the present context</td>
             </tr>
             <tr>
-                <td><input type="radio" name="aspect" id="aspect35" value="aspect35"></td>
-                <th><label for="aspect35">Sequential</label></th>
+                <td><input type="radio" class="form-check-input" name="aspect" id="aspect35" value="aspect35"></td>
+                <th><label class="form-check-label" for="aspect35">Sequential</label></th>
                 <td>The action is a set of identical instances of one action, that together progress along some goal</td>
             </tr>
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let aspect = document.getElementsByName("aspect");
     for (let i = 0; i < 36; i++) {
@@ -1843,37 +1839,37 @@ function phase9_2a(aspect) {
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="mood" id="mood0" value="mood0"></td>
-                <th><label for="mood0">Factual</label></th>
+                <td><input type="radio" class="form-check-input" name="mood" id="mood0" value="mood0"></td>
+                <th><label class="form-check-label" for="mood0">Factual</label></th>
                 <td>The statement is certain and any underlying presumption are true</td>
             </tr>
             <tr>
-                <td><input type="radio" name="mood" id="mood1" value="mood1"></td>
-                <th><label for="mood1">Subjunctive</label></th>
+                <td><input type="radio" class="form-check-input" name="mood" id="mood1" value="mood1"></td>
+                <th><label class="form-check-label" for="mood1">Subjunctive</label></th>
                 <td>The statement is uncertain, but the underlying presumptions are certain</td>
             </tr>
             <tr>
-                <td><input type="radio" name="mood" id="mood2" value="mood2"></td>
-                <th><label for="mood2">Assumptive</label></th>
+                <td><input type="radio" class="form-check-input" name="mood" id="mood2" value="mood2"></td>
+                <th><label class="form-check-label" for="mood2">Assumptive</label></th>
                 <td>Whether the statement will be true or not depends on the currently unknown underlying conditions</td>
             </tr>
             <tr>
-                <td><input type="radio" name="mood" id="mood3" value="mood3"></td>
-                <th><label for="mood3">Speculative</label></th>
+                <td><input type="radio" class="form-check-input" name="mood" id="mood3" value="mood3"></td>
+                <th><label class="form-check-label" for="mood3">Speculative</label></th>
                 <td>The underlying conditions are of unknown status, and if true, the statement would still be uncertain</td>
             </tr>
             <tr>
-                <td><input type="radio" name="mood" id="mood4" value="mood4"></td>
-                <th><label for="mood4">Counterfactive</label></th>
+                <td><input type="radio" class="form-check-input" name="mood" id="mood4" value="mood4"></td>
+                <th><label class="form-check-label" for="mood4">Counterfactive</label></th>
                 <td>The underlying conditions are false but if they were true, the statement would be true</td>
             </tr>
             <tr>
-                <td><input type="radio" name="mood" id="mood5" value="mood5"></td>
-                <th><label for="mood5">Hypothetical</label></th>
+                <td><input type="radio" class="form-check-input" name="mood" id="mood5" value="mood5"></td>
+                <th><label class="form-check-label" for="mood5">Hypothetical</label></th>
                 <td>The underlying conditions are false, and even if they were true, it is unknown whether or not the statement would be true</td>
             </tr>
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let mood = document.getElementsByName("mood");
     for (let i = 0; i < 6; i++) {
@@ -1910,37 +1906,37 @@ function phase9_2b(aspect) {
     main.innerHTML = `<form>
         <table>
             <tr>
-                <td><input type="radio" name="cscope" id="cscope0" value="cscope0"></td>
-                <th><label for="cscope0">Natural</label></th>
+                <td><input type="radio" class="form-check-input" name="cscope" id="cscope0" value="cscope0"></td>
+                <th><label class="form-check-label" for="cscope0">Natural</label></th>
                 <td>The case is given by another word, or otherwise, this is the main subject of the verb. If you chose a case of the Relational or Appositive cases, this scope should be selected</td>
             </tr>
             <tr>
-                <td><input type="radio" name="cscope" id="cscope1" value="cscope1"></td>
-                <th><label for="cscope1">Antecedent</label></th>
+                <td><input type="radio" class="form-check-input" name="cscope" id="cscope1" value="cscope1"></td>
+                <th><label class="form-check-label" for="cscope1">Antecedent</label></th>
                 <td>The case of the word applies to all other unmarked words</td>
             </tr>
             <tr>
-                <td><input type="radio" name="cscope" id="cscope2" value="cscope2"></td>
-                <th><label for="cscope2">Subaltern</label></th>
+                <td><input type="radio" class="form-check-input" name="cscope" id="cscope2" value="cscope2"></td>
+                <th><label class="form-check-label" for="cscope2">Subaltern</label></th>
                 <td>The clauses of words with the Qualifier case-scope refer to this</td>
             </tr>
             <tr>
-                <td><input type="radio" name="cscope" id="cscope3" value="cscope3"></td>
-                <th><label for="cscope3">Qualifier</label></th>
+                <td><input type="radio" class="form-check-input" name="cscope" id="cscope3" value="cscope3"></td>
+                <th><label class="form-check-label" for="cscope3">Qualifier</label></th>
                 <td>This word refers to words with the Subaltern case-scope</td>
             </tr>
             <tr>
-                <td><input type="radio" name="cscope" id="cscope4" value="cscope4"></td>
-                <th><label for="cscope4">Precedent</label></th>
+                <td><input type="radio" class="form-check-input" name="cscope" id="cscope4" value="cscope4"></td>
+                <th><label class="form-check-label" for="cscope4">Precedent</label></th>
                 <td>The case of this word associates only with the immediate next word</td>
             </tr>
             <tr>
-                <td><input type="radio" name="cscope" id="cscope5" value="cscope5"></td>
-                <th><label for="cscope5">Successive</label></th>
+                <td><input type="radio" class="form-check-input" name="cscope" id="cscope5" value="cscope5"></td>
+                <th><label class="form-check-label" for="cscope5">Successive</label></th>
                 <td>The case of this word associates only with the immediately previous word</td>
             </tr>
         </table>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let cscope = document.getElementsByName("cscope");
     for (let i = 0; i < 9; i++) {
@@ -1959,42 +1955,42 @@ function phase10() {
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<p>If you've chosen an affix that you want to add, enter it below:</p>
     <form>
-        <input type="text" id="affix" placeholder="-xmpl">
+        <input type="text" class="form-control" id="affix" placeholder="-xmpl">
         <p>You can choose one of the degrees given for the affix in the document to interpret the affix, or choose degree 0 if you want to indicate the entire overall concept of the affix, in situations where it would make sense.</p>
-            <input type="radio" name="degree" id="degree0" value="degree0"><label for="degree0">0</label>
-            <input type="radio" name="degree" id="degree1" value="degree1"><label for="degree1">1</label>
-            <input type="radio" name="degree" id="degree2" value="degree2"><label for="degree2">2</label>
-            <input type="radio" name="degree" id="degree3" value="degree3"><label for="degree3">3</label>
-            <input type="radio" name="degree" id="degree4" value="degree4"><label for="degree4">4</label>
-            <input type="radio" name="degree" id="degree5" value="degree5"><label for="degree5">5</label>
-            <input type="radio" name="degree" id="degree6" value="degree6"><label for="degree6">6</label>
-            <input type="radio" name="degree" id="degree7" value="degree7"><label for="degree7">7</label>
-            <input type="radio" name="degree" id="degree8" value="degree8"><label for="degree8">8</label>
-            <input type="radio" name="degree" id="degree9" value="degree9"><label for="degree9">9</label>
+            <input type="radio" class="form-check-input" name="degree" id="degree0" value="degree0"><label class="form-check-label" for="degree0">0</label>
+            <input type="radio" class="form-check-input" name="degree" id="degree1" value="degree1"><label class="form-check-label" for="degree1">1</label>
+            <input type="radio" class="form-check-input" name="degree" id="degree2" value="degree2"><label class="form-check-label" for="degree2">2</label>
+            <input type="radio" class="form-check-input" name="degree" id="degree3" value="degree3"><label class="form-check-label" for="degree3">3</label>
+            <input type="radio" class="form-check-input" name="degree" id="degree4" value="degree4"><label class="form-check-label" for="degree4">4</label>
+            <input type="radio" class="form-check-input" name="degree" id="degree5" value="degree5"><label class="form-check-label" for="degree5">5</label>
+            <input type="radio" class="form-check-input" name="degree" id="degree6" value="degree6"><label class="form-check-label" for="degree6">6</label>
+            <input type="radio" class="form-check-input" name="degree" id="degree7" value="degree7"><label class="form-check-label" for="degree7">7</label>
+            <input type="radio" class="form-check-input" name="degree" id="degree8" value="degree8"><label class="form-check-label" for="degree8">8</label>
+            <input type="radio" class="form-check-input" name="degree" id="degree9" value="degree9"><label class="form-check-label" for="degree9">9</label>
         <p>Then, choose the type of the affix:</p>
         <table>
             <tr>
-                <td><input type="radio" name="affixtype" id="affixtype0" value="affixtype0"></td>
-                <th><label for="affixtype0">Type 1</label></th>
+                <td><input type="radio" class="form-check-input" name="affixtype" id="affixtype0" value="affixtype0"></td>
+                <th><label class="form-check-label" for="affixtype0">Type 1</label></th>
                 <td>The affix merely incidentally describes the word</td>
             </tr>
             <tr>
-                <td><input type="radio" name="affixtype" id="affixtype1" value="affixtype1"></td>
-                <th><label for="affixtype1">Type 2</label></th>
+                <td><input type="radio" class="form-check-input" name="affixtype" id="affixtype1" value="affixtype1"></td>
+                <th><label class="form-check-label" for="affixtype1">Type 2</label></th>
                 <td>The  affix's description of the word is integral to its meaning</td>
             </tr>
             <tr>
-                <td><input type="radio" name="affixtype" id="affixtype2" value="affixtype2"></td>
-                <th><label for="affixtype2">Type 3</label></th>
+                <td><input type="radio" class="form-check-input" name="affixtype" id="affixtype2" value="affixtype2"></td>
+                <th><label class="form-check-label" for="affixtype2">Type 3</label></th>
                 <td>The meaning of the affix describes the next affix, unless it's the last affix used, in which case it applies to the affix directly before it</td>
             </tr>
         </table>
         <p>Additionally, please check the box below if the affix is meant to only apply to the stem of the word, not to the rest of the word's meaning as well.</p>
-        <input type="checkbox" name="slot" id="slot">
+        <input type="checkbox" class="form-check-input" name="slot" id="slot">
         <br>
-        <button id="add">Add affix to word</button>
+        <button class="btn btn-primary" id="add">Add affix to word</button>
         <br>
-        <button id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let add = document.getElementById("add");
     add.addEventListener('click', affixModifyer);

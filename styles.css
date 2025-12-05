@@ -1,0 +1,86 @@
+* {
+    font-family: 'Times New Roman', Times, serif;
+    color: #4b6471;
+    background-color: #ffb764;
+}
+
+#introp {
+    margin-bottom: 0;
+}
+
+#lowerHalf, header, footer, .nonmain {
+    padding: 1em;
+}
+
+#wordTemplate {
+    display: block;
+    background: white;
+    padding-left: 1em;
+    padding-right: 1em;
+}
+
+a:link, a:visited {
+    color: #480ba9;
+}
+
+span {
+    background: white;
+}
+
+input {
+    display: inline !important;
+}
+
+#nextStep, #nextStep * {
+    width: 31.113pt;
+    background-color: #480ba9;
+    border-color: #480ba9;
+}
+
+#nextStep {
+    width: fit-content;
+}
+
+#backToHome, #backToHome * {
+    width: 31.113pt;
+    background-color: #480ba9;
+    border-color: #480ba9;
+}
+
+#backToHome {
+    width: fit-content;
+}
+
+button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+form svg {
+    margin-left: .5em;
+    fill: white;
+}
+
+a svg {
+    margin-right: .5em;
+    fill: white;
+}
+
+#add {
+    background-color: #480ba9;
+    border-color: #480ba9;
+    margin-top: 1em;
+    margin-bottom: 2em;
+}
+
+header h3 {
+    text-align: center;
+    font-weight: bold;
+}
+
+.question {
+    font-weight: bold;
+    font-size: large;
+    padding-top: 1em;
+}
