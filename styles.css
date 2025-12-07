@@ -20,7 +20,7 @@
 }
 
 a:link, a:visited {
-    color: #480ba9;
+    color: #480ba9 !important;
 }
 
 span {
@@ -83,4 +83,38 @@ header h3 {
     font-weight: bold;
     font-size: large;
     padding-top: 1em;
+}
+
+th, td {
+    vertical-align: top;
+}
+
+.accordion-flush * {
+    padding: 0 !important;
+    font-family: 'Times New Roman', Times, serif !important;
+    color: #4b6471 !important;
+    background-color: #ffb764 !important;
+    fill: #4b6471 !important;
+    box-shadow: none;
+}
+
+.accordion-button[aria-expanded="true"] {
+    box-shadow: none !important;
+}
+
+.accordion-button:after {
+    background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%234b6471'><path fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/></svg>") !important;
+}
+
+.accordion-collapse {
+    background-color: #fac68b !important;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #4b6471;
+    border-radius: 1em !important;
+    padding: 4px !important;
+}
+
+.accordion-collapse b {
+    background-color: #fac68b !important;;
 }

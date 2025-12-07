@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', function(){
     nav9.addEventListener("click", phase9);*/
     //phase1();
     //#####TESTING ONLY##### replacing default phase1() with whichever phase is being worked on
-    phase1();
+    phase3();
 });
 
 //Still needs to be dealth with: 1.2, 2.2, 3.6.1, 3.10, 4.2.11-4.2.12, cases change where box8 has y or w, 4.7.7, 4.9.7, 4.11, 5.1.4, 5.2.7, 5.5.3, what happens with the first valence, alternative forms of effect and third column aspect, when does mood become y instead of w, 5.7.2, 5.8, format, why the first validation's vowel is placed in parentheses, 6.2-end, 7.6-7, 8, 9, 10, 11
@@ -28,12 +28,34 @@ document.addEventListener('DOMContentLoaded', function(){
 function phase1() {
     
     let guide = document.getElementById("guideText");
-    guide.innerHTML = `To start, you need a root from the <a href="https://ithkuil.net/newithkuil_lexicon.pdf">Lexicon</a>. This will encompass the main noun or verb that is your subject.`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+                        <div class="accordion-item">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#rootintro" aria-expanded="false" aria-controls="rootintro">
+                            <p>To start, you need a root from the <a target="_blank" href="https://ithkuil.net/newithkuil_lexicon.pdf">Lexicon</a>. This will encompass the main noun or verb that is your subject.</p>
+                            </button>
+                            <div id="rootintro" class="accordion-collapse collapse">
+                            The root forms the semantic basis from which actual noun/verb stems are derived. The root consists of a consonantal form, Cr, which occupies Slot III in the above morphological formula.  It is comprised of one to five consonants (e.g., -k-, -st-, -ntr-, -pstw-, -rmzgl-). The  phonotactic constraints (see Sec. 1.5) of the language allow for over 33,000 possible roots.
+                            <br>
+                            The root is the basic semantic unit.  For example, the root -DN- is is a root whose semantic referent is ‘NAME/DESIGNATION/LABEL’. Functional word-stems (or simply stems) are generated from the root via instantiation of the VV- vocalic affix in Slot II, as described in Sec. 2.4.3 below.  However, before we can discuss Stems, it is necessary to first understand the notion of the “formative”, so that readers will understand why all stems in the language function equally as both nouns and verbs, and have both nominal and verbal meanings.
+                            </div>
+                        </div>
+                    </div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form id="rootForm">
         <input type="text" class="form-control" id="root" placeholder="root">
-        <br>
-        <p>Next, pick your stem. There will be three shown, or you could pick "stem zero" to refer to the overall concept of your root.</p>
+        <br><br>
+        <div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#stemintro" aria-expanded="false" aria-controls="stemintro">
+                <p>Next, pick your stem. There will be three shown, or you could pick "stem zero" to refer to the overall concept of your root.</p>
+                </button>
+                <div id="stemintro" class="accordion-collapse collapse">
+                    Each root has three stems, shown by the vowel-form VR in Slot II of the morphological formula in Sec. 2.3 above.  It is at the level of stem that roots become actual words with instantiated meaning.  For example, the first stem of our root -DN- would be -adn-, meaning “(to be) a name [plus the entity named]; [for something/someone] to be named/called something”.  The second stem of this root would be -edn-, meaning “(to be) a designation or reference [plus the entity so designated]; [for an entity] to (be) refer(ed) to as”, and the third stem of the root would be -udn-, meaning “(to be) a label [plus the entity so labeled]; [for an entity] to (be) label(ed) as”.
+                    <br>
+                    In addition to these three stems shown by the Slot II vowel-forms -a-, -e-, and -u-, there is a fourth form shown by the Slot II vowel-form -o-, known as “Stem Zero”.  This stem-form is specialized and refers to the “stemless” overall conceptual meaning of the raw root, irrespective of a particular stem, the particular meaning being pragmatically determined based on the root itself.  So, for root -DN-, the Stem Zero form -odn- would essentially be an amalgamation of the three stem meanings, thus “(to be) what something is (to be) called/referred to as or labelled [plus the entity called/labeled/referred to as such]”.  This allows for a speaker to use stems to create a deliberate semantic ambiguity when they do not wish to make a distinction between, say, an adult human and a human child.
+                </div>
+            </div>
+        </div>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="stem" id="stem0" value="stem0"></td>
@@ -53,31 +75,83 @@ function phase1() {
             </tr>
         </table>
         <br>
-        <p>Finally, pick your specification. This refers to how the meaning of the stem should be interpreted in relation to the rest of the statement.</p>
+        <div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#specintro" aria-expanded="false" aria-controls="specintro">
+                <p>Finally, pick your specification. This refers to how the meaning of the stem should be interpreted in relation to the rest of the statement.</p>
+                </button>
+                <div id="specintro" class="accordion-collapse collapse">
+                    To further distinguish the basic semantic idea of a word, there is an additional morphological category termed Specification.  Each of the three stems, as well as the fourth “Stem Zero” form, has four Specifications.  These Specifications serve to indicate how the stem is to be interpreted semantically within the context of the rest of the sentence.  This is best explained by describing the purpose of each Specification individually below, along with examples.  The four Specifications are basic, contential, constitutive, and objective.
+                </div>
+            </div>
+        </div>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="spec" id="spec0" value="spec0"></td>
                 <th><label class="form-check-label" for="spec0">Basic</label></th>
-                <td>Instance(s) or occurence(s) of this existing</td>
+                <td>
+                    <div class="accordion accordion-flush">
+                        <div class="accordion-item">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aspec0" aria-expanded="false" aria-controls="aspec0">
+                            Instance(s) or occurence(s) of this existing
+                            </button>
+                            <div id="aspec0" class="accordion-collapse collapse">
+                                <b>BSC - </b>A holistic instantiation of a stem, prior to the application of one of the other three Specifications, essentially encompassing the meanings of the CTE and CSV specifications below.  For roots representing naturally “activized”, “time-unstable”, dynamic, or psychologically verb-like notions, the BASIC nominal formative would mean “an instance/occurrence of X”, while the BASIC verbal formative would mean “(an instance/occurrence of) X(-ing) happens”.  For stems representing naturally “reified”, “time-stable”, stative, or psychologically noun-like notions, the BASIC nominal formative would mean “an X (being present)” or for “non-count” entities, “an (unspecified/certain) amount/volume of X”, whereas the BASIC verbal formative would carry a STATIVE interpretation meaning “(an) X be present” / “[there] be (an) X”; the expansion of this meaning verbally would be accomplished using other Specifications.
+                            </div>
+                        </div>
+                    </div>
+                </td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="spec" id="spec1" value="spec1"></td>
                 <th><label class="form-check-label" for="spec1">Contential</label></th>
-                <td>The content or concept of this</td>
+                <td>
+                    <div class="accordion accordion-flush">
+                        <div class="accordion-item">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aspec1" aria-expanded="false" aria-controls="aspec1">
+                            The content or concept of this
+                            </button>
+                            <div id="aspec1" class="accordion-collapse collapse">
+                                <b>CTE - </b>This specification complements the CSV specification below.  The physical or non-physical “content” or essence or purposeful function or idealized/abstract/platonic form thereof, as opposed to its mere physical form/shape, e.g., the content of a piece of art [what it represents or is an image/statue of]; the water within a river [regardless of its channel or course]; the communicative content of a message [regardless of the means/medium by which it is conveyed];  something (made of/in) iron [its form/shape as opposed to merely being an example of the substance]; a room as a functional/habitable space, established by its socially communicated purpose or discernible by its design, furnishings, decor, etc.
+                            </div>
+                        </div>
+                    </div>
+                </td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="spec" id="spec2" value="spec2"></td>
                 <th><label class="form-check-label" for="spec2">Constitutive</label></th>
-                <td>The form or realization of this</td>
+                <td>
+                <div class="accordion accordion-flush">
+                        <div class="accordion-item">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aspec2" aria-expanded="false" aria-controls="aspec2">
+                            The form or realization of this
+                            </button>
+                            <div id="aspec2" class="accordion-collapse collapse">
+                                <b>CSV - </b>This Specification indicates the form (physical or non-physical) in which an entity/state/act actually expresses itself, is shaped, or is realized, as opposed to its functional/purposeful content, i.e., "what constitutes X", e.g., a work of art [as constituted by it being a painted canvas, sculpted marble, etc., irrespective of what the image is or what/who the statue is of];  the course of a river; the form/medium (written, spoken, recorded, etc.) of a message [irrespective of what it communicates], something iron (focus on it being of a particular material/substance regardless of its form/shape), a room as a contained volume of space established by conjoined walls and ceiling [regardless of its purpose, dimensions, layout, design, furnishings, or decor].
+                            </div>
+                        </div>
+                    </div>
+                </td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="spec" id="spec3" value="spec3"></td>
                 <th><label class="form-check-label" for="spec3">Objective</label></th>
-                <td>The means of an occurence, the subject of an occurence, the result of an occurence, or the party involved in an occurence</td>
+                <td>
+                    <div class="accordion accordion-flush">
+                        <div class="accordion-item">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aspec3" aria-expanded="false" aria-controls="aspec3">
+                            The means of an occurence, the subject of an occurence, the result of an occurence, or the party involved in an occurence
+                            </button>
+                            <div id="aspec3" class="accordion-collapse collapse">
+                                <b>OBJ - </b>This Specification indicates whichever of the following is most salient to the semantics of the particular stem:  (1) the tangible tool/instrument/means by which a state act/state/event occurs, or if inapplicable, then  (2) the third-party object/entity associated with the interaction between two parties (e.g., the object being given in a dative interaction), or if inapplicable then  (3) the resulting tangible object/product/situation, or if inapplicable, then  (4) the semantic patient or experiencer of the state/act/event.  E.g., the musical instrument being played during a live musical performance, the book containing a story being read, an object being given to someone, what an artist creates (i.e., a work of art), the entity/person/institution that forms the object/source of one’s belief, the resulting measurement from an act of measuring.
+                            </div>
+                        </div>
+                    </div>
+                </td>
             </tr>
         </table>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
-        
         </form>`;
     let rootBox = document.getElementById("builderBox3");
     let root = document.getElementById("root");
@@ -126,10 +200,40 @@ function specModifyer(i){
 //Phase 2: Configuration, made up of plexity, separability, and similarity 
 function phase2() {
     let guide = document.getElementById("guideText");
-    guide.textContent = `Now, we deal with Configuration. This refers to whether the internal structure of the subject item or concept is considered whole or multiparted, and in the case of a multipart, what the relation of the internal parts are to each other.`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#configintro" aria-expanded="false" aria-controls="configintro">
+            Now, we deal with Configuration. This refers to whether the internal structure of the subject item or concept is considered whole or multiparted, and in the case of a multipart, what the relation of the internal parts are to each other.
+            </button>
+            <div id="configintro" class="accordion-collapse collapse">
+                To understand the concept of set relation and quantification of nouns in New Ithkuil (i.e., what other languages term singular, plural, etc.) one must analyze three separate but related grammatical categories termed Configuration, Affiliation, and Perspective. These concepts are alien to other languages. While they deal with semantic distinctions which are quantitative in nature, these distinctions are usually made at the lexical level (i.e., via word choice) in other languages, not at the morphological level as in New Ithkuil. In this section we will deal first with Configuration, followed by Affiliation in Section 3.2 and Perspective in Section 3.3.
+                <br>
+                Specifically, Configuration deals with the physical similarity or relationship between members of a noun referent within groups, collections, sets, assortments, arrangements, or contextual gestalts, as delineated by internal composition, separability, compartmentalization, physical similarity or componential structure. This is best explained and illustrated by means of analogies to certain English sets of words.
+                <br>
+                Consider the English word ‘tree.’ In English, a single tree may stand alone out of context, or it may be part of a group of trees. Such a group of trees may simply be two or more trees considered as a plural category based on mere number alone, e.g., two, three, or twenty trees. However, it is the nature of trees to exist in more contextually relevant groupings than merely numerical ones. For example, the trees may be of like species as in a ‘grove’ of trees. The grouping may be an assortment of different kinds of trees as in a ‘forest’ or occur in patternless disarray such as a ‘jungle.’
+                <br>
+                As another example, we can examine the English word ‘person.’ While persons may occur in simple numerical groupings such as ‘a (single) person’ or ‘three persons’ it is more common to find persons (i.e., people) referred to by words which indicate various groupings such as ‘group,’ ‘gathering,’ ‘crowd,’ etc. Segmentation and amalgamated componential structure are further configurative principles which distinguish related words in English. The relationships between car versus convoy, hanger versus rack, chess piece versus chess set, sentry versus blockade, piece of paper versus sheaf, girder versus (structural) framework, and coin versus roll of coins all exemplify these principles.
+                <br>
+                Another type of contextual grouping of nouns occurs in binary sets, particularly in regard to body parts. These binary sets can comprise two identical referents as in a pair of eyes, however they are more often opposed or “mirror-image” (i.e., complementary) sets as in limbs, ears, hands, wings, etc.
+                <br>
+                The semantic distinctions implied by the above examples as they relate to varying assortments of trees or persons would be accomplished by inflecting the word-stem for ‘tree’ or ‘person’ into one of twenty differnet configurations. Additional semantic distinctions on the basis of purpose or function between individual members of a set could then be made by means of Affiliation (see Section 3.2 below) and by the use of specific affixes. For example, once the words for ‘forest’ or ‘crowd’ were derived from ‘tree’ and ‘person’ via Configuration, the words for ‘orchard,’ ‘copse,’ ‘team’ or ‘mob’ could easily be derived via affiliation and affixes. (Such derivations into new words using affixes are explored in detail in Chapter 7: Affixes.)
+                <br>
+                The category of Configuration consists of the amalgamation of three separate factors:  Plexity, Separability, and Similarity. 
+            </div>
+        </div>
+    </div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
-        <p>First, select your plexity. This refers to whether the internal structure of the subject is considered as whole, two-halved, or multi-parted.</p>
+        <div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#plexityintro" aria-expanded="false" aria-controls="plexityintro">
+                <p>First, select your plexity. This refers to whether the internal structure of the subject is considered as whole, two-halved, or multi-parted.</p>
+                </button>
+                <div id="plexityintro" class="accordion-collapse collapse">
+                    Plexity is a three-way distinction as to whether an entity/event/act/state is single or internally unified, is binary or two-halved in nature, or has three or more components/pieces/parts/members.  These three states of Plexity are termed uniplex, duplex, and multiplex (abbreviated as U, D, and M).
+                </div>
+            </div>
+        </div>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="plex" id="plex0" value="plex0"></td>
@@ -147,7 +251,16 @@ function phase2() {
                 <td>Multi-parted</td>
             </tr>
         </table>
-        <p>Next, is the separability of the internal structure. This refers to whether the different parts of the internal structure of the subject are considered to be individually separate, connected to each other, or fused together. This does not apply to Uniplex, and may be skipped with Duplex.</p>
+        <div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#separabilityintro" aria-expanded="false" aria-controls="separabilityintro">
+                <p>Next, is the separability of the internal structure. This refers to whether the different parts of the internal structure of the subject are considered to be individually separate, connected to each other, or fused together. This does not apply to Uniplex, and may be skipped with Duplex.</p>
+                </button>
+                <div id="separabilityintro" class="accordion-collapse collapse">
+                    Separability is a three-way distinction as to whether a group of entities when considered as a whole have individual members which are physically separate from each other, connected to each other in some way (whether physically or abstractly or metaphorically), or fused together (whether physically or abstractly or metaphorically).  These three states of Separability are termed separate, connected, and fused (abbreviated as S, C, and F as the second letter following the Plexity abbreviation letter).  Note that Separability does not apply to uniplex entities/events/acts/states.
+                </div>
+            </div>
+        </div>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="separability" id="separability0" value="separability0"></td>
@@ -165,7 +278,16 @@ function phase2() {
                 <td>Internal parts are fused together</td>
             </tr>
         </table>
-        <p>Lastly in Configuration is the similarity. This refers to how similar the internal parts of the subject are to each other. This does not apply to Uniplex, and may be skipped with Duplex. If either separability or similarity are skipped with Duplex, the other must be skipped as well.</p>
+        <div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#similarityintro" aria-expanded="false" aria-controls="similarityintro">
+                <p>Lastly in Configuration is the similarity. This refers to how similar the internal parts of the subject are to each other. This does not apply to Uniplex, and may be skipped with Duplex. If either separability or similarity are skipped with Duplex, the other must be skipped as well.</p>
+                </button>
+                <div id="similarityintro" class="accordion-collapse collapse">
+                    Similarity is a three-way distinction as to whether a group of entities considered as a whole have individual members which are physically similar to each other, physically dissimilar to each other, or which together constitute a “fuzzy” category in terms of similarity (where the degree of similarity between individual members is subjective, unascertainable, irrelevant or not easily definable).  These three states of Similarity are termed Similar, Dissimilar, and Fuzzy (abbreviated S, D, and F as the third letter following the Plexity and Separability abbreviation letters).  Note that Similarity does not apply to uniplex entities/events/acts/states.
+                </div>
+            </div>
+        </div>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="similarity" id="similarity0" value="similarity0"></td>
@@ -258,14 +380,38 @@ function configModifyer(config){
 //Phase 3: Affiliation
 function phase3() {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The affiliation of your word will refer to the purposes of the individual internal parts of the subject.`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#affiliationintro" aria-expanded="false" aria-controls="affiliationintro">
+            The affiliation of your word will refer to the purposes of the individual internal parts of the subject.
+            </button>
+            <div id="affiliationintro" class="accordion-collapse collapse">
+                While the category of Configuration from the preceding section distinguishes the relationships between the individual members of a set in terms of physical similarities, physical connections, and number of component-entities, the category of Affiliation operates to distinguish the member relationships in terms of subjective purpose, function, or benefit. Affiliation operates synergistically in conjunction with Configuration to describe the total contextual relationship between the members of a set. Like Configuration, the meanings of nouns or verbs in the various affiliations often involve lexical changes when translated into English.
+                <br>
+                Returning to our earlier example of the word tree, we saw how a group of trees of the same species becomes a grove in the MSC configuration. The word grove implies that the trees have grown naturally, with no specific purpose or function in regard to human design or utilization. On the other hand, groves of trees may be planted by design, in which case they become an orchard. We saw how trees occurring as a natural assortment of different kinds is termed a forest. However, such assortments can become wholly chaotic, displaying patternless disarray from the standpoint of subjective human design, thus becoming a jungle. As another example, we saw how the word person becomes group, or gathering, both of which are neutral as to subjective purpose or function. However, applying a sense of purposeful design generates words such as team, while the absence of purpose results in crowd.
+                <br>
+                There are four affiliations: consolidative, associative, variative, and coalescent.  Like Configuration, Affiliation is also indicated as part of the CA affix-complex in Slot VI of the formative.  An Affiliation affix constitutes the first affix shown in the CA affix-complex in Slot VI, immediately before the Configuration affix. The details of the four affiliations are explained below along with their affixes.
+            </div>
+        </div>
+    </div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="affil" id="affil0" value="affil0"></td>
                 <th><label class="form-check-label" for="affil0">Consolidative</label></th>
-                <td>The internal parts are naturally occuring, and their individual functions are irrelevant or shared</td>
+                <td>
+                <div class="accordion accordion-flush">
+                    <div class="accordion-item">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaffil0" aria-expanded="false" aria-controls="aaffil0">
+                        The internal parts are naturally occuring, and their individual functions are irrelevant or shared
+                        </button>
+                        <div id="aaffil0" class="accordion-collapse collapse">
+                            
+                        </div>
+                    </div>
+                </div>
+                </td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="affil" id="affil1" value="affil1"></td>
