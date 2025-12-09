@@ -89,6 +89,10 @@ th, td {
     vertical-align: top;
 }
 
+table {
+    margin-bottom: 1em;
+}
+
 .accordion-flush * {
     padding: 0 !important;
     font-family: 'Times New Roman', Times, serif !important;
@@ -113,8 +117,18 @@ th, td {
     border-color: #4b6471;
     border-radius: 1em !important;
     padding: 4px !important;
+    td:not(:last-child) {
+        border-right: solid #4b6471 1px;
+    }
+    td:not(:first-child) {
+        padding-left: 4px !important;
+    }
 }
 
-.accordion-collapse b {
-    background-color: #fac68b !important;;
+.accordion-collapse b, .accordion-collapse table *, .accordion-collapse ul * {
+    background-color: #fac68b !important;
+}
+
+.accordion-collapse ul {
+    list-style-position: inside;
 }

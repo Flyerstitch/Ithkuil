@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', function(){
     nav9.addEventListener("click", phase9);*/
     //phase1();
     //#####TESTING ONLY##### replacing default phase1() with whichever phase is being worked on
-    phase3();
+    phase8_2();
 });
 
 //Still needs to be dealth with: 1.2, 2.2, 3.6.1, 3.10, 4.2.11-4.2.12, cases change where box8 has y or w, 4.7.7, 4.9.7, 4.11, 5.1.4, 5.2.7, 5.5.3, what happens with the first valence, alternative forms of effect and third column aspect, when does mood become y instead of w, 5.7.2, 5.8, format, why the first validation's vowel is placed in parentheses, 6.2-end, 7.6-7, 8, 9, 10, 11
@@ -383,7 +383,7 @@ function phase3() {
     guide.innerHTML = `<div class="accordion accordion-flush">
         <div class="accordion-item">
             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#affiliationintro" aria-expanded="false" aria-controls="affiliationintro">
-            The affiliation of your word will refer to the purposes of the individual internal parts of the subject.
+            The Affiliation of your word will refer to the purposes of the individual internal parts of the subject.
             </button>
             <div id="affiliationintro" class="accordion-collapse collapse">
                 While the category of Configuration from the preceding section distinguishes the relationships between the individual members of a set in terms of physical similarities, physical connections, and number of component-entities, the category of Affiliation operates to distinguish the member relationships in terms of subjective purpose, function, or benefit. Affiliation operates synergistically in conjunction with Configuration to describe the total contextual relationship between the members of a set. Like Configuration, the meanings of nouns or verbs in the various affiliations often involve lexical changes when translated into English.
@@ -407,7 +407,11 @@ function phase3() {
                         The internal parts are naturally occuring, and their individual functions are irrelevant or shared
                         </button>
                         <div id="aaffil0" class="accordion-collapse collapse">
-                            
+                            The consolidative affiliation is shown by a null affix, i.e., it is the absence of an Affiliation affix in slot VI that indicates consolidative affiliation.  This affiliation indicates that the individual members of a configurational set are a naturally occurring set where the function, state, purpose or benefit of individual members is inapplicable, irrelevant, or if applicable, is shared. It differs from the associative affiliation below in that the role of individual set members is not subjectively defined by human design. Examples are tree branches, a grove, a mound of rocks, some people, the clouds.
+                            <br>
+                            The consolidative is also the affiliation normally applied to nouns in the uniplex configuration when spoken of in a neutral way, since a noun in the uniplex specifies one single entity without reference to a set, therefore the concept of “shared” function would be inapplicable. Examples: a man, a door, a sensation of heat, a leaf. With verbs, the consolidative would imply that the act, state, or event is occurring naturally, or is neutral as to purpose or design.
+                            <br><br>
+                            ‘a bunch of tools’ ‘a group of planets’ ‘a set/group of similar dogs’ ‘a room’s function’
                         </div>
                     </div>
                 </div>
@@ -416,17 +420,66 @@ function phase3() {
             <tr>
                 <td><input type="radio" class="form-check-input" name="affil" id="affil1" value="affil1"></td>
                 <th><label class="form-check-label" for="affil1">Associative</label></th>
-                <td>The internal parts share a common function and goal</td>
+                <td>
+                <div class="accordion accordion-flush">
+                    <div class="accordion-item">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaffil1" aria-expanded="false" aria-controls="aaffil1">
+                        The internal parts share a common function and goal
+                        </button>
+                        <div id="aaffil1" class="accordion-collapse collapse">
+                            The associative affiliation is shown by the Slot VI-initial affix -l-, immediately followed by the Configuration affix.  Note that if this affix is the only affix shown in the entire Slot VI CA affix-complex, then it is instead shown by the stand-alone affix -nļ-.   associative affiliation indicates that the individual members of a configurational set share the same subjective function, state, purpose or benefit. Its use can be illustrated by taking the word for “soldier” in multiplex configuration and comparing its English translations when inflected for the consolidative affiliation (= a group of soldiers) versus the associative (= a troop, a platoon). It is this consolidative versus associative distinction, then, that would distinguish otherwise equivalent inflections of the word for tree by translating them respectively as a grove versus an orchard.
+                            <br>
+                            The associative affiliation can also be used with nouns in the uniplex configuration to signify a sense of unity amongst one’s characteristics, purposes, thoughts, etc. For example, the word person inflected for the uniplex and associative would translate as a single-minded person. Even nouns such as rock, tree or work of art could be inflected this way, subjectively translatable as a well-formed rock, a tree with integrity, a “balanced” work of art.
+                            <br>
+                            With verbs, the associative signifies that the act, state or event is by design or with specific purpose. The consolidative versus associative distinction could be used, for example, with the verb turn in I turned toward the window to indicate whether it was for no particular reason or due to a desire to look outside.
+                            <br><br>
+                            ‘a well-designed set of tools’ ‘an alliance of planets’ ‘a pack of similar dogs’ ‘the room’s singular purpose’
+                        </div>
+                    </div>
+                </div>
+                </td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="affil" id="affil2" value="affil2"></td>
                 <th><label class="form-check-label" for="affil2">Coalescent</label></th>
-                <td>The internal parts have different functions, each of which serves a common goal</td>
+                <td>
+                <div class="accordion accordion-flush">
+                    <div class="accordion-item">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaffil2" aria-expanded="false" aria-controls="aaffil2">
+                        The internal parts have different functions, each of which serves a common goal
+                        </button>
+                        <div id="aaffil2" class="accordion-collapse collapse">
+                            The coalescent affiliation is shown by the Slot VI-initial affix -r-, immediately followed by the Configuration affix.  Note that if this affix is the only affix shown in the entire Slot VI CA affix-complex, then it is instead shown by the stand-alone affix -rļ-.   The coalescent affiliation indicates that the members of a configurational set share in a complementary relationship with respect to their individual functions, states, purposes, benefits, etc. This means that, while each member’s function is distinct from those of other members, each serves in furtherance of some greater unified role. For example, the word translating English toolset would be the word for tool in the MDS (multiplex-dissimilar/separate) configuration (due to each tool’s distinct physical appearance) and the coalescent affiliation to indicate that each tool has a distinct but complementary function in furtherance of enabling construction or repair activities. Another example would be the word for finger inflected for the MSC (multiplex-similar-connected) configuration and the coalescent affiliation, translatable as the fingers on one’s hand (note the use of the MSC configuration to imply the physical connection between each finger via the hand). A further example would be using the coalescent with the word for (piece of) food to signify a well-balanced meal.
+                            <br>
+                            The coalescent naturally appears most often in conjunction with the duplex configuration since binary sets tend to be complementary.  It is used, for example, to signify symmetrical binary sets such as body parts, generally indicating a lefthand/righthand mirror-image distinction, e.g., one’s ears, one’s hands, a pair of wings. Pairs that do not normally distinguish such a complementary distinction (e.g., one’s eyes) can nevertheless be optionally placed in the coalescent affiliation to emphasize bilateral symmetry (e.g., one’s left and right eye functioning together).
+                            <br>
+                            With verbs, the coalescent signifies that related, synergistic nature of the component acts, states, and events which make up a greater holistic act, state, or event. It imposes a situational structure onto an act, state, or event, where individual circumstances work together in complementary fashion to comprise the total situation. It would be used, for example, to distinguish the sentences He traveled in the Yukon from He ventured in the Yukon, or I came up with a plan versus I fashioned a plan.
+                            <br><br>
+                            ‘a toolset’ ‘a confederation of planets’ ‘a dog team’ ‘a room whose purposes are interrelated’
+                        </div>
+                    </div>
+                </div>
+                </td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="affil" id="affil3" value="affil3"></td>
                 <th><label class="form-check-label" for="affil3">Variative</label></th>
-                <td>The internal parts have different functions, with different goals</td>
+                <td>
+                <div class="accordion accordion-flush">
+                    <div class="accordion-item">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaffil3" aria-expanded="false" aria-controls="aaffil3">
+                        The internal parts have different functions, with different goals
+                        </button>
+                        <div id="aaffil3" class="accordion-collapse collapse">
+                            The variative affiliation is shown by the Slot VI-initial affix -ř-, immediately followed by the Configuration affix.  Note that if this affix is the only affix shown in the entire Slot VI CA affix-complex, then it is instead shown by the stand-alone affix -ň-.   The variative affiliation indicates that the individual members of a configurational set differ as to subjective function, state, purpose or benefit. The differences among members can be to varying degrees (i.e., constituting a fuzzy set in regard to function, purpose, etc.) or at complete odds with one another, although it should be noted that the variative would not be used to signify opposed but complementary differences among set members (see the coalescent affiliation below). It would thus be used to signify a jumble of tools, odds-and-ends, a random gathering, a rag-tag group, a dysfunctional couple, a cacophony of notes, of a mess of books, a collection in disarray. It operates with nouns in the uniplex to render meanings such as a man at odds with himself, an ill-formed rock, a chaotic piece of art, a “lefthand-righthand” situation.
+                            <br>
+                            With verbs, the variative indicates an act, state, or event that occurs for more than one reason or purpose, and that those reasons or purposes are more or less unrelated. This sense can probably be captured in English only through paraphrase, as in She bought the house for various reasons or My being at the party served several purposes. With non-uniplex configurations, the use of the variative affiliation can describe rather complex phenomena; for example, a sentence using the MSS configuration such as The light is blinking in conjunction with the variative would mean that each blink of the light signals something different than the preceding or following blinks.
+                            <br><br>
+                            ‘a mish-mash of various tools’ ‘a disorganized group of planets’ ‘a rag-tag group of dogs’ ‘a room with disparate purposes’
+                        </div>
+                    </div>
+                </div>
+                </td>
             </tr>
         </table>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
@@ -450,32 +503,142 @@ function affilModifyer(i){
 //Phase 4: Perspective
 function phase4() {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The perspective refers to how many instances of the subject are being discussed.`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+                    <div class="accordion-item">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#perspectiveintro" aria-expanded="false" aria-controls="perspectiveintro">
+                        The Perspective refers to how many instances of the subject are being discussed.
+                        </button>
+                        <div id="perspectiveintro" class="accordion-collapse collapse">
+                            Perspective is the closest New Ithkuil equivalent to the Number category of most natural languages (i.e., singular, plural, collective, etc.).  There are four perspectives:  monadic, agglomerative, nomic, and abstract, shown respectively by the Slot VI affixes [null] (with stand-alone alternate of -l),-r-, -w- (with stand-alone alternate of -v), and -y- (with stand-alone alternate of -j).  The Perspective affix comes last in the sequence of affixes contained in the Slot VI CA affix-complex.  The four perspectives are described below:
+                        </div>
+                    </div>
+                </div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="perspective" id="perspective0" value="perspective0"></td>
                 <th><label class="form-check-label" for="perspective0">Monadic</label></th>
-                <td>There is only one instance of the subject</td>
+                <td>
+                <div class="accordion accordion-flush">
+                    <div class="accordion-item">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#apers0" aria-expanded="false" aria-controls="apers0">
+                        There is only one instance of the subject
+                        </button>
+                        <div id="apers0" class="accordion-collapse collapse">
+                            The monadic is unmarked in terms of an affix (i.e., a null affix), unless it is the only affix in the Slot VI CA affix-complex, in which case its affix is -l-. It signifies  a single embodiment of a particular configuration, meaning a contextual entity which, though possibly numerous in membership or multifaceted in structure, or spread out through a duration of time, is nevertheless being contextually viewed and considered as a “monad,” a single, unified whole. This is important, since configurations other than the uniplex technically imply more than one discrete entity/instance being present or taking place. For nouns, this corresponds to what in Western languages would usually be singular number. For verbs, this can be thought of as a single instance/occurrence/manifestation of an act, event, or state.
+                            <br>
+                            Thus, using the word tree for example, while there might be many trees present in terms of number, the monadic means they form only one embodiment of whatever particular Configuration category is manifested. Using the MDC configuration as an example, the monadic would mean there is only one MDC set of trees, i.e., one forest.
+                            <br>
+                            Singulative Equivalent:  In natural languages, nouns differ between those that can be counted and pluralized (e.g., one apple, four boys, several nations), and those which cannot be counted or pluralized (e.g., water, sand, plastic, air, laughter). All nouns are countable in New Ithkuil in that all nouns can exist as contextual monads.   As a result, monadic nouns in New Ithkuil which refer to what are non-count nouns in other languages (or “collective” nouns such as ‘leaves’ or ‘hair’) must be translated into what linguists call the “singulative” mode, referring to the smallest salient single manifestation of the entity in question, e.g., ‘a drop of water’, ‘a speck of dust’, ‘a single hair’, ‘a single leaf’, ‘a puff/whiff of air’, ‘a single step/stride (of a walk/stroll)’, etc.,  whereas the more usual ways in which English and other languages express manifestations of non-count nouns as vague amounts are expressed in New ithkuil by the agglomerative perspective in Sec. 3.3.2 below, e.g., ‘some water’, ‘some dust’, ‘(one’s) hair’, ‘some leaves’, ‘the air (here)’.
+                            <br><br>
+                            ‘a season’ ‘a drop of water’ ‘different rivers’
+                        </div>
+                    </div>
+                </div>
+                </td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="perspective" id="perspective1" value="perspective1"></td>
                 <th><label class="form-check-label" for="perspective1">Agglomerative</label></th>
-                <td>There are some positive amount of instance(s) of the subject</td>
+                <td>
+                <div class="accordion accordion-flush">
+                    <div class="accordion-item">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#apers1" aria-expanded="false" aria-controls="apers1">
+                        There are some positive amount of instance(s) of the subject
+                        </button>
+                        <div id="apers1" class="accordion-collapse collapse">
+                            The agglomerative is marked by the affix -r- as the last (or only) affix in Slot VI.  It indicates a neutral or fuzzy meaning in terms of number:  ‘at least one X / one or more X / any number of X’.  It is used when the specific number of an entity is irrelevant or the context of the utterance applies to either one or more than one of an entity.  It also is used to create mass nouns from non-count nouns, as stated in the previous paragraph, e.g., ‘some rice / an amount of rice’, ‘(some) hair’, ‘(some / an amount of) water’, ‘the leaves’. 
+                            <br>
+                            For verbs, the agglomerative distinguishes the same fuzzy “non-count” distinction as for nouns:  ‘some X-ing occurs/manifests / there’s some X-ing going on’ versus monadic ‘a single instance of X occurs/manifests’.
+                            <br>
+                            NOTE:  New Ithkuil does not have a Perspective corresponding to the plural ‘two or more’ meaning found in most Western languages.  If needed, plural number can be conveyed by Degrees 5 or 6 of the XX2 affix (see the accompanying Affixes document).
+                            <br><br>
+                            ‘one or more seasons’ / ‘any number of seasons’ ‘some water’ ‘at least one set of different rivers’
+                        </div>
+                    </div>
+                </div>
+                </td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="perspective" id="perspective2" value="perspective2"></td>
                 <th><label class="form-check-label" for="perspective2">Nomic</label></th>
-                <td>A general statement concerning all instances of the subject</td>
+                <td>
+                <div class="accordion accordion-flush">
+                    <div class="accordion-item">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#apers2" aria-expanded="false" aria-controls="apers2">
+                        A general statement concerning all instances of the subject
+                        </button>
+                        <div id="apers2" class="accordion-collapse collapse">
+                            The nomic is marked by the affix -w- in final position of Slot VI, unless it is the only affix in Slot VI, in which case the affix is -v-.  The nomic refers to a generic collective entity or archetype, containing all members or instantiations of a configurative set throughout space and time (or within a specified spatio-temporal context). Since it is all members being spoken of, and no individual members in particular, this category is mutually exclusive from the monadic or agglomerative.  For nouns, the nomic corresponds approximately to the several constructions used for referring to collective nouns in English, as seen in the sentences The dog is a noble beast, Clowns are what children love most, There is nothing like a tree.
+                            <br>
+                            With verbs, the nomic designates an action, event, or situation which describes a general law of nature or a persistently true condition or situation spoken of in general, without reference to a specific instance or occurrence of the activity (it is, in fact, all possible instances or occurrences that are being referred to). English has no specialized way of expressing such generic statements, generally using the simple present tense. Examples of usage would be The sun doesn't set on our planet, Mr. Okotele is sickly, In winter it snows a lot, That girl sings well. 
+                            <br><br>
+                            ‘a season’  (as a generic concept) ‘water’  (as a generic concept) ‘different rivers’  (as a generic concept)
+                        </div>
+                    </div>
+                </div>
+                </td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="perspective" id="perspective3" value="perspective3"></td>
                 <th><label class="form-check-label" for="perspective3">Abstract</label></th>
-                <td>A general statement about the subject as a concept</td>
+                <td>
+                <div class="accordion accordion-flush">
+                    <div class="accordion-item">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#apers3" aria-expanded="false" aria-controls="apers3">
+                        A general statement about the subject as a concept
+                        </button>
+                        <div id="apers3" class="accordion-collapse collapse">
+                            The abstract is marked by the affix -y- in final position of Slot VI, unless it is the only affix in Slot VI, in which case the affix is -j-.  Similar to the formation of English abstract nouns using suffixes such as -hood or -ness, the abstract transforms a configurative category into an abstract concept considered in a non-spatial, timeless, numberless context. While only certain nouns in English can be made into abstracts via suffixes, all Ithkuil nouns in all Configurative categories can be made into abstracts, the translations of which must often be periphrastic in nature, e.g., grove → the idea of being a grove or “grovehood”; book → everything about books, having to do with books, involvement with books.
+                            <br>
+                            With verbs, the abstract is used in verbal constructions to create a temporal abstraction, where the temporal relationship of the action, event, or state to the present is irrelevant or inapplicable, similar to the way in which the English infinitive or gerund form (used as substitutes for a verb phrase) do not convey a specific tense in the following sentences:  Singing is not his strong suit; It makes no sense to worry about it; I can't stand her pouting. As a result, the abstract acts as a “timeless” verb form which, much like these English infinitives and gerunds, operates in conjunction with a separate main verb in one of the other three perspectives. The abstract is often used in conjunction with certain moods of the verb (and Sec. 5.2) as well as the use of various “Modality” affixes (see the accompanying Affixes document) which convey hypothetical or unrealized situations, in which the temporal relationship to the present is arbitrary, inapplicable, or unknowable
+                            <br><br>
+                            ‘everything about a season / ”season-hood”’ ‘everything having to do with water’ ‘different rivers as an idea’
+                        </div>
+                    </div>
+                </div>
+                </td>
             </tr>
         </table>
-        <p>Next to be considered is the Essence. This refers to whether the subject is a definite reality, or a hypothetical representation of a possible instance of the concept.</p>
+        <div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#essenceintro" aria-expanded="false" aria-controls="essenceintro">
+                <p>Next to be considered is the Essence. This refers to whether the subject is a definite reality, or a hypothetical representation of a possible instance of the concept.</p>
+                </button>
+                <div id="essenceintro" class="accordion-collapse collapse">
+                    Essence refers to a two-fold morphological distinction which has no counterpart in Western languages. It is best explained by reference to various English language illustrations. Compare the following pairs of English sentences:
+                    <br><br>
+                    1a) The boy ran off to sea.
+                    <br>
+                    1b) The boy who ran off to sea didn’t run off to sea.
+                    <br>
+                    2a) The dog you saw is to be sold tomorrow.
+                    <br>
+                    2b) The dog you saw doesn’t exist.
+                    <br><br>
+                    Sentences (1a) and (2a) appear to be straightforward sentences in terms of meaning and interpretation. However, at first blush, sentences (1b) and (2b) appear nonsensical, and it is not until we consider specialized contexts for these sentences that they make any sense. For example, (1b) would make sense if being spoken by an author reporting a change of mind about the plot for a story, while (2b) makes sense when spoken by a puzzled pet store owner in whose window you earlier saw a dog that is no longer there.
+                    <br>
+                    Why sentences such as (1b) and (2b) can have possible real-world meaning is because they in fact do not make reference to an actual boy or dog, but rather to hypothetical representations of a real-world boy and dog, being used as references back to those real-world counterparts from within an “alternative mental space” created psychologically (and implied linguistically) where events can be spoken about that are either unreal, as-yet-unrealized, or alternative versions of what really takes place. This alternative mental space, then, is essentially the psychological realm of both potential and imagination. In Western languages, such an alternative mental space is implied by context or indicated by certain lexical signals. One such group of lexical signals are the so-called “modal” verbs of English, e.g., must, can, should, etc. as seen in the following:
+                    <br><br>
+                    3) You must come home at once.
+                    <br>
+                    4) That girl can sing better than anybody.
+                    <br>
+                    5) We should attack at dawn.
+                    <br><br>
+                    Each of the above three sentences describe potential events, not actual real-world happenings that are occurring or have occurred. For example, in Sentence (3) no one has yet come home nor do we know whether coming home is even possible, in Sentence (4) the girl may never sing a single note ever again for all we know, and Sentence (5) gives us no information as to whether any attack will actually occur.
+                    <br><br>
+                    The morphological category of Essence explicitly distinguishes real-world actualities from their alternative, imagined or potential counterparts. The two essences are termed normal and representative, the former being the default essence denoting real-world nouns and verbs, the latter denoting alternative counterparts. By marking such counterparts explicitly, a speaker can express any noun or verb as referring to a real-world versus alternative manifestation, without having the listener infer such from an explanatory context.
+                    <br>
+                    Essence is as part of the CA affix-complex which also indicates Configuration, Affiliation and Perspective and Extension.   normal essence is unmarked (i.e., it is the absence of any Essence affix that indicates normal essence.  representative  essence is shown by changing the value of the Perspective affix at the end of the CA affix-complex:  change the monadic affix from null to -l-, unless all other CA affixes are null, in which case change the monadic affix to the standalone value of -tļ-; change the agglomerative affix from -r- to -ř-; change the nomic affix from -w- to -m- unless immediately preceded by a consonant + t, a consonant + p, or a consonant + k, in which case change the nomic affix to -h-; change the abstract affix from -y- to -n-, unless immediately preceded by a consonant + t, a consonant + p, or a consonant + k, in which case change the nomic affix to -ç-.
+                    <br><br>
+                    "see" is Normal: ‘The clown sees what he thinks is/imagines to be ghost.’
+                    <br>
+                    "see" is Representative: ‘The clown imagines he is seeing a ghost.’
+                </div>
+            </div>
+        </div>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="essence" id="essence0" value="essence0"></td>
@@ -524,40 +687,143 @@ function perspectiveModifyer(perspectiveArray){
 //Phase 5: Extension
 function phase5() {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The Extension defines what part of the subject is focus.`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#essenceintro" aria-expanded="false" aria-controls="essenceintro">
+                The Extension defines what part of the subject is the focus.
+                </button>
+                <div id="essenceintro" class="accordion-collapse collapse">
+                    Extension is another morphological category for which there is no exact equivalent in other languages. It applies to all formatives and indicates the manner in which the noun or verb is being considered in terms of spatial or temporal extent or boundaries.  Another way to put it is that Extension indicates what “part” of an entity/act/event/state is being addressed or focused on.  Extension is shown as part of a formative’s CA affix in Slot VI which also indicates Configuration, Affiliation, Perspective and Essence.  There are six extensions: delimitive, proximal, inceptive, attenuative, graduative, and depletive.
+                </div>
+            </div>
+        </div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="ext" id="ext0" value="ext0"></td>
                 <th><label class="form-check-label" for="ext0">Deliminative</label></th>
-                <td>The subject is being considered in its entirety, as a fully defined concept</td>
+                <td>
+                <div class="accordion accordion-flush">
+                    <div class="accordion-item">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aextension0" aria-expanded="false" aria-controls="aextension0">
+                        The subject is being considered in its entirety, as a fully defined concept
+                        </button>
+                        <div id="aextension0" class="accordion-collapse collapse">
+                            The delimitive extension indicates that a noun is being spoken of in its contextual entirety as a discrete entity with clear spatio-temporal boundaries, with no emphasis on any particular portion, edge, boundary, limit, or manifestation beyond the context at hand. It can be considered the neutral or default view, e.g., a tree, a grove, a set of books, an army. To illustrate a contextual example, the English sentence He climbed the ladder would be translated with the word ladder in the delimitive to show it is being considered as a whole. With verbs, this extension indicates that the act, state, or event is being considered in its entirety, from beginning to end, e.g., She diets every winter (i.e., she starts and finishes each diet).
+                    <br>
+                    The delimitive can be thought of as an expanse of spacetime that has definite beginning and ending points, beyond which the noun or verb does not exist or occur. The figure at right illustrates the spatio-temporal relationship of a concept in the delimitive to the context at-hand (i.e., the spatio-temporal “present”).
+                    <br>
+                    The delimitive is shown by a null affix, i.e., it is the absence of an Extension affix in the CA affix-complex that indicates  delimitive extension.
+                    <br><br>
+                    ‘a river’ ‘a situation’ ‘a tunnel’ ‘an explanation’
+                        </div>
+                    </div>
+                </div>
+                </td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="ext" id="ext1" value="ext1"></td>
                 <th><label class="form-check-label" for="ext1">Proximal</label></th>
-                <td>Only an unspecified portion of the subject is being considered</td>
+                <td>
+                <div class="accordion accordion-flush">
+                    <div class="accordion-item">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aextension1" aria-expanded="false" aria-controls="aextension1">
+                        Only an unspecified portion of the subject is being considered
+                        </button>
+                        <div id="aextension1" class="accordion-collapse collapse">
+                            The proximal extension indicates that a noun is being spoken of not in its entirety, but rather only in terms of the portion, duration, subset, or aspect which is relevant to the context at hand. It would be used to translate the words tree, journey, and ladder in the sentences That tree is hard there (e.g., in the spot where I hit against it), She lost weight during her journey, or He climbed on the ladder (i.e., it is not relevant to the context to know if he made it all the way to the top).
+                    <br>
+                    Note that in these sentences, the proximal does not refer to a specific or delineated piece, part, or component of the tree or ladder, but rather to the fact that delineated boundaries such as the ends of the ladder or the entirety of the tree are not relevant or applicable to the context at hand. With verbs, this extension signifies that it is not the entirety of an act, state, or event which is being considered, but rather the spatial extent or durational period of the act, state, or event relevant to the context, e.g., She’s on a diet every winter (i.e., focus on “having to live on” a diet, not the total time spent dieting from start to finish). The figure at right illustrates the spatio-temporal relationship of a noun or verbal concept in the proximal to the context at-hand (i.e., the spatio-temporal “present”).
+                    <br>
+                    The proximal is shown by the affix -t-, placed between the Configuration affix and the Perspective affix in the CA affix-complex.  However, if the Configuration affix is null (i.e., the Configuration of the word is uniplex), then the  proximal affix is -d-.
+                    <br><br>
+                    ‘a section/stretch of (a) river’ ‘the midst of a situation’ ‘an area/section of a transportation system’ ‘a portion of an explanation’
+                        </div>
+                    </div>
+                </div>
+                </td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="ext" id="ext2" value="ext2"></td>
                 <th><label class="form-check-label" for="ext2">Inceptive</label></th>
-                <td>The beginning of the concept is being considered, as a definite beginning</td>
+                <td>
+                <div class="accordion accordion-flush">
+                    <div class="accordion-item">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aextension2" aria-expanded="false" aria-controls="aextension2">
+                        The beginning of the concept is being considered, as a definite beginning
+                        </button>
+                        <div id="aextension2" class="accordion-collapse collapse">
+                            The inceptive extension focuses on the closest boundary, the beginning, initiation, or the immediately accessible portion of a noun or verb, without focusing on the boundaries of the remainder. It would be used in translating the nouns tunnel, song, desert, daybreak and plan in the following sentences: We looked into (the mouth of) the tunnel, He recognizes that song (i.e., from the first few notes), They came upon (an expanse of) desert, Let’s wait for daybreak, I’m working out a plan (i.e., that I just thought of). In verbal contexts it would correspond to the English ‘to begin (to)…’ or ‘to start (to)…’ as in He began reading, It’s starting to molt, She goes on a diet every winter, or He initiated a process of seduction.
+                    <br>
+                    The inceptive is shown by the affix -k-, placed between the Configuration affix and the Perspective affix in the CA affix-complex.  However, if the Configuration affix is null (i.e., the Configuration of the word is uniplex), then the  inceptive affix is -g-.
+                    <br><br>
+                    ‘the source of a river’ ‘the beginning of a situation’ ‘the initial part of a transportation system’ ‘the start of an explanation’
+                        </div>
+                    </div>
+                </div>
+                </td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="ext" id="ext3" value="ext3"></td>
                 <th><label class="form-check-label" for="ext3">Attenuative</label></th>
-                <td>The end of the concept is being considered, as a definite end</td>
+                <td>
+                <div class="accordion accordion-flush">
+                    <div class="accordion-item">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aextension3" aria-expanded="false" aria-controls="aextension3">
+                        The end of the concept is being considered, as a definite end
+                        </button>
+                        <div id="aextension3" class="accordion-collapse collapse">
+                            The attenuative extension focuses on the end, termination, last portion, or trailing boundary of a noun, without focusing on the preceding or previously existing state of the noun. It would be used in translating the words water, story, and arrival in the sentences There’s no water (i.e., we ran out), I like the end of that story, and We await your arrival. With verbs, it is illustrated by the sentences It finished molting or She’s come off her diet.
+                    <br>
+                    The attenuative is shown by the affix -p-, placed between the Configuration affix and the Perspective affix in the CA affix-complex.  However, if the Configuration affix is null (i.e., the Configuration of the word is uniplex), then the  attenuative affix is -b-.
+                    <br><br>
+                    ‘the end of a river’ ‘a situation’s end’ ‘end of a transportation system’ ‘the end of an explanation’
+                        </div>
+                    </div>
+                </div>
+                </td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="ext" id="ext4" value="ext4"></td>
                 <th><label class="form-check-label" for="ext4">Graduative</label></th>
-                <td>The beginning of the concept is being considered, as a gradual beginning</td>
+                <td>
+                <div class="accordion accordion-flush">
+                    <div class="accordion-item">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aextension4" aria-expanded="false" aria-controls="aextension4">
+                        The beginning of the concept is being considered, as a gradual beginning
+                        </button>
+                        <div id="aextension4" class="accordion-collapse collapse">
+                            The graduative extension focuses on a diffuse, extended “fade-in” or gradual onset of a noun. It would be used in translating the words darkness, wonder, and music in the following sentences: Darkness came upon us, I felt a growing sense of wonder, The music was very soft at first. With verbs it is illustrated by verbs and phrases such as to fade in, to start gradually, to build up, and similar notions, e.g., She’s been eating more and more lately.
+                    <br>
+                    The graduative is shown by the affix -g-, placed between the Configuration affix and the Perspective affix in the CA affix-complex.  However, if the Configuration affix is null (i.e., the Configuration of the word is uniplex), then the  graduative affix is -gz-.
+                    <br><br>
+                    ‘the headwaters of a river’ ‘an evolving situation’ ‘a developing transportation system’ ‘a gradual explanation’
+                        </div>
+                    </div>
+                </div>
+                </td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="ext" id="ext5" value="ext5"></td>
                 <th><label class="form-check-label" for="ext5">Depletive</label></th>
-                <td>The end of the concept is being concerned, as a gradual end</td>
-            </tr>            
+                <td>
+                <div class="accordion accordion-flush">
+                    <div class="accordion-item">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aextension5" aria-expanded="false" aria-controls="aextension5">
+                        The end of the concept is being concerned, as a gradual end
+                        </button>
+                        <div id="aextension5" class="accordion-collapse collapse">
+                            The depletive extension is the inverse of the graduative above, focusing on the terminal boundary or “trailing” edge of a noun, where this terminus is ill-defined, “diffuse” or extended to some degree, (i.e. the at-hand context of the noun “peters out” or terminates gradually). Essentially, it applies to any context involving actual or figurative fading. It would be used in translating the words water, strength, and twilight in the sentences He drank the last of the water, I have little strength left, She disappeared into the twilight. With verbs, it is exemplified by the phrases to wind down, to fade out, to disappear gradually and similar notions, e.g., She’s eating less and less these days.
+                    <br>
+                    The depletive is shown by the affix -b-, placed between the Configuration affix and the Perspective affix in the CA affix-complex.  However, if the Configuration affix is null (i.e., the Configuration of the word is uniplex), then the  depletive affix is -bz-.
+                    <br><br>
+                    ‘the mouth of a river’ ‘last vestiges of a situation’ ‘decline of a transportation system’ ‘the unraveling of an explanation’
+                        </div>
+                    </div>
+                </div>
+                </td>
+            </tr>
         </table>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
@@ -631,19 +897,212 @@ function box6Cleanup() {
 //Phase 6: Version
 function phase6() {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The Version refers to whether the subject is goal-oriented or not.`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+    <div class="accordion-item">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#versionintro" aria-expanded="false" aria-controls="versionintro">
+        The Version refers to whether the subject is goal-oriented or not.
+        </button>
+        <div id="versionintro" class="accordion-collapse collapse">
+            Version refers to a two-way distinction known in linguistics as “telicity”, i.e., whether or not an entity, act, event, or state is goal- or result-oriented.  Version addresses semantic distinctions which are usually rendered by lexical differentiation (i.e., word choice) in languages such as English. The two Versions are processual and completive, as described below. The dynamism of Version can be seen in the following comparisons:
+            <br><br>
+            <b>PROCESSUAL → COMPLETIVE</b>
+<table>
+<tr>
+<td>
+to hunt → to hunt down
+</td>
+<td>
+to be losing → to lose
+</td>
+<td>
+to study → to learn
+</td>
+</tr>
+<tr>
+<td>
+to be winning → to win
+</td>
+<td>
+to strive for → to accomplish, achieve
+</td>
+<td>
+to risk → to defeat the odds; win
+</td>
+</tr>
+<tr>
+<td>
+to work → to build, construct, make
+</td>
+<td>
+to displace; infiltrate → infest, to take over; vanquish
+</td>
+<td>
+to pour out → to drain
+</td>
+</tr>
+<tr>
+<td>
+to remove (incrementally) → to eliminate
+</td>
+<td>
+to increase → to maximize
+</td>
+<td>
+to read → to read to the end; finish reading
+</td>
+</tr>
+<tr>
+<td>
+to decrease → minimize
+</td>
+<td>
+to flank → to surround
+</td>
+<td>
+to enlarge → to make gigantic
+</td>
+</tr>
+<tr>
+<td>
+to spread upon or over → to cover, engulf, envelop
+</td>
+<td>
+to shrink → miniaturize
+</td>
+<td>
+to chase → to catch up to
+</td>
+</tr>
+<tr>
+<td>
+to eat → eat all up
+</td>
+<td>
+to pursue → to capture
+</td>
+<td>
+to compete → to win
+</td>
+</tr>
+<tr>
+<td>
+to be pregnant → to give birth
+</td>
+<td>
+to throw at → to hit (with a throw)
+</td>
+<td>
+to run low on → to run out of, deplete
+</td>
+</tr>
+<tr>
+<td>
+to grow → to grow up
+</td>
+<td>
+to use → use up
+</td>
+<td>
+to possess, hold → to keep
+</td>
+</tr>
+<tr>
+<td>
+to tear/ rip → to tear/rip up or to pieces
+</td>
+<td>
+to join together → to unify
+</td>
+<td>
+to accelerate, speed up → to achieve maximum speed
+</td>
+</tr>
+<tr>
+<td>
+to pour into → to fill (up)
+</td>
+<td>
+to bleed → to bleed to death
+</td>
+<td>
+to run → to run all the way
+</td>
+</tr>
+<tr>
+<td>
+to descend, go down → to get to the bottom
+</td>
+<td>
+to brighten → to illuminate
+</td>
+<td>
+to decelerate, slow down → to stop
+</td>
+</tr>
+<tr>
+<td>
+to search for, seek → to find
+</td>
+<td>
+to polish → to burnish
+</td>
+<td>
+to practice → to perfect
+</td>
+</tr>
+<tr>
+<td>
+to darken → to make dark
+</td>
+<td>
+to ascend, rise → to reach the top
+</td>
+<td>
+to explore → to discove
+</td>
+</tr>
+</table>
+        </div>
+    </div>
+</div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="vers" id="vers0" value="vers0"></td>
                 <th><label class="form-check-label" for="vers0">Processual</label></th>
-                <td>The subject is an end to itself</td>
+                <td>
+                <div class="accordion accordion-flush">
+    <div class="accordion-item">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avers0" aria-expanded="false" aria-controls="avers0">
+        The subject is an end of itself
+        </button>
+        <div id="avers0" class="accordion-collapse collapse">
+            The processual is the default version and is unmarked.  It describes all objects, entities, acts, conditions, or events which are ends in themselves and not goal-oriented, i.e., are not focused on an anticipated outcome or final purpose toward which a progressive effort is being made.
+            <br><br>
+            ‘My cousin studied the Ithkuil language.’
+        </div>
+    </div>
+</div>
+                </td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="vers" id="vers1" value="vers1"></td>
                 <th><label class="form-check-label" for="vers1">Completive</label></th>
-                <td>The subject is intended to achieve a result</td>
+                <td>
+                <div class="accordion accordion-flush">
+    <div class="accordion-item">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avers1" aria-expanded="false" aria-controls="avers1">
+        The subject is intended to achieve a result
+        </button>
+        <div id="avers1" class="accordion-collapse collapse">
+            The completive version describes acts, conditions, or events which achieve, or are intended to achieve, an anticipated outcome, i.e., which are oriented toward the achievement of some purpose, outcome, or final state. Such a distinction is usually handled by word choice in Western languages.
+            <br><br>
+            ‘My cousin learned the Ithkuil language.’
+        </div>
+    </div>
+</div>
+                </td>
             </tr>
         </table>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
@@ -698,42 +1157,175 @@ function versModifyer(i){
 //Phase 7: Function
 function phase7() {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The Function of your word shows whether the subject is a static state or changes dynamically.`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+    <div class="accordion-item">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#functionintro" aria-expanded="false" aria-controls="functionintro">
+        The Function of your word shows whether the subject is a static state or changes dynamically.
+        </button>
+        <div id="functionintro" class="accordion-collapse collapse">
+            Function refers to a two-way distinction as to whether the meaning of a formative refers to a static existential or psychological state, or a dynamic action or event.   The distinction between STATIVE vs. DYNAMIC function is both objective and subjective.  Certain contextual situations require one or the other, while for other contextual situations, either STATIVE or DYNAMIC Function can be used with each having a different meaning/interpretation.
+            <br>
+            Function is marked by the VR affix in Slot IV of the formative.  Note that this VR affix is a triple-purposed affix; besides Function it also indicates one of four Specifications (see Sec. 2.4.4), as well as one of four Contexts (see Sec. 3.9).  The full array of the 32 different VR affixes is shown in the table in Sec. 3.9.
+        </div>
+    </div>
+</div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="funct" id="funct0" value="funct0"></td>
                 <th><label class="form-check-label" for="funct0">Stative</label></th>
-                <td>The subject is a static state</td>
+                <td>
+                <div class="accordion accordion-flush">
+    <div class="accordion-item">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#afunction0" aria-expanded="false" aria-controls="afunction0">
+        The subject is a static state
+        </button>
+        <div id="afunction0" class="accordion-collapse collapse">
+            As a general rule, stative function indicates that the formative refers to a static unchanging entity (at least within the duration of the contextual situation being referred to).  The following would be marked for stative function:
+<br>
+<ul>
+<li>Nouns (i.e., formatives having VC case-marking in Slot IX) denoting physically tangible objects/entities being referred to only as a means of identifying them (i.e., any motion or change or usage being undergone by the object/entity is irrelevant to the speaker’s intent), e.g., a ball, a tree, a rock, a person, a cloud, etc.</li>
+<li>Nouns referring to collective, affective, intangible or abstract entities being referred to only as a means of identifying them (i.e., any change, motion or usage associated with the object/entity is irrelevant to the speaker’s intent), e.g., a crowd, a thought, an emotional state, a situation, a monarchical form of government, beauty as a concept, an aesthetic experience, an affective sensation, etc.</li>
+<li>Nouns referring to tangible actions/movements/motions/changes that the speaker is only referencing as a gestalt-like bounded entity (having an implied duration or spatial boundary) where the fact that the entity involves change/motion/movement/action/growth is irrelevant, e.g., (an instance/state of) laughter, (a pattern of) ocean waves, a conversation, (being out) fishing, (being out for) a walk, (an instance of) reading, (an instance/state of) hammering (going on), a meal [as an event, not a process], etc.</li>
+<li>Verbs (i.e., unframed formatives marked for VK Illocution/Expectation/Validation or framed formatives) which naturally refer to a non-dynamic unchanging state (at least within the duration/scope of the speaker’s intended context), including states of identification, denotation, description.  Examples:</li>
+<li style="list-style-type: circle;">She is a dancer;  The sky is/appears orange;  The sunset is beautiful; My name is Joe/I am called Joe; The box contains nails; You look terrible; I am reading; Money symbolizes evil; Unhappiness indicates failure; Disease is rampant in that city; Proper nutrition goes hand in hand with healthy children.</li></ul>
+        </div>
+    </div>
+</div>
+                </td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="funct" id="funct1" value="funct1"></td>
                 <th><label class="form-check-label" for="funct1">Dynamic</label></th>
-                <td>The subect has change intrinsic to it</td>
+                <td>
+                <div class="accordion accordion-flush">
+    <div class="accordion-item">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#afunction1" aria-expanded="false" aria-controls="afunction1">
+        The subect has change intrinsic to it
+        </button>
+        <div id="afunction1" class="accordion-collapse collapse">
+            As a general rule, dynamic function indicates that the formative refers to an action/movement/motion/change or a state involving change/motion/movement/action in which the change/motion/movement/action is relevant to the speaker’s intended meaning.  For contexts in which a grammatical patient is involved (marked by inducive, affective, or absolutive case), the dynamic function implies a tangible effect/impact/change undergone by the patient as a result.  the following would be marked for dynamic Function:
+<ul><li>Nouns referring to states involving change/motion/movement/action in which the change/motion/movement/action is relevant to the speaker’s intended meaning.  Translations of such dynamic-marked nouns into English will often involve a gerund form or a paraphrastic form emphasizing the verbal derivation (in English) of such a noun.  Examples:  the (raging of the) storm; dancing; problem-solving; a meal [as a process], etc.</li>
+<li>Verbs involving change/motion/movement/action in which the change/motion/movement/action is relevant to the speaker’s intended meaning, especially those involving an agent/enabler and a patient.</li></ul>
+Note that in many cases, a particular formative may take either stative or dynamic Function, resulting in subtly different meanings/translations as shown in the following examples.
+<table><tr>
+<td>STATIVE</td>
+<td>DYNAMIC</td></tr>
+<tr><td>‘He has/shows/is showing common sense.’</td>
+<td>‘He uses/exercises/is demonstrating common sense.’<br>
+[*if emphasizing the resulting beneficial change in state]</td></tr>
+<tr><td>‘Her passion is dance / She feels passionate about dance.’</td>
+<td>‘Her passion is dancing / She feels passionate about dancing.’</td></tr>
+<tr><td>Disease is rampant there.</td>
+<td>Disease runs rampant there.</td></tr>
+<tr><td>They are having a meal.</td>
+<td>They are eating a meal.</td></tr>
+<tr><td>I make the child wear a jacket.</td>
+<td>I  put a jacket on the child / I dress the child in a jacket.</td></tr>
+<tr><td>The child is speaking (in) Spanish.</td>
+<td>The child is saying something in Spanish.*<br>
+[*This meaning can also be conveyed by using CTE Specification:  mülá]</td></tr>
+<tr><td>The cheetah is running.<br>
+[The implication being merely to highlight the current state of the animal, e.g., to focus on its speed or grace, that running is characteristic of the species, etc.]</td>
+<td>The cheetah is running.<br>
+[The implication being to highlight that it is acting to  chase prey, to reach a destination, to flee a predator, etc.]</td></tr></table>
+        </div>
+    </div>
+</div>
+                </td>
             </tr>
         </table>
-        <p>The context of your word refers to the characteristics of features being implied by the word.</p>
+        <div class="accordion accordion-flush">
+    <div class="accordion-item">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#contextintro" aria-expanded="false" aria-controls="contextintro">
+        <p>The Context of your word refers to the characteristics of features being implied by the word.</p>
+        </button>
+        <div id="contextintro" class="accordion-collapse collapse">
+            Context is another morphological category with no equivalent in other languages. It indicates what tangible or intangible features or aspects of a formative are being psychologically implied in any given utterance. There is no way to show this in translation other than by paraphrase. There are four contexts: the existential, the functional, the representational, and the amalgamative, explained in Sections 3.9.1 through 3.9.4 below.
+<br>
+Context is shown by modification of the Slot II Vowel-form.  This is the vowel-form that also indicates Specification (see Sec. 2.4.4) and Function (see Sec. 3.8).
+        </div>
+    </div>
+</div>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="cont" id="cont0" value="cont0"></td>
                 <th><label class="form-check-label" for="cont0">Existential</label></th>
-                <td>The subject has a physical, objective existence</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acontext0" aria-expanded="false" aria-controls="acontext0">
+            The subject has a physical, objective existence
+            </button>
+            <div id="acontext0" class="accordion-collapse collapse">
+                This existential is the default Context and focuses on those features of a noun or verb which are ontologically objective, i.e., those that exist irrespective of any observers, opinions, interpretations, beliefs or attitudes. Similarly excluded from consideration in the existential is any notion of a noun’s use, function, role or benefit. The existential serves only to point out the mere existence of a noun as a tangible, objective entity under discussion. It is thus used to offer mere identification of a noun or verb.
+<br>
+For example, consider the sentence A cat ran past the doorway. If the words corresponding to cat, run, and doorway are in the existential, then the sentence merely describes an objective scene. No implication is intended concerning the subjective nature of the two entities or the action involved. The sentence is merely stating that two entities currently have a certain dynamic spatial relationship to each other; those two entities happen to be a cat and a doorway, and the running merely conveys the nature of the spatial relationship.
+<br><br>
+‘The cat ran past the doorway.’  [ = neutral description of physical scene only]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="cont" id="cont1" value="cont1"></td>
                 <th><label class="form-check-label" for="cont1">Functional</label></th>
-                <td>The subject has subjective, contextual significance</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acontext1" aria-expanded="false" aria-controls="acontext1">
+            The subject has subjective, contextual significance
+            </button>
+            <div id="acontext1" class="accordion-collapse collapse">
+                The functional context focuses on those features of a formative that are defined socially by ideas, attitudes, beliefs, opinions, convention, cultural status, use, function, benefit, etc. It serves to identify not what a noun existentially is, but to show that the noun has specific (and subjective) contextual meaning, relevance or purpose.
+<br>
+For example, in our previous sentence  A cat ran past the doorway, if we now place the cat, doorway, and act of running each into the functional, the ‘cat’ no longer simply identifies a participant, it makes its being a cat (as opposed to say, a dog) significant, e.g., because the speaker may fear cats, or because the cat could get into the room and ruin the furniture, or because cats are associated with mystery, or because a neighbor has been looking for a lost cat, etc. The ‘doorway’ now conveys its purpose as an entry, reinforcing what the cat may do upon entering. Likewise, the verb ‘ran’ in the functional now implies the furtive nature of the cat.
+<br><br>
+‘The cat ran past the doorway.’  [ = focus on the personal or social meaning/significance of the cat, the running past, and the doorway]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="cont" id="cont2" value="cont2"></td>
                 <th><label class="form-check-label" for="cont2">Representational</label></th>
-                <td>The subject has metaphorical or symbolic meaning, as opposed to refering to its literal interpretation</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acontext2" aria-expanded="false" aria-controls="acontext2">
+            The subject has metaphorical or symbolic meaning, as opposed to refering to its literal interpretation
+            </button>
+            <div id="acontext2" class="accordion-collapse collapse">
+                The representational context focuses on a formative as a symbol, metaphor, or metonym, in that it indicates that the formative is serving as a representation or substitute for some other concept or entity which is abstractly associated with it. For example, the metaphorical connotations of the English sentence That pinstripe-suited dog is checking out a kitty, can be equally conveyed in Ithkuil by inflecting the words for ‘dog and ‘kitty’ into the representational context. The representational is one of several ways that Ithkuil overtly renders all metaphorical, symbolic, or metonymic usages (from a grammatical standpoint).
+<br><br>
+‘The cat ran past the doorway.’  [ = connotes that the cat, the running past, and the doorway are metaphors]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="cont" id="cont3" value="cont3"></td>
                 <th><label class="form-check-label" for="cont3">Amalgamative</label></th>
-                <td>The subject has significance both as itself and as a representation of all instances of the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acontext3" aria-expanded="false" aria-controls="acontext3">
+            The subject has significance both as itself and as a representation of all instances of the subject
+            </button>
+            <div id="acontext3" class="accordion-collapse collapse">
+                The amalgamative context is the most abstract and difficult to understand from a Western linguistic perspective. It focuses on the systemic, holistic, gestalt-like, componential nature of a formative, implying that its objective and subjective totality is derived synergistically from (or as an emergent property of) the interrelationships between all of its parts, not just in terms of a static momentary appraisal, but in consideration of the entire developmental history of the noun and any interactions and relationships it has (whether past, present or potential) within the larger context of the world. Its use indicates the speaker is inviting the hearer to subjectively consider all the subjective wonder, emotional nuances, psychological ramifications and/or philosophical implications associated with the noun’s existence, purpose, or function, as being a world unto itself, intrinsically interconnected with the wider world beyond it on many levels.
+<br>
+Thus the amalgamative version of our sentence The cat ran past the doorway would take on quite melodramatic implications, with the cat being representative of everything about cats and all they stand for, the doorway as being representative of the nature of doorways as portals of change, thresholds of departure, and the juncture of past and the future, while the act of running becomes representative of flight from enemies, rapidity of movement, the body at maximum energy expenditure, etc.
+<br><br>
+‘The cat ran past the doorway.’  [ = connotes a focus on the emotional impact plus cultural significance of the event]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
         </table>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
@@ -797,19 +1389,122 @@ function functModifyer(tracker){
 //Phase 8: the choice between case and illocution (validation is only on the first illocution)
 function phase8() {
     let guide = document.getElementById("guideText");
-    guide.textContent = `Now, you need to choose whether your word will use case or illocution.`
+    guide.innerHTML = `Now, you need to choose whether your word will use case or illocution.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="choice" id="choice0" value="choice0"></td>
                 <th><label class="form-check-label" for="choice0">Case</label></th>
-                <td>The Case refers to what roles nouns take in the scene described by your word</td>
+                <td><div class="accordion accordion-flush">
+    <div class="accordion-item">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#caseintro" aria-expanded="false" aria-controls="caseintro">
+        The Case refers to what roles nouns take in the scene described by your word
+        </button>
+        <div id="caseintro" class="accordion-collapse collapse">
+            Anyone who has studied German, Latin, Russian, Classical Greek or Sanskrit, is familiar with the concept of Case. Case generally refers to a morphological scheme in which a noun, whether via internal mutation of its phonemes or via affixes, shows what grammatical “role” it plays in the phrase or sentence in which it appears. For example, in the English sentence It was me she saw, the use of the word ‘she’ as opposed to ‘her’ and the use of ‘me’ as opposed to ‘I’ distinguishes the subject of the sentence (the person seeing) from the object of the verb (the one being seen). Similarly, in the German sentence Der Bruder des Knaben sah den Mann (= ‘The boy’s brother saw the man’), the words ‘der’, ‘des’ and ‘den’ distinguish the subject of the sentence ‘brother’ (nominative case) from the possessor ‘boy’ (genitive case) from the object ‘man’ (accusative case).
+<br>
+The concept of “case” can extend far beyond the notions of subject, object and possessor. Depending on the particular language, there may be noun cases which specify the location or position of a noun, whether a noun accompanies another or derives from another or is the recipient of another. In general, noun cases in those languages which rely upon them often substitute for what in English is accomplished using prepositions or prepositional phrases.
+<br>
+There are 68 cases in New Ithkuil, each marked on a formative by a vocalic affix in Slot IX.  The individual cases are described below in Sections 4.2 through 4.9.  However, before doing so, it will be helpful to first discuss the relationship between case and semantic role, as well as the notion of argument structure.
+<br><br>
+In most languages, case operates at the surface structure level of language to signify arbitrary grammatical relations such as subject, direct object, indirect object. The deeper level of “semantic role” is ignored in terms of morphological designations. The notion of semantic role can be illustrated by the following set of sentences:
+<br><br>
+(1a) John opened the door with the key.<br>
+(1b) The key opened the door.<br>
+(1c) The wind opened the door.<br>
+(1d) The door opened.
+<br><br>
+In each of these sentences case is assigned based on “slot”, i.e., the position of the nouns relative to the verb, irrespective of their semantic roles. Thus the “subjects” of the sentences are, respectively, John, the key, the wind, and the door. Yet it can be seen that, semantically speaking, these four sentences are interrelated in a causal way. Specifically, Sentence (1b) results directly from sentence (1a), and sentence (1d) results directly from either (1b) or (1c). We see that the case of the noun ‘key’ in sentence (1a) is prepositional, while in sentence (1b) it is the subject. Yet, the key plays the same semantic role in both sentences: the physical instrument by which the act of opening is accomplished. As for the noun ‘door,’ it is marked as a direct object in the first three sentences and as a subject in the fourth, even though its semantic role in all four sentences never changes, i.e., it is the noun which undergoes a change in its state as a result of the act of opening. The noun ‘John’ in sentence (1a) is marked as a subject, the same case as ‘key’ in (1b), the ‘wind’ in (1c) and the ‘door’ in (1d), yet the semantic role of ‘John’ is entirely different than the role of ‘key’ in (1b) and different again from ‘door’ in (1c), i.e., John is acting as the conscious, deliberate initiator of the act of opening. Finally, the noun ‘wind’ in (1c), while marked as a subject, operates in yet another semantic role distinct from the subjects of the other sentences, i.e., an inanimate, blind force of nature which, while being the underlying cause of the act of opening, can make no conscious or willed choice to initiate such action.
+<br><br>
+The case structures of Western languages mark positional slot (i.e., grammatical relations) only, and have no overt way to indicate semantic role, thus providing no way of showing the intuitive causal relationship between sets of sentences like those above. In New Ithkuil, however, the case of a noun is based on its underlying semantic role, not its syntactic position in the sentence relative to the verb. These semantic roles reflect a more fundamental or primary level of language irrespective of the surface case marking of nouns in other languages. Thus New Ithkuil noun declension more accurately reflects the underlying semantic function of nouns in sentences.
+<br>
+The following semantic roles are marked by noun cases in New Ithkuil. They correspond roughly to the “subjects” and “objects” of Western languages:
+<br><br>
+<b>Agent:</b> The animate, (and usually conscious and deliberate) initiator of an act which results in another noun undergoing a consequent change in state or behavior, e.g., ‘John’ in Sentence (1a) above.
+<br>
+<b>Force:</b> An inanimate, unwilled cause of an act such as a force of nature like ‘wind’ in Sentence (1c) above.
+<br>
+<b>Instrument:</b> The noun which functions as the physical means or tool by which an act is initiated or performed, e.g., ‘key’ in Sentences (1a) and (1b) above.
+<br>
+<b>Patient:</b> The noun which undergoes a change in state or behavior as a result of an act initiated or caused by itself or by another noun, e.g., ‘door’ in all four sentences above.
+<br><br>
+Additional semantic roles corresponding to subjects and objects in Western languages exist in New Ithkuil as overt noun cases. These include the roles of enabler, experiencer, stimulus, recipient, and content, and are explained below using the following set of sentences as illustrations.
+<br><br>
+(2a)  Mary hits the children.<br>
+(2b)  Mary entertains the children.<br>
+(2c)  Mary sees the children.<br>
+(2d)  Mary tells the children a story.<br>
+(2e)  Mary wants children.
+<br><br>
+Examining these five sentences, we notice that the noun Mary is in the subject slot in all of them and the children is the direct object (except in the fourth sentence), even though the semantic roles of both nouns are entirely different in each of these five sentences. Beginning with Sentence (2a) we see that Mary is an agent which tangibly causes injury or pain to the children who obviously function in the role of patient. Thus (2a) is identical to sentence (1a) in terms of the roles portrayed by the subject and direct object.
+<br>
+In Sentence (2b) however, Mary entertains the children, there is a subtle distinction. At first we might consider Mary an agent who initiates a change in the children (i.e., the fact that they become entertained). But, in fact, the act of entertainment is not one whose result (enjoyment by the audience) can be guaranteed by the party doing the entertaining. In fact, the result of the act of entertainment is not Mary’s to determine, but rather the children’s, based on whether they “feel” a sense of enjoyment at experiencing Mary’s act. And so, Mary is more like a patient here, not an agent, as she is undergoing a change in her state or behavior (she is performing an attempt to entertain) which she herself has chosen to initiate and undergo, yet the act has the potential to cause a resulting change in the children, the success of this motivation to be determined by the children, however, not Mary. Such a semantic role as Mary here is termed an enabler. And how do the children make the decision as to whether they are entertained or not (i.e., what is their semantic role?). Can the children deliberately or consciously choose to feel a sense of enjoyment, or are they not themselves unwilling “patients” to their own emotional reactions? In case grammar, a party such as the children who undergo an unwilled experience is termed an experiencer. Besides emotional reactions, such unwilled experiences include autonomic sensory perceptions (e.g., parties that see or hear because their eyes were open and pointed in a particular direction or who were within earshot of a sound), and autonomic bodily reactions or responses as well as proprioceptive sensations (e.g., coughing, sneezing, perspiring, feeling hot or cold, feeling pain, etc.).
+<br>
+This notion of experiencer is likewise illustrated by Sentence (2c) Mary sees the children, in which the verb ‘see’ denotes an automatic sensory experience, not a deliberately initiated action. In other words, it is the nature of the sense of sight to function automatically whenever a person is conscious and his/her eyes are open. The verb ‘see’ does not necessarily imply a conscious or deliberately willed action of “seeing” (as would be implied by the verb ‘to look [at]’). Therefore, the “action” is automatic and uninitiated; it is, in fact, not an action at all, but rather an experiential state which the person doing the seeing undergoes. In other words, the person seeing is actually a kind of “patient,” as it is he/she who undergoes the experience of (and physical or emotional reaction to) the particular sight. Such undergoers of sensory verbs and other unwilled states (e.g., emotional states or reactions, autonomic bodily reactions such as sneezing, physical states of sensation such as being hot or cold, etc.) are categorized in the role of experiencer. And what of the children’s role in sentence (2c)? Unlike the first three sentences, the children do not undergo any action. Certainly the process of “being seen” by Mary does not in itself cause a physical change or reaction of any kind in the entity being seen. Nor can the children be analyzed as “initiating” the act of sight, as they may be completely unaware that Mary is seeing them. As a result, the children’s semantic role is merely that of stimulus, a neutral, unwitting originating reason for the experiential state being undergone by the other noun participant.
+<br>
+In Sentence (2d) Mary tells the children a story, Mary is a patient who initiates the action which she herself undergoes, the telling of a story. The children do not undergo an unwilled emotional, sensory, or bodily reaction here, but rather are the passive and more or less willing recipient of information, the role of an “indirect object” in Western languages. The story, on the other hand, is merely a non-participatory abstract referent, whose role is termed content.
+<br>
+The role of content also applies to the children in Sentence (2e) Mary wants children, where they function as the “object” of Mary’s desire. Since no tangible action is occurring, nor are the children undergoing any result of change of state, nor need they be even aware of Mary’s desire, they are, like the story in sentence (2d), merely non-participatory referents. As for Mary’s role in (2e), the emotional state of desire, being unwilled, self-activating, and subjectively internal, creates a situation similar to an automatic sensory perception or autonomic body response; thus, Mary’s role is again that of experiencer.
+<br><br>
+In addition to case being based on semantic roles, New Ithkuil differs in another important respect from natural languages in that it does not have a default argument structure for its verbal formatives.  This is explained below.
+<br>
+The individual verbs of natural languages each have an implied argument structure, i.e., a pattern of how nouns (i.e., “arguments”) interact with the particular verb and what formal role (from a morpho-semantic perspective) each of those nouns plays in relation to the verb.  For example, the verb ‘hit’ in English implies the existence of an agent (i.e., someone doing the hitting) and a patient (i.e., someone undergoing the effect/result of the hitting), as in ‘He hit the dog.’  A different argument structure is illustrated by the verb ‘give’ which implies an agent doing the giving, a patient undergoing the receiving, and a noun functioning in the semantic role of content, i.e., the item being given/received.
+<br>
+The grammar of natural languages specifies the requirements of which arguments to a verb must be present for a sentence to be grammatical and which arguments are optional.  This is illustrated, for example, in the following English sentences (ungrammatical sentences are preceded by an asterisk): 
+<br><br>
+3a)      Sam gave the girl a book.<br>
+3b)      Sam gave a book.<br>
+3c)       Sam gave.<br>
+3d)      * Sam gave the girl.  (Intended meaning:  Sam gave something to the girl.)<br>
+3e)      * Gave the girl a book.  (Intended meaning:  The girl was given a book.)<br>
+3f)       * Gave the girl.  (Intended meaning:  The girl was given something.)<br>
+3g)      * Gave a book.  (Intended meaning:  Someone gave a book.)<br>
+3h)      * Gave.  (Intended meaning:  Someone did some giving, or Giving occurred).
+<br><br>
+In sentence (3a), all three arguments to the verb ‘gave’ are expressed, while in sentence (3b) the patient/recipient has been deleted.  Sentence (3c) deletes both the patient/recipient and the content argument.  In sentence (3d) however, when we try to delete the content argument of book while preserving the patient/recipient, the sentence requires syntactic restructuring into Sam gave [something] to the girl in order to remain grammatical (the asterisk * in front of the sentence indicates it is ungrammatical).  Likewise, sentences (3e), (3f), (3g) and (3h) are ungrammatical when we try to delete the agent, as well as either or both of the other two arguments as well, requiring paraphrasing to make the intended meaning grammatical).
+<br>
+Compare the above group of sentences containing the verb ‘gave’ with the sentences below featuring the verb ‘broke’:
+<br><br>
+4a)    Tim broke the window with a hammer.<br>
+4b)    Tim broke the window.<br>
+4c)    The hammer broke the window.<br>
+4d)    The window broke.<br>
+4e)    * The hammer broke.  (Intended meaning:  The hammer broke something.)<br>
+4f)    * Tim broke.  (Intended meaning:  Tim broke something, or Tim did some breaking.)
+<br><br>
+Notice how sentence (3c) above, Sam gave, is grammatical, but the similarly structured sentence (4f) Tim broke is not.  Conversely, notice in comparing sentences (4a) and (4d) that the patient window is grammatical in both object and subject slots, but similarly placing the patient girl from sentence (3a) into subject slot gives the ungrammatical sentence *The girl gave (with intended meaning:  The girl was given something or Someone gave the girl something.)
+<br>
+Other examples of constraints on argument structure in English are illustrated as follows:
+<br>
+‘Bill cut the cake with a knife’ can be shortened to ‘Bill cut the cake’, but the syntactically identical ‘She put the book on the shelf’ cannot be shortened to *’She put the book’.
+<br>
+‘Treatment healed my wounds’ can delete its agent to give ‘My wounds healed’, but the similar ‘Treatment cured my wounds’ does not allow agent-deletion to *’My wounds cured’.
+<br>
+As can be seen, languages such as English are very haphazard in the various constraints on argument structure applied to individual verbs.  Sometimes it is possible to delete arguments but at other times doing so results in an ungrammatical sentence, even though a semantically equivalent paraphrase exists. New Ithkuil has no such constraints on its argument structure.  As long as a sentence makes sense semantically and the relationships between explicit or implied arguments and their verb can be determined or inferred, then the New Ithkuil sentence will be grammatically permissible.  This is possible because its nouns are marked for semantically-based case, as well as the fact that verbs are marked for Function, a category we discussed in Section 3.8 above.
+<br>
+The example sentences above illustrate that the deletion of implied arguments requires a listener/reader to infer the existence of those arguments required for the sentence to make sense semantically.  New Ithkuil, like natural languages, allows for such deletion of implied arguments.  However, if necessary to avoid ambiguity, or to explicitly indicate the status of such deleted arguments, the language provides an affix to delineate the role of arguments inferred by the listener.  This affix, the SIA Staus of Inferred Arguments affix is listed in Sec. 4.2.11 below.
+        </div>
+    </div>
+</div></td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="choice" id="choice1" value="choice1"></td>
                 <th><label class="form-check-label" for="choice1">Illocution</label></th>
-                <td>The Illocution refers to the purpose of the statement being made</td>
+                <td>
+                <div class="accordion accordion-flush">
+    <div class="accordion-item">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#illocutionintro" aria-expanded="false" aria-controls="illocutionintro">
+        The Illocution refers to the purpose of the statement being made
+        </button>
+        <div id="illocutionintro" class="accordion-collapse collapse">
+            In addition to the five verbal categories shown in formative Slot VIII, as detailed in Chapter 5, there are two additional morphological categories that apply to verbal formatives — Illocution and Validation.  These categories are shown by the vocalic VK affix in Slot IX.  Note that in Chapter 4 above, we’ve already seen that Slot IX is used for the VC case affix for nouns.  The VK affix for verbs uses the same vowel-forms as affixes as the VC case affix — the distinction as to whether an affix in Slot IX is VC or VK is determined by the syllabic stress of the word.  If the word has ultimate stress (i.e., stress on the final syllable), the Slot IX value is VK ; otherwise, it is a VC case marker.  Sec. 6.1 below explains the categories of Illocution and Validation, while Sec. 6.1.3 below provides the Slot IX VK affix values denoting these categories.
+            <br>
+            Illocution refers to the type of “speech act” being made by a speaker, i.e., the purpose of the statement in terms of how the addressee is to interpret either its truth-value, or its requirements/demands upon the speaker in terms of a physical and/or psychological response.  There are nine illocutions.  Additionally, the first Illocution, ASSERTIVE, has eight sub-types relating to the evidentiary basis for the assertion (analyzed in Sec. 6.1.2 below under Validation).
+        </div>
+    </div>
+</div>
+                </td>
             </tr>
         </table>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
@@ -837,371 +1532,1458 @@ function phase8() {
 //Phase 8_1: Case, which takes up the entirety of page 4
 function phase8_1() {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The Case refers to what roles nouns take in the scene described by your word. There is only one case applied to the word, but they can be grouped into certain categories:`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+    <div class="accordion-item">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#caseintro" aria-expanded="false" aria-controls="caseintro">
+        The Case refers to what roles nouns take in the scene described by your word. There is only one case applied to the word, but they can be grouped into certain categories:
+        </button>
+        <div id="caseintro" class="accordion-collapse collapse">
+            Anyone who has studied German, Latin, Russian, Classical Greek or Sanskrit, is familiar with the concept of Case. Case generally refers to a morphological scheme in which a noun, whether via internal mutation of its phonemes or via affixes, shows what grammatical “role” it plays in the phrase or sentence in which it appears. For example, in the English sentence It was me she saw, the use of the word ‘she’ as opposed to ‘her’ and the use of ‘me’ as opposed to ‘I’ distinguishes the subject of the sentence (the person seeing) from the object of the verb (the one being seen). Similarly, in the German sentence Der Bruder des Knaben sah den Mann (= ‘The boy’s brother saw the man’), the words ‘der’, ‘des’ and ‘den’ distinguish the subject of the sentence ‘brother’ (nominative case) from the possessor ‘boy’ (genitive case) from the object ‘man’ (accusative case).
+<br>
+The concept of “case” can extend far beyond the notions of subject, object and possessor. Depending on the particular language, there may be noun cases which specify the location or position of a noun, whether a noun accompanies another or derives from another or is the recipient of another. In general, noun cases in those languages which rely upon them often substitute for what in English is accomplished using prepositions or prepositional phrases.
+<br>
+There are 68 cases in New Ithkuil, each marked on a formative by a vocalic affix in Slot IX.  The individual cases are described below in Sections 4.2 through 4.9.  However, before doing so, it will be helpful to first discuss the relationship between case and semantic role, as well as the notion of argument structure.
+<br><br>
+In most languages, case operates at the surface structure level of language to signify arbitrary grammatical relations such as subject, direct object, indirect object. The deeper level of “semantic role” is ignored in terms of morphological designations. The notion of semantic role can be illustrated by the following set of sentences:
+<br><br>
+(1a) John opened the door with the key.<br>
+(1b) The key opened the door.<br>
+(1c) The wind opened the door.<br>
+(1d) The door opened.
+<br><br>
+In each of these sentences case is assigned based on “slot”, i.e., the position of the nouns relative to the verb, irrespective of their semantic roles. Thus the “subjects” of the sentences are, respectively, John, the key, the wind, and the door. Yet it can be seen that, semantically speaking, these four sentences are interrelated in a causal way. Specifically, Sentence (1b) results directly from sentence (1a), and sentence (1d) results directly from either (1b) or (1c). We see that the case of the noun ‘key’ in sentence (1a) is prepositional, while in sentence (1b) it is the subject. Yet, the key plays the same semantic role in both sentences: the physical instrument by which the act of opening is accomplished. As for the noun ‘door,’ it is marked as a direct object in the first three sentences and as a subject in the fourth, even though its semantic role in all four sentences never changes, i.e., it is the noun which undergoes a change in its state as a result of the act of opening. The noun ‘John’ in sentence (1a) is marked as a subject, the same case as ‘key’ in (1b), the ‘wind’ in (1c) and the ‘door’ in (1d), yet the semantic role of ‘John’ is entirely different than the role of ‘key’ in (1b) and different again from ‘door’ in (1c), i.e., John is acting as the conscious, deliberate initiator of the act of opening. Finally, the noun ‘wind’ in (1c), while marked as a subject, operates in yet another semantic role distinct from the subjects of the other sentences, i.e., an inanimate, blind force of nature which, while being the underlying cause of the act of opening, can make no conscious or willed choice to initiate such action.
+<br><br>
+The case structures of Western languages mark positional slot (i.e., grammatical relations) only, and have no overt way to indicate semantic role, thus providing no way of showing the intuitive causal relationship between sets of sentences like those above. In New Ithkuil, however, the case of a noun is based on its underlying semantic role, not its syntactic position in the sentence relative to the verb. These semantic roles reflect a more fundamental or primary level of language irrespective of the surface case marking of nouns in other languages. Thus New Ithkuil noun declension more accurately reflects the underlying semantic function of nouns in sentences.
+<br>
+The following semantic roles are marked by noun cases in New Ithkuil. They correspond roughly to the “subjects” and “objects” of Western languages:
+<br><br>
+<b>Agent:</b> The animate, (and usually conscious and deliberate) initiator of an act which results in another noun undergoing a consequent change in state or behavior, e.g., ‘John’ in Sentence (1a) above.
+<br>
+<b>Force:</b> An inanimate, unwilled cause of an act such as a force of nature like ‘wind’ in Sentence (1c) above.
+<br>
+<b>Instrument:</b> The noun which functions as the physical means or tool by which an act is initiated or performed, e.g., ‘key’ in Sentences (1a) and (1b) above.
+<br>
+<b>Patient:</b> The noun which undergoes a change in state or behavior as a result of an act initiated or caused by itself or by another noun, e.g., ‘door’ in all four sentences above.
+<br><br>
+Additional semantic roles corresponding to subjects and objects in Western languages exist in New Ithkuil as overt noun cases. These include the roles of enabler, experiencer, stimulus, recipient, and content, and are explained below using the following set of sentences as illustrations.
+<br><br>
+(2a)  Mary hits the children.<br>
+(2b)  Mary entertains the children.<br>
+(2c)  Mary sees the children.<br>
+(2d)  Mary tells the children a story.<br>
+(2e)  Mary wants children.
+<br><br>
+Examining these five sentences, we notice that the noun Mary is in the subject slot in all of them and the children is the direct object (except in the fourth sentence), even though the semantic roles of both nouns are entirely different in each of these five sentences. Beginning with Sentence (2a) we see that Mary is an agent which tangibly causes injury or pain to the children who obviously function in the role of patient. Thus (2a) is identical to sentence (1a) in terms of the roles portrayed by the subject and direct object.
+<br>
+In Sentence (2b) however, Mary entertains the children, there is a subtle distinction. At first we might consider Mary an agent who initiates a change in the children (i.e., the fact that they become entertained). But, in fact, the act of entertainment is not one whose result (enjoyment by the audience) can be guaranteed by the party doing the entertaining. In fact, the result of the act of entertainment is not Mary’s to determine, but rather the children’s, based on whether they “feel” a sense of enjoyment at experiencing Mary’s act. And so, Mary is more like a patient here, not an agent, as she is undergoing a change in her state or behavior (she is performing an attempt to entertain) which she herself has chosen to initiate and undergo, yet the act has the potential to cause a resulting change in the children, the success of this motivation to be determined by the children, however, not Mary. Such a semantic role as Mary here is termed an enabler. And how do the children make the decision as to whether they are entertained or not (i.e., what is their semantic role?). Can the children deliberately or consciously choose to feel a sense of enjoyment, or are they not themselves unwilling “patients” to their own emotional reactions? In case grammar, a party such as the children who undergo an unwilled experience is termed an experiencer. Besides emotional reactions, such unwilled experiences include autonomic sensory perceptions (e.g., parties that see or hear because their eyes were open and pointed in a particular direction or who were within earshot of a sound), and autonomic bodily reactions or responses as well as proprioceptive sensations (e.g., coughing, sneezing, perspiring, feeling hot or cold, feeling pain, etc.).
+<br>
+This notion of experiencer is likewise illustrated by Sentence (2c) Mary sees the children, in which the verb ‘see’ denotes an automatic sensory experience, not a deliberately initiated action. In other words, it is the nature of the sense of sight to function automatically whenever a person is conscious and his/her eyes are open. The verb ‘see’ does not necessarily imply a conscious or deliberately willed action of “seeing” (as would be implied by the verb ‘to look [at]’). Therefore, the “action” is automatic and uninitiated; it is, in fact, not an action at all, but rather an experiential state which the person doing the seeing undergoes. In other words, the person seeing is actually a kind of “patient,” as it is he/she who undergoes the experience of (and physical or emotional reaction to) the particular sight. Such undergoers of sensory verbs and other unwilled states (e.g., emotional states or reactions, autonomic bodily reactions such as sneezing, physical states of sensation such as being hot or cold, etc.) are categorized in the role of experiencer. And what of the children’s role in sentence (2c)? Unlike the first three sentences, the children do not undergo any action. Certainly the process of “being seen” by Mary does not in itself cause a physical change or reaction of any kind in the entity being seen. Nor can the children be analyzed as “initiating” the act of sight, as they may be completely unaware that Mary is seeing them. As a result, the children’s semantic role is merely that of stimulus, a neutral, unwitting originating reason for the experiential state being undergone by the other noun participant.
+<br>
+In Sentence (2d) Mary tells the children a story, Mary is a patient who initiates the action which she herself undergoes, the telling of a story. The children do not undergo an unwilled emotional, sensory, or bodily reaction here, but rather are the passive and more or less willing recipient of information, the role of an “indirect object” in Western languages. The story, on the other hand, is merely a non-participatory abstract referent, whose role is termed content.
+<br>
+The role of content also applies to the children in Sentence (2e) Mary wants children, where they function as the “object” of Mary’s desire. Since no tangible action is occurring, nor are the children undergoing any result of change of state, nor need they be even aware of Mary’s desire, they are, like the story in sentence (2d), merely non-participatory referents. As for Mary’s role in (2e), the emotional state of desire, being unwilled, self-activating, and subjectively internal, creates a situation similar to an automatic sensory perception or autonomic body response; thus, Mary’s role is again that of experiencer.
+<br><br>
+In addition to case being based on semantic roles, New Ithkuil differs in another important respect from natural languages in that it does not have a default argument structure for its verbal formatives.  This is explained below.
+<br>
+The individual verbs of natural languages each have an implied argument structure, i.e., a pattern of how nouns (i.e., “arguments”) interact with the particular verb and what formal role (from a morpho-semantic perspective) each of those nouns plays in relation to the verb.  For example, the verb ‘hit’ in English implies the existence of an agent (i.e., someone doing the hitting) and a patient (i.e., someone undergoing the effect/result of the hitting), as in ‘He hit the dog.’  A different argument structure is illustrated by the verb ‘give’ which implies an agent doing the giving, a patient undergoing the receiving, and a noun functioning in the semantic role of content, i.e., the item being given/received.
+<br>
+The grammar of natural languages specifies the requirements of which arguments to a verb must be present for a sentence to be grammatical and which arguments are optional.  This is illustrated, for example, in the following English sentences (ungrammatical sentences are preceded by an asterisk): 
+<br><br>
+3a)      Sam gave the girl a book.<br>
+3b)      Sam gave a book.<br>
+3c)       Sam gave.<br>
+3d)      * Sam gave the girl.  (Intended meaning:  Sam gave something to the girl.)<br>
+3e)      * Gave the girl a book.  (Intended meaning:  The girl was given a book.)<br>
+3f)       * Gave the girl.  (Intended meaning:  The girl was given something.)<br>
+3g)      * Gave a book.  (Intended meaning:  Someone gave a book.)<br>
+3h)      * Gave.  (Intended meaning:  Someone did some giving, or Giving occurred).
+<br><br>
+In sentence (3a), all three arguments to the verb ‘gave’ are expressed, while in sentence (3b) the patient/recipient has been deleted.  Sentence (3c) deletes both the patient/recipient and the content argument.  In sentence (3d) however, when we try to delete the content argument of book while preserving the patient/recipient, the sentence requires syntactic restructuring into Sam gave [something] to the girl in order to remain grammatical (the asterisk * in front of the sentence indicates it is ungrammatical).  Likewise, sentences (3e), (3f), (3g) and (3h) are ungrammatical when we try to delete the agent, as well as either or both of the other two arguments as well, requiring paraphrasing to make the intended meaning grammatical).
+<br>
+Compare the above group of sentences containing the verb ‘gave’ with the sentences below featuring the verb ‘broke’:
+<br><br>
+4a)    Tim broke the window with a hammer.<br>
+4b)    Tim broke the window.<br>
+4c)    The hammer broke the window.<br>
+4d)    The window broke.<br>
+4e)    * The hammer broke.  (Intended meaning:  The hammer broke something.)<br>
+4f)    * Tim broke.  (Intended meaning:  Tim broke something, or Tim did some breaking.)
+<br><br>
+Notice how sentence (3c) above, Sam gave, is grammatical, but the similarly structured sentence (4f) Tim broke is not.  Conversely, notice in comparing sentences (4a) and (4d) that the patient window is grammatical in both object and subject slots, but similarly placing the patient girl from sentence (3a) into subject slot gives the ungrammatical sentence *The girl gave (with intended meaning:  The girl was given something or Someone gave the girl something.)
+<br>
+Other examples of constraints on argument structure in English are illustrated as follows:
+<br>
+‘Bill cut the cake with a knife’ can be shortened to ‘Bill cut the cake’, but the syntactically identical ‘She put the book on the shelf’ cannot be shortened to *’She put the book’.
+<br>
+‘Treatment healed my wounds’ can delete its agent to give ‘My wounds healed’, but the similar ‘Treatment cured my wounds’ does not allow agent-deletion to *’My wounds cured’.
+<br>
+As can be seen, languages such as English are very haphazard in the various constraints on argument structure applied to individual verbs.  Sometimes it is possible to delete arguments but at other times doing so results in an ungrammatical sentence, even though a semantically equivalent paraphrase exists. New Ithkuil has no such constraints on its argument structure.  As long as a sentence makes sense semantically and the relationships between explicit or implied arguments and their verb can be determined or inferred, then the New Ithkuil sentence will be grammatically permissible.  This is possible because its nouns are marked for semantically-based case, as well as the fact that verbs are marked for Function, a category we discussed in Section 3.8 above.
+<br>
+The example sentences above illustrate that the deletion of implied arguments requires a listener/reader to infer the existence of those arguments required for the sentence to make sense semantically.  New Ithkuil, like natural languages, allows for such deletion of implied arguments.  However, if necessary to avoid ambiguity, or to explicitly indicate the status of such deleted arguments, the language provides an affix to delineate the role of arguments inferred by the listener.  This affix, the SIA Staus of Inferred Arguments affix is listed in Sec. 4.2.11 below.
+        </div>
+    </div>
+</div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
+        <div class="accordion accordion-flush">
+    <div class="accordion-item">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#case0intro" aria-expanded="false" aria-controls="case0intro">
         <p>Transrelative cases classify nouns in relation to an action.</p>
+        </button>
+        <div id="case0intro" class="accordion-collapse collapse">
+            The Transrelative cases refer to nine cases used to identify nouns functioning as participants to a verb, what in Western grammatical terms would be referred to as “subjects” and “objects” and most likely marked as either nominative, accusative, or dative. It is these cases which more or less correspond to the semantic roles identified in Sec. 4.1 above. The nine transrelative cases are the thematic, instrumental, absolutive, affective, stimulative, effectuative, ergative, dative, and inducive.  Following are explanations of the function and usage of each case.
+        </div>
+    </div>
+</div>
             <table>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case0" value="case0"></td>
                     <th><label class="form-check-label" for="case0">Thematic</label></th>
-                    <td>A participant that does not undergo any change of state</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase00" aria-expanded="false" aria-controls="acase00">
+            A participant that does not undergo any change of state
+            </button>
+            <div id="acase00" class="accordion-collapse collapse">
+                The thematic case is marked by the VC affix -a in Slot IX of a formative.  It indicates the (usually inanimate) party which is a participant to the verbal predicate where that participant does not undergo any tangible change of state.  Its semantic role is that of CONTENT, as described earlier.
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case1" value="case1"></td>
                     <th><label class="form-check-label" for="case1">Instrumental</label></th>
-                    <td>A means through which an effect is implemented</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase01" aria-expanded="false" aria-controls="acase01">
+            A means through which an effect is implemented
+            </button>
+            <div id="acase01" class="accordion-collapse collapse">
+                The instrumental case is marked by the VC affix -ä in Slot IX of a formative.  It indicates the entity acting as means utilized by an explicit or implicit agent to implement/carry out the effect/impact of an act/event.  Its semantic role is that of INSTRUMENT, as described earlier.
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case2" value="case2"></td>
                     <th><label class="form-check-label" for="case2">Absolutive</label></th>
-                    <td>The subject to which an event is done</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase02" aria-expanded="false" aria-controls="acase02">
+            The subject to which an event is done
+            </button>
+            <div id="acase02" class="accordion-collapse collapse">
+                The absolutive case is marked by the VC affix -e in Slot IX of a formative.  It indicates the party that is the target of, or undergoes, the effect/impact or change of state as a result of a tangible act/event.  Its semantic role is that of PATIENT, as described earlier.
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case3" value="case3"></td>
                     <th><label class="form-check-label" for="case3">Affective</label></th>
-                    <td>The subject that experiences some change to its own state</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase03" aria-expanded="false" aria-controls="acase03">
+            The subject that experiences some change to its own state
+            </button>
+            <div id="acase03" class="accordion-collapse collapse">
+                The affective case is marked by the VC affix -i in Slot IX of a formative.  It indicates the party who undergoes an unwilled, affective experience, e.g., coughing, sneezing, feeling hot/cold, trembling, experiencing sensory input (tactile, olfactory, visual, aural, gustatory), proprioceptive states, psychological/emotional states, reflex reactions such as cringing, yawning, ducking, screaming in fright, etc.  Its semantic role is that of EXPERIENCER, as described earlier.
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case4" value="case4"></td>
                     <th><label class="form-check-label" for="case4">Stimulative</label></th>
-                    <td>The party that triggers an existential state on another party</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase04" aria-expanded="false" aria-controls="acase04">
+            The party that triggers an existential state on another party
+            </button>
+            <div id="acase04" class="accordion-collapse collapse">
+                The stimulative case is marked by the VC affix -ëi in Slot IX of a formative.  It indicates the party/entity/idea/thought/situation or mental state which triggers an unwilled, affective response or is the trigger for an existential states with no tangibly affected patient, e.g., The hammer exemplifies toolship, The man possesses a cat, That book contains poems..  Its semantic role is that of STIMULUS, as described earlier.
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case5" value="case5"></td>
                     <th><label class="form-check-label" for="case5">Effectuative</label></th>
-                    <td>The party that enables an event to occur</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase05" aria-expanded="false" aria-controls="acase05">
+            The party that enables an event to occur
+            </button>
+            <div id="acase05" class="accordion-collapse collapse">
+                The effectuative case is marked by the VC affix -ö in Slot IX of a formative.  It indicates the party/force that initiates a chain of causal events or who induces another party to act as an agent.  Note that the exact nature of the enablement is specifiable via the ENB affix described in the Affixes document.  Its semantic role is that of ENABLER, as described earlier.
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case6" value="case6"></td>
                     <th><label class="form-check-label" for="case6">Ergative</label></th>
-                    <td>The agent that causes an event which changes the state of another party</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase06" aria-expanded="false" aria-controls="acase06">
+            The agent that causes an event which changes the state of another party
+            </button>
+            <div id="acase06" class="accordion-collapse collapse">
+                The ergative case is marked by the VC affix -o in Slot IX of a formative.  It indicates the animate party or inanimate force which initiates/causes an act/event which creates a tangible effect or change of state in a patient.  Its semantic role is that of AGENT or FORCE, as described earlier.
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case7" value="case7"></td>
                     <th><label class="form-check-label" for="case7">Dative</label></th>
-                    <td>The recipient of an action or item</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase07" aria-expanded="false" aria-controls="acase07">
+            The recipient of an action or item
+            </button>
+            <div id="acase07" class="accordion-collapse collapse">
+                The dative case is marked by the VC affix -ü in Slot IX of a formative.  Its semantic role is that of RECIPIENT, as described earlier in Sec. 4.1.2, indicating the party which is the (intended) recipient of a verb of transference, transmission, or communication.  Examples:  Give the dog a bone, I’ll tell her your secret, The host introduced me to the guests.
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case8" value="case8"></td>
                     <th><label class="form-check-label" for="case8">Inducive</label></th>
-                    <td>A party that causes a change of state to itself</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase08" aria-expanded="false" aria-controls="acase08">
+            A party that causes a change of state to itself
+            </button>
+            <div id="acase08" class="accordion-collapse collapse">
+                The inducive case is marked by the VC affix -u in Slot IX of a formative.  Its semantic role is that of simultaneous AGENT and PATIENT, as described earlier in Sec. 4.1.1, indicating the patient who undergoes the tangible effect, impact, or change of state of an act/event initiated/caused by that self-same party. Examples: The boys run in the playground, We talked for hours, The couple eats dinner.
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
             </table>
-        <p>Apositive cases designate a state of possession, and classify the status of this possession.</p>
+        <div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#case1intro" aria-expanded="false" aria-controls="case1intro">
+            <p>Apositive cases designate a state of possession, and classify the status of this possession.</p>
+            </button>
+            <div id="case1intro" class="accordion-collapse collapse">
+                Those Western languages which have possessive cases usually have only one such case, often functioning in a vague and ambiguous way to show varying types of relationships between two nouns. For example, notice the differing relationships expressed by the possessive in the following English sentences:
+<br><br>
+the man’s hat = the hat belonging to him [alienable possession]<br>
+the man’s house = the house he legally owns [proprietary responsibility]<br>
+the man’s arm = part of his body [inalienable component]<br>
+the man’s brother = the brother related to him [genetic relationship]<br>
+the man’s happiness = he feels happy [affective experience]<br>
+the man’s rescue = he was or will be rescued [target of others’ purpose]<br>
+the man’s gift = the gift is for him [benefaction]<br>
+the man’s gift = the gift is from him [source]<br>
+the man’s world = the world in which he lives [inherent subjective association]<br>
+the man’s team = the team he is associated with [interactive mutual association]<br>
+the man’s story = the story about him [topical reference]<br>
+the man’s painting = the picture he painted [creation/authorship]<br>
+the man’s command = his being a commander [role or function]
+<br><br>
+In many instances, the English possessive is totally ambiguous, e.g., does ‘the man’s story’ mean the one he wrote or the one about him? Regarding ‘the man’s rescue,’ did the man do the rescuing or is he the one being rescued? Is ‘the man’s gift’ one he is giving or receiving?  New Ithkuil is more exact in specifying the nature of these relationships via case. Many of the above relationships are addressed by the nine Appositive cases and still others by the nine Associative cases presented in Sec. 4.4.
+<br>
+The Appositive cases make a distinction between alienable versus inalienable possession or attribution, as well as distinguishing whether the possession is inherent to the possessor or imposed or caused from without. These distinctions are explained below. Like Western languages (and unlike many American Indian and North Caucasian languages), the case marking is on the possessor noun, not the possessed. The nine Appositive cases are the possessive, proprietive, genitive, attributive, productive, interpretative, , originative, interdependent and partitive. Following are explanations of the function and usage of each case.
+            </div>
+        </div>
+    </div>
             <table>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case9" value="case9"></td>
                     <th><label class="form-check-label" for="case9">Possessive</label></th>
-                    <td>The subject currently has possession of another noun, which can be terminated</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase10" aria-expanded="false" aria-controls="acase10">
+            The subject currently has possession of another noun, which can be terminated
+            </button>
+            <div id="acase10" class="accordion-collapse collapse">
+                The possessive case is marked by the VC affix -ai in formative Slot IX.  The possessive is used to refer to a noun which has alienable (i.e., removable or severable) possession of another noun in the sense of having physical control or oversight of that noun, whether by chance circumstance or deliberate manipulation. The two nouns are not in any sense inherent parts of one another and the relationship between the two can be theoretically or actually terminated by an outside force or influence, or by decision of the possessor, usually by means of mere physical permanent separation of the possessor and possessed nouns. The possessive would be used to translate English phrases such as his coat (e.g., the one he is wearing, regardless of whether he owns it or not), the boy’s book (e.g., the one in his hand), Father’s chair (e.g., the one he happens to be sitting in, as in a restaurant).
+<br><br>
+‘father’s  chair’ [i.e., the one he’s sitting in]
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case10" value="case10"></td>
                     <th><label class="form-check-label" for="case10">Proprietive</label></th>
-                    <td>The subject is the owner of another noun</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase11" aria-expanded="false" aria-controls="acase11">
+            The subject is the owner of another noun
+            </button>
+            <div id="acase11" class="accordion-collapse collapse">
+                The proprietive case is marked by the VC affix -au in formative Slot IX.  The proprietive identifies a noun having alienable possession of another noun in the sense of quasi-permanent contextual control, ownership or oversight, whether by societal recognition, social convention, law, purchase or decree, which mere physical separation does not sever. The two nouns are not in any sense inherent parts of one another, however the relationship cannot be terminated except via an equally or more binding act, declaration, convention, law, process, etc. Using the same English examples used with the possessive above, we can analyze the connotative difference: his coat (i.e., the one he owns, regardless of whether he is wearing it or not), the boy’s book (e.g., the one he bought), Father’s chair (e.g., the one quasi-permanently assigned to him).
+<br><br>
+‘father’s  car’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case11" value="case11"></td>
                     <th><label class="form-check-label" for="case11">Genitive</label></th>
-                    <td>The subject has interminable possession or association with another noun</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase12" aria-expanded="false" aria-controls="acase12">
+            The subject has interminable possession or association with another noun
+            </button>
+            <div id="acase12" class="accordion-collapse collapse">
+                The genitive case is marked by the VC affix -ei in formative Slot IX.  The genitive is used to refer to a noun which has inalienable (i.e., unremovable, unseverable) possession of or association with another noun in the sense of having that noun as an inherent or intrinsic attribute, characteristic, physical part, or genetic (i.e., familial) bond, e.g., my hand, the building’s doors, the child’s father, the essence of that woman.
+<br><br>
+‘the skin of a peach’ ‘the clown’s face’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case12" value="case12"></td>
                     <th><label class="form-check-label" for="case12">Attributive</label></th>
-                    <td>The subject is the experiencer of an effect</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase13" aria-expanded="false" aria-controls="acase13">
+            The subject is the experiencer of an effect
+            </button>
+            <div id="acase13" class="accordion-collapse collapse">
+                The attributive case is marked by the the VC affix -eu in formative Slot IX.  The attributive is used to refer to a noun which inalienably experiences the effects of, or otherwise has an affective (see the affective case above) relationship with another noun, either as a temporary or permanent attribute, characteristic, or experience, whether physical or psychological, objective or subjective in nature. Examples: his pain, Mother’s guilt, the child’s cough, Dorothy’s mood, Davey’s happiness, the teacher’s stubbornness, my needs.
+<br><br>
+‘the child’s grief’ ‘the clown’s deviousness’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case13" value="case13"></td>
                     <th><label class="form-check-label" for="case13">Productive</label></th>
-                    <td>The subject is the creator of another noun</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase14" aria-expanded="false" aria-controls="acase14">
+            The subject is the creator of another noun
+            </button>
+            <div id="acase14" class="accordion-collapse collapse">
+                The productive case is marked by the the VC affix -ëu in formative Slot IX.  The productive identifies the creator, author or originator of another noun, e.g., the girl’s poem, the clowns’ plan, my statue (i.e., the one I sculpted).
+<br><br>
+‘mother’s writings’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case14" value="case14"></td>
                     <th><label class="form-check-label" for="case14">Interpretative</label></th>
-                    <td>The subject is a filter through which another noun is subjectively interpreted</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase15" aria-expanded="false" aria-controls="acase15">
+            The subject is a filter through which another noun is subjectively interpreted
+            </button>
+            <div id="acase15" class="accordion-collapse collapse">
+                The interpretative case is marked by the the VC affix -ou in Formative Slot IX.  The interpretative identifies a noun acting as the subjective interpretational context of another noun, that is the noun by or through which another noun is subjectively interpreted or described, as exemplified by the phrases Monet’s Paris, our world, life as seen/experienced by children.
+<br><br>
+‘the clown’s point of view’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case15" value="case15"></td>
                     <th><label class="form-check-label" for="case15">Originative</label></th>
-                    <td>The subject is the source of another noun</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase16" aria-expanded="false" aria-controls="acase16">
+            The subject is the source of another noun
+            </button>
+            <div id="acase16" class="accordion-collapse collapse">
+                The ORIGINATIVE case is marked by the the VC affix -oi in formative Slot IX.  The ORIGINATIVE identifies a noun as being the literal or figurative source of another, or which is the native location, origin, or usual locational context for another. , e.g., the man’s story (i.e., the one he told), our gift (i.e., the one we are giving), water from the river, the fruit of the tree, Fix the kitchen sink! (i.e. the one found in the kitchen), Desert rocks are so beautiful (i.e., whether being spoken about rocks taken from the desert or rocks still present in the desert), Northern women are easy-going.
+<br>
+The originative should be distinguished from the ablative in Sec. 4.8.4 below, in that the ablative signifies position or path of motion away from, whereas the originative merely presents a locational context as a means of description or to distinguish the noun from an otherwise similar noun.
+<br><br>
+‘the fruit of a tree’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case16" value="case16"></td>
                     <th><label class="form-check-label" for="case16">Interdependent</label></th>
-                    <td>The subject is in a mutually dependant relationship with another noun</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase17" aria-expanded="false" aria-controls="acase17">
+            The subject is in a mutually dependant relationship with another noun
+            </button>
+            <div id="acase17" class="accordion-collapse collapse">
+                The interdependent case is marked by the VC affix -iu in formative Slot IX.  The interdependent identifies a noun which has a coordinated, tandem, complementary or mutually dependent relationship with another. The relationship between the two nouns can be thought of as reciprocal in nature, i.e., each noun implies the other or needs the other to exist within its natural context, e.g., the students’ teacher, an army general, the blood in my veins, the driver of the truck, the nation’s leader, his team (i.e., the one on which he’s a member).  Note that this case does not imply a part-whole dependency as with the genitive case above, e.g., it would not be used to translate the book’s pages, or the leaves of a tree.
+<br><br>
+‘the blood in my veins’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case17" value="case17"></td>
                     <th><label class="form-check-label" for="case17">Partitive</label></th>
-                    <td>The subject is quantified within another noun</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase18" aria-expanded="false" aria-controls="acase18">
+            The subject is quantified within another noun
+            </button>
+            <div id="acase18" class="accordion-collapse collapse">
+                The partitive case is marked by the the VC affix -ui in formative Slot IX.  The partitive indicates a quantitative or content-to-container relationship between the two nouns, e.g., a cup of coffee, a box(ful) of books, a train(load) of refugees.
+<br>
+The partitive is also used to mark a noun qualified by a specific number, e.g., three boxes, two clowns, twenty words. This usage described in Sec. 13.4, where we will see that, in New Ithkuil, numbers are formatives (i.e., full nouns and verbs), not adjectives as in Western languages. Additionally, a noun qualified by a number is not pluralized. In other words, one does not say ‘three boxes,’ but rather “a trio of a box” or perhaps more eloquently, “a box trio.”
+<br><br>
+‘a busload of clowns’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
             </table>
-        <p>Associative cases designate nouns that desribe other nouns.</p>
+        <div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#case2intro" aria-expanded="false" aria-controls="acase2intro">
+            <p>Associative cases designate nouns that desribe other nouns.</p>
+            </button>
+            <div id="case2intro" class="accordion-collapse collapse">
+                The Associative cases refer to a group of nine cases which modify a formative to show that it has and adjectival relationship to another, usually adjacent formative. Most of these cases correspond to relationships in which, in English translation, we find two nouns together in apposition or as a compound noun, as in cat box, schoolbook, peace march, mountain man, etc., or joined by the word ‘of’ in a non-possessive relationship, e.g., dreams of youth, sounds of laughter, or as a modifier of a verbal phrase.  The nine Associative cases are the applicative, purposive, transmissive, deferential, contrastive, transpositive, commutative, comparative, and considerative.  Following are explanations of the function and usage of each case.
+            </div>
+        </div>
+    </div>
             <table>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case18" value="case18"></td>
                     <th><label class="form-check-label" for="case18">Applicative</label></th>
-                    <td>The subject is the intended use of another noun</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase20" aria-expanded="false" aria-controls="acase20">
+            The subject is the intended use of another noun
+            </button>
+            <div id="acase20" class="accordion-collapse collapse">
+                The applicative case is marked by the VC affix -ia (or -uä if immediately preceded by -y-) in formative Slot IX.  The applicative identifies a noun which represents the purpose for which another noun is to be utilized in a given instance. As such, it usually translates English ‘for’ when meaning ‘for the temporary or incidental use/purpose of.’ Examples of usage would be a cup for coffee (i.e., a cup being used incidentally to hold coffee), a box for tools (i.e., the box is only temporarily being used to hold tools), a room for changing. Note that the use of the applicative can extend to usages beyond English ‘for,’ as in a “weapon” cat = ‘a cat used as a weapon,’ or a “projectile” book = ‘a book used as a projectile.’
+<br><br>
+‘a cat for use as a projectile weapon’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case19" value="case19"></td>
                     <th><label class="form-check-label" for="case19">Purposive</label></th>
-                    <td>The subject is the general use of another noun</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase21" aria-expanded="false" aria-controls="acase21">
+            The subject is the general use of another noun
+            </button>
+            <div id="acase21" class="accordion-collapse collapse">
+                The purposive case is marked by the VC affix -ie- (or -uë if immediately preceded by -y-) in formative Slot IX.  The purposive identifies a noun which characterizes or defines the purpose of, or reason for, another noun. The purposive is subtly distinct from the applicative above, in that the latter names the actual use to which a noun is put on a given occasion or in given context, whereas the purposive defines another noun’s dedicated function or primary reason for being, outside of any contextual instance, i.e., what the noun is used for all the time (or at least its intended use). It generally translates English ‘as,’ ‘of’ or ‘for’ when meaning ‘for the purpose of’ or alternately an English noun-noun expression or a compound noun. Examples of usage would be a coffee cup, a toolbox, a litter box, a trashcan.
+<br><br>
+‘a trashcan / a garbage bin’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case20" value="case20"></td>
                     <th><label class="form-check-label" for="case20">Transmissive</label></th>
-                    <td>The subject for whom another noun is intended to be the benefit or detriment</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase22" aria-expanded="false" aria-controls="acase22">
+            The subject for whom another noun is intended to be the benefit or detriment
+            </button>
+            <div id="acase22" class="accordion-collapse collapse">
+                The transmissive case is marked by the VC affix -io- (or -üä if immediately preceded by -y-) in formative Slot IX.  The transmissive identifies a noun for whose sake or benefit an action or event occurs or is done or the party to whose detriment an action or event occurs.  As such, the transmissive is similar to the dative, except that the transmissive implies a strong emphasis on the fact that the noun is more than simply the recipient or target of a dative action, but rather either benefits or is affected detrimentally in a tangible or consequential way from the action or event.  It is usually translated by English ‘for’ in the sense of ‘for the sake (i.e., benefit) of.’  Examples of usage are a toy for the children, We threw him a party, Go to the teachers’ lounge, I’ll be inspecting the prisoners’ cells.
+<br><br>
+‘a drink for the child’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case21" value="case21"></td>
                     <th><label class="form-check-label" for="case21">Deferential</label></th>
-                    <td>The subject for whom something is done in deference towards</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase23" aria-expanded="false" aria-controls="acase23">
+            The subject for whom something is done in deference towards
+            </button>
+            <div id="acase23" class="accordion-collapse collapse">
+                The deferential case is marked by the VC affix -iö- (or -üë if immediately preceded by -y-) in formative Slot IX.  The deferential translates the English phrases ‘out of respect for,’ ‘for the sake of,’ or ‘in deference toward,’ identifying the noun to which deference is paid within the context for an act, condition, or event. Examples of usage would be He remained silent for her sake, They went on with the ceremony out of respect for the families, They dressed in robes because of tradition.
+<br><br>
+‘out of respect for tradition’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case22" value="case22"></td>
                     <th><label class="form-check-label" for="case22">Contrastive</label></th>
-                    <td>The subject is the expected subject to be used in the described scene, but is replaced by another noun</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase24" aria-expanded="false" aria-controls="acase24">
+            The subject is the expected subject to be used in the described scene, but is replaced by another noun
+            </button>
+            <div id="acase24" class="accordion-collapse collapse">
+                The contrastive case is marked by the VC affix -eë in formative Slot IX.  The contrastive identifies a noun which has been replaced by another or for which another noun has been substituted.  This is translatable by the English phrases ‘instead of’ or ‘rather than’ or ‘as opposed to,’ or specialized uses of ‘not,’ e.g., Instead of rain, it snowed; They hired her as a cook, as opposed to a maid; I prefer peas to carrots; Rather than marigolds, let’s buy carnations; That's sugar, not salt.
+<br><br>
+‘It’s sugar, not salt.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case23" value="case23"></td>
                     <th><label class="form-check-label" for="case23">Transpositive</label></th>
-                    <td>Something is done by another noun in place of the subject doing it</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase25" aria-expanded="false" aria-controls="acase25">
+            Something is done by another noun in place of the subject doing it
+            </button>
+            <div id="acase25" class="accordion-collapse collapse">
+                The transpositive case is marked by the VC affix -uö (or -öë if immediately preceded by -w-) in formative Slot IX.  The transpositive implies substitution of one noun for another.  It translates English ‘for’ in the sense of ‘on behalf of,’ ‘in place of,’ or ‘instead of’ (i.e., ‘as a substitution for’).  Examples of usage are The boss made the speech for me, She went up into the attic for her brother (i.e., so he wouldn’t have to).
+<br><br>
+‘The clown is substituting methane for oxygen.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case24" value="case24"></td>
                     <th><label class="form-check-label" for="case24">Commutative</label></th>
-                    <td>The subject is recieved in exchange for something else</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase26" aria-expanded="false" aria-controls="acase26">
+            The subject is recieved in exchange for something else
+            </button>
+            <div id="acase26" class="accordion-collapse collapse">
+                The commutative case is marked by the VC affix -uo (or -öä if immediately preceded by -w-) in formative Slot IX.  The commutative translates English ‘for’ in the sense of ‘in exchange for’ as in You paid too much money for that dress, She kills for thrills.
+<br><br>
+‘The parents paid for the child’s clown lessons.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case25" value="case25"></td>
                     <th><label class="form-check-label" for="case25">Comparitive</label></th>
-                    <td>The subject acts in a certain way that is different than other nouns</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase27" aria-expanded="false" aria-controls="acase27">
+            The subject acts in a certain way that is different than other nouns
+            </button>
+            <div id="acase27" class="accordion-collapse collapse">
+                The comparative case is marked by the VC affix -ue (or -ië if immediately preceded by -w-) in formative Slot IX.  The comparative identifies a noun being compared to another.  It translates such expressions as ‘as compared to,’ or certain usages of ‘versus’ or ‘as opposed to.’  It is similar to the contrastive case (see Section 4.4.5 above), except that it does not carry the sense of opposition, joint exclusivity, or either-or binary substitution of the contrastive, but rather merely comparison/choice/preference from various options or along a spectrum or scale. With verbal case-frames (see Sec. 6.2) it would translate as ‘whereas’ or ‘while’ (in its synonymous usage to ‘whereas’).  Examples are She chose the red one as opposed to the others, Sam drives a van versus Joe, who prefers a truck.
+<br><br>
+‘Sugar is sweet compared to salt.’
+<br><br>
+Note that the comparative case is also used with the morphological category of Level, discussed in Sec. 5.5.
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case26" value="case26"></td>
                     <th><label class="form-check-label" for="case26">Considerative</label></th>
-                    <td>The subject is attributed a given view</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase28" aria-expanded="false" aria-controls="acase28">
+            The subject is attributed a given view
+            </button>
+            <div id="acase28" class="accordion-collapse collapse">
+                The considerative case is marked by the VC affix -ua (or -iä if immediately preceded by -w-) in formative Slot IX.  It translates English terms such as ‘according to,’ ‘in the opinion of.’ Examples of usage would be In my opinion he’s a coward; According to our teacher, humans are descended from apes.
+<br><br>
+‘according to the teacher’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
             </table>
-        <p>Adverbial cases mark nouns that act as adverbs to other words.</p>
+        <div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#case3intro" aria-expanded="false" aria-controls="acase3intro">
+            <p>Adverbial cases mark nouns that act as adverbs to other words.</p>
+            </button>
+            <div id="case3intro" class="accordion-collapse collapse">
+                Similar the Associative cases above, the Adverbial cases are a group of nine cases which modify a formative to show it has an adverbial relationship to  another, usually adjacent formative.  The nine Adverbial cases are the functive, transformative, classificative, resultative, consumptive, concessive, aversive, conversive, and situative.
+            </div>
+        </div>
+    </div>
             <table>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case27" value="case27"></td>
                     <th><label class="form-check-label" for="case27">Functive</label></th>
-                    <td>The subject characterizes the manner in which an action is performed</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase30" aria-expanded="false" aria-controls="acase30">
+            The subject characterizes the manner in which an action is performed
+            </button>
+            <div id="acase30" class="accordion-collapse collapse">
+                The functive case is marked by the VC affix -ao in formative Slot IX.  It functions similarly to English adverbs ending in -ly or the adverbial use of with, identifying the manner in which an action, event, or state occurs or exists. More exactly, it identifies a noun used to characterize the manner of the act, state, or event, translatable most accurately by the phrase ‘in a manner characterized by….’ Examples would be: She dances gracefully (i.e., in a manner characterized by grace), The boys ate with gusto, That clown is speaking nonsense, Father speaks with such fortitude.    
+<br><br>
+‘The clown speaks most assuredly.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case28" value="case28"></td>
                     <th><label class="form-check-label" for="case28">Transformative</label></th>
-                    <td>The subject is the end state of another object after a process</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase31" aria-expanded="false" aria-controls="acase31">
+            The subject is the end state of another object after a process
+            </button>
+            <div id="acase31" class="accordion-collapse collapse">
+                The transformative case is marked by the VC affix -aö in formative Slot IX. The transformative identifies the outcome or final state of a process, often translatable by ‘to,’ ‘until,’ or ‘into’ in the sense of reaching a final state after having undergone some transformation. Example usages would be The house burned to ashes, The clown reached a state of tranquility, The clowns will turn our children into slaves, Her father drank himself to death.
+<br><br>
+‘The parents paid for the child’s clown lessons.’   [literally:  ‘the parents paid for lessons-for-becoming-a-clown for the child’]
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case29" value="case29"></td>
                     <th><label class="form-check-label" for="case29">Classificative</label></th>
-                    <td>The subject is a manner in which arranging is peformed</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase32" aria-expanded="false" aria-controls="acase32">
+            The subject is a manner in which arranging is peformed
+            </button>
+            <div id="acase32" class="accordion-collapse collapse">
+                The classificative case is marked by the VC affix -eo. The classificative identifies a noun as a basis for arranging, sorting, classifying, or counting, translating various English prepositions and phrases used for this purpose. Example of usage are Place them in groups of three, The workers arranged the tables in rows, He lay down lengthwise, Can you count by fives?, I will sort them by color.
+<br>
+The classificative is also used to identify a noun considered in consecutively recurring increments as a means of describing the manner of an event.  Examples: The fertilizer factory keeps rolling them out, bag upon bag; Patient by patient, the nurse administered injections; One bomb after another fell on the city.  When used with time periods, however, it is more usual to utilize the selective case (see Sec. 4.7.5), however classificative can be used instead to emphasize the repetitive nature of an event.  Examples would be Month by month, their departure crept closer; Year after year, I see more and more clowns; Day in, day out, he’s always working.
+<br><br>
+‘lengthwise’ ‘The clowns will corrupt child after child.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case30" value="case30"></td>
                     <th><label class="form-check-label" for="case30">Resultative</label></th>
-                    <td>The subject is the result of a prior state or action</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase33" aria-expanded="false" aria-controls="acase33">
+            The subject is the result of a prior state or action
+            </button>
+            <div id="acase33" class="accordion-collapse collapse">
+                The resultative case is marked by the Vc affix -eö. The resultative identifies a result or consequence, usually translatable utilizing a clause-like structure in English.  Examples:  He smoked since his teenage years, hence his early death;  The girl has studied for years, making her an expert,  Clowns have secretly infiltrated our schools, the consequence being our corrupt children;  The team made several errors during the game, resulting in a loss.
+<br><br>
+‘resulting in (an act of) blackmail’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case31" value="case31"></td>
                     <th><label class="form-check-label" for="case31">Consumptive</label></th>
-                    <td>The subject is a consumed resource used in an action</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase34" aria-expanded="false" aria-controls="acase34">
+            The subject is a consumed resource used in an action
+            </button>
+            <div id="acase34" class="accordion-collapse collapse">
+                The consumptive case is marked by the Vc affix -oë. The consumptive identifies the resource consumed or used (up) as a result of, or as a concurrent part of a process.  Examples:  She cooks with tomatoes,  The clown fed her an apple,  He reads by candle(light).
+<br><br>
+‘Mother cooks seafood with wine.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case32" value="case32"></td>
                     <th><label class="form-check-label" for="case32">Concessive</label></th>
-                    <td>An action happened despite the existence of this subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase35" aria-expanded="false" aria-controls="acase35">
+            An action happened despite the existence of this subject
+            </button>
+            <div id="acase35" class="accordion-collapse collapse">
+                The concessive case is marked by the Vc affix -öe.  The concessive case identifies a noun, situation, or circumstance which gives rise to an expectation of a certain result which, in fact, does not occur. This can be translated by various English prepositions, conjunctions, or phrases such as ‘despite,’ ‘in spite of,’ ‘notwithstanding,’ ‘although,’ ‘regardless of,’ ‘no matter what,’ etc. Examples of usage: In spite of his stupidity, he passed the test; The law notwithstanding, I will stand my ground; No matter how ignorant (they may be), they are welcome, Although foreigners, we will let them attend the meeting.
+<br><br>
+‘in spite of that (act of) embezzlement’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case33" value="case33"></td>
                     <th><label class="form-check-label" for="case33">Aversive</label></th>
-                    <td>An action happened to avoid the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase36" aria-expanded="false" aria-controls="acase36">
+            An action happened to avoid the subject
+            </button>
+            <div id="acase36" class="accordion-collapse collapse">
+                The aversive case is marked by the Vc affix -oe. The aversive identifies a noun as a source or object of fear and/or avoidance. With nouns, it translates expressions such as ‘for fear of,’ ‘in order to avoid,’ or ‘in avoidance of.’ With verb phrases (i.e., case-frames; see Sec. 6.2) , it would translate English ‘lest.’ Examples of usage are She finished her plate for fear of my wrath, I traveled by night to avoid the sun.
+<br><br>
+‘I engage in drinking contests out of fear of sobriety.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case34" value="case34"></td>
                     <th><label class="form-check-label" for="case34">Conversive</label></th>
-                    <td>The subject is the exception to a statement</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase37" aria-expanded="false" aria-controls="acase37">
+            The subject is the exception to a statement
+            </button>
+            <div id="acase37" class="accordion-collapse collapse">
+                The conversive case is marked by the Vc affix -öa. The conversive is used in conjunction with hypothetical or potential contexts to identify a hypothetical exception to a potential outcome or an actual circumstance which alters or has altered a potential outcome. This translates two different ways into English. Where it indicates an exception to a hypothetical situation, it is translated by the conjunction ‘unless’ in verbal contexts, and by the preposition ‘without’ for nouns. If applied to a real or actual situation, it is translatable by such expressions as ‘except for’, ‘but for,’ ‘if not for,’ ‘if it wasn’t for,’ or ‘if it wasn’t on account of.’ Example of usage: She loves everybody except clowns; Without peace, this society is doomed; If not for the rain, we would have had a good time;  All animals are vermin except cats;  He’ll eat anything but (not) spinach.
+<br><br>
+‘Everything was removed except the cat.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case35" value="case35"></td>
                     <th><label class="form-check-label" for="case35">Situative</label></th>
-                    <td>The subject is a contextual cause for a given state</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase38" aria-expanded="false" aria-controls="acase38">
+            The subject is a contextual cause for a given state
+            </button>
+            <div id="acase38" class="accordion-collapse collapse">
+                The situative case is marked by the Vc affix -oa.  The situative identifies a noun as the background context for a clause without implying a direct causative relationship between the background context and the act, condition, or event which occurs. It is translatable into English by various circumlocutions, as shown in the following examples:  Because of war, our planet will never be able to join the Federation; Given the presence of clowns, we must accept the corruption of our children; Using my plan, we will defeat the enemy.
+<br><br>
+‘The child is angry because of the clown.’ [e.g., because of the clown’s presence/existence, not because of anything the clown directly did to the child]
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
             </table>
-        <p>Relational cases demonstrate a reltionship to other words.</p>
+        <div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#case4intro" aria-expanded="false" aria-controls="acase4intro">
+            <p>Relational cases demonstrate a reltionship to other words.</p>
+            </button>
+            <div id="case4intro" class="accordion-collapse collapse">
+                The Relational cases are yet another group of eight cases which modify a formative to show it has an particular relationship to  another, usually adjacent formative. 
+                <br>
+                The eight Relational cases are the pertinential, descriptive, correlative, resultative, compositive, comitative, utilitative, predicative, and relative.
+            </div>
+        </div>
+    </div>
             <table>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case36" value="case36"></td>
                     <th><label class="form-check-label" for="case36">Pertinential</label></th>
-                    <td>A given word concerns the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase40" aria-expanded="false" aria-controls="acase40">
+            A given word concerns the subject
+            </button>
+            <div id="acase40" class="accordion-collapse collapse">
+                The pertinential case is marked by the VC affix -a’ (realized as -a’a) in formative Slot IX.  It identifies a formative functioning as the general referent of the verb, translating such English terms as ‘about,’ ‘regarding,’ ‘concerning,’ ‘in regard to,’ ‘in reference to,’ ‘pertaining to,’ or ‘as for.’ Examples of use would be a song of love; As for those books, burn them!; Let’s talk about clowns; His attitude toward women.
+<br><br>
+‘a song about some shellfish’ ‘Let’s discuss science.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case37" value="case37"></td>
                     <th><label class="form-check-label" for="case37">Descriptive</label></th>
-                    <td>The subject characterizes another word</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase41" aria-expanded="false" aria-controls="acase41">
+            The subject characterizes another word
+            </button>
+            <div id="acase41" class="accordion-collapse collapse">
+                The descriptive case is marked by the VC affix -ä’ (realized as -ä’ä) in formative Slot IX.  It identifies a formative as describing another formative in an adjectival manner, translatable as ‘characterised/describable as being like’, ‘characterized/describable as having the quality/qualities of’.  Examples:  That clown has an evil face, She is clearly a sickly child.
+<br><br>
+‘a stupid person’ ‘a peaceful place’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case38" value="case38"></td>
                     <th><label class="form-check-label" for="case38">Correlative</label></th>
-                    <td>The subject correlates with another word</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase42" aria-expanded="false" aria-controls="acase42">
+            The subject correlates with another word
+            </button>
+            <div id="acase42" class="accordion-collapse collapse">
+                The correlative case is marked by the VC affix -e’ (realized as -e’e) in formative Slot IX.  It indicates an abstract general relationship, association, or conjunction between one formative and another, including subjective, contextual, metaphorical, or symbolic associations. It translates general phrases such as ‘relative to,’ ‘in relation to,’ ‘in correlation with,’ ‘in association with,’ e.g., career goals, the soup of the day, the direction of that road, The elapsed time relative to the distance determines the winner, Our next topic is sex and/in art (i.e., the relationship between art and sex).
+<br><br>
+‘ objects lying in the direction of the road’ ‘sex in art’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case39" value="case39"></td>
                     <th><label class="form-check-label" for="case39">Compositive</label></th>
-                    <td>Another word is composed of the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase43" aria-expanded="false" aria-controls="acase43">
+            Another word is composed of the subject
+            </button>
+            <div id="acase43" class="accordion-collapse collapse">
+                The compositive case is marked by the VC affix -i’ (realized as -i’i) in formative Slot IX.  It identifies a formative as being the literal or figurative substance or component(s) of which another is made, composed, formed, built or comprised. Example of usage would be That statue was carved out of marble, She owns three gold(en) coins, We were caught in a web of lies, I use a wooden ladder, It was a house of cards, Three suits comprise his wardrobe, Joe detests styrofoam cups.
+<br>
+‘things made of plastic’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case40" value="case40"></td>
                     <th><label class="form-check-label" for="case40">Comitative</label></th>
-                    <td>The subject accompanies another word</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase44" aria-expanded="false" aria-controls="acase44">
+            The subject accompanies another word
+            </button>
+            <div id="acase44" class="accordion-collapse collapse">
+                The comitative case is marked by the VC affix  -ëi’ (realized as -ë’i) in formative Slot IX.  It identifies a formative that accompanies another, translatable as ‘(along) with’.  My father was walking with a loaf of bread; The clown walked to the party with the dog (i.e., signifying mere accompaniment, not the dog necessarily walked as well [the clown could have carried it] ); I’m with the brigade (i.e., I have merely accompanied them but am not necessarily a member);  She played a game with her sister (i.e., signifying they participated in the same game, not necessarily as competitors), a pedestrian with an umbrella (i.e.,carrying it but not using it).
+<br>
+When used with parallel or complementary valence (see Secs. 5.1.2 and 5.1.5), it signifies that the formative is being used in the same (or a complementary) way or is undergoing the same (or a complementary) activity as the other formative it is associated with.  A more exact translation of such usage would be ‘in conjunction with’.  Examples:  The clown walked to the party with the child (i.e., the child walked as well alongside);  I’m with the brigade (i.e., I am a member); She played a game with her sister (i.e., competing against her).
+<br><br>
+‘a man with a hat’ [carrying it, not wearing it]
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case41" value="case41"></td>
                     <th><label class="form-check-label" for="case41">Utilitative</label></th>
-                    <td>The subject is being used by another word</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase45" aria-expanded="false" aria-controls="acase45">
+            The subject is being used by another word
+            </button>
+            <div id="acase45" class="accordion-collapse collapse">
+                The utilitative case is marked by the VC affix -ö’ (realized as -ö’ö) in formative Slot IX.  It identifies a formative in the process of being used while some other activity or state is in progress.  It does not imply the INSTRUMENT of an act as does the instrumental case.  Examples:  the gun-wielding man, a pedestrian with an umbrella (i.e.,with it open and using it), a girl with a backpack (i.e., wearing it on her back).
+<br><br>
+‘a man wearing a hat’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case42" value="case42"></td>
                     <th><label class="form-check-label" for="case42">Predicative</label></th>
-                    <td>Another word depends upon the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase46" aria-expanded="false" aria-controls="acase46">
+            Another word depends upon the subject
+            </button>
+            <div id="acase46" class="accordion-collapse collapse">
+                The predicative case is marked by the VC affix -o’ (realized as -o’o) in formative Slot IX.  It identifies the non-causal basis, foundation, sustenance (literally or figuratively), or required existential condition for another noun or clause, translatable by the phrases ‘based (up)on,’ ‘dependent (up)on’ or ‘relying on.’ Examples of use are a book dependent on a publisher, a man relying on charity, laws based in reason, success supported by corruption.
+<br><br>
+‘laws based in reason’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case43" value="case43"></td>
                     <th><label class="form-check-label" for="case43">Relative</label></th>
-                    <td>The subject is relative to another word</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase47" aria-expanded="false" aria-controls="acase47">
+            The subject is relative to another word
+            </button>
+            <div id="acase47" class="accordion-collapse collapse">
+                The relative case is marked by the VC affix -u’ (realized as -u’u) in formative Slot IX.  It identifies a formative as constituting a relative clause associated with the preceding formative (or whatever formative is indicated by the DCD affix [see the Affixes document] as being the head of the relative clause).
+<br><br>
+‘a clown who cheats’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
             </table>
-        <p>Affinitive cases act as miscillaneous descriptors.</p>
+            <div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#case5intro" aria-expanded="false" aria-controls="acase5intro">
+            <p>Affinitive cases act as miscillaneous descriptors.</p>
+            </button>
+            <div id="case5intro" class="accordion-collapse collapse">
+                These are a group of eight miscellaneous cases which translate various adjectival or adverbial phrases.  The eight Affinitive cases are activative, assimilative, essive, terminative, selective, conformative, dependent, and vocative.
+            </div>
+        </div>
+    </div>
             <table>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case44" value="case44"></td>
                     <th><label class="form-check-label" for="case44">Activative</label></th>
-                    <td>The subject experiences a state of want</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase50" aria-expanded="false" aria-controls="acase50">
+            The subject experiences a state of want
+            </button>
+            <div id="acase50" class="accordion-collapse collapse">
+                The activative case is marked by the VC affix -ai’ (realized as -a’i) in formative Slot IX.  It identifies the experiencer of a modal state, such as obligation, necessity, desire, hope, expectation, wishing, being able to, etc. functioning as the “subject” of a modal(ized) verb governing a hypothetical state (i.e., what is wanted, needed, expected, able to be done, etc.).  Mr. Atoz wants peace; I expect justice;  We clowns need passengers for our spaceship, uh, I mean circus tent.
+<br><br>
+‘I think even clowns need love.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case45" value="case45"></td>
                     <th><label class="form-check-label" for="case45">Assimilative</label></th>
-                    <td>The subject is compared to something which it is not</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase51" aria-expanded="false" aria-controls="acase51">
+            The subject is compared to something which it is not
+            </button>
+            <div id="acase51" class="accordion-collapse collapse">
+                The assimilative case is marked by the VC affix -au’ (realized as -a’u) in formative Slot IX.  It identifies a formative used as a context for analogy or metaphorical comparison to another formative; translatable as ‘as/like’ meaning ‘as if (it were) X’ in the sense of comparison or analogy between one thing and another that it is not, e.g., She sings like a bird, ;  Treat her as/like a princess (= as if she were a princess), He talks like a child (even though he’s an adult).
+<br><br>
+‘You talk like a child.’  [even though you are not a child]
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case46" value="case46"></td>
                     <th><label class="form-check-label" for="case46">Essive</label></th>
-                    <td>The subject is compared to something which it is</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase52" aria-expanded="false" aria-controls="acase52">
+            The subject is compared to something which it is
+            </button>
+            <div id="acase52" class="accordion-collapse collapse">
+                The essive case is marked by the VC affix -ei’ (realized as -e’i) in formative Slot IX.  It identifies the role or name by which an entity is known or contextually identified. It translates English ‘as/like’ in the sense of naming or reference to the an entity’s functional identity, e.g., They called him a clown, The woman entered the club as an equal of any man, We consider you our only hope, Treat her as/like a princess (because she is one), He talks like a child (because he is a child).
+<br><br>
+‘You talk like a child.’  [because you are one]
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case47" value="case47"></td>
                     <th><label class="form-check-label" for="case47">Terminative</label></th>
-                    <td>The subject is the goal of an action</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase53" aria-expanded="false" aria-controls="acase53">
+            The subject is the goal of an action
+            </button>
+            <div id="acase53" class="accordion-collapse collapse">
+                The terminative case is marked by the VC affix -eu’ (realized as -e’u) in formative Slot IX.  It identifies a formative as being the goal of an act/event, e.g., We seek a new planet; a desire to see his homeland; an academy for (making) champions.
+<br><br>
+‘We’re hunting deer.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case48" value="case48"></td>
                     <th><label class="form-check-label" for="case48">Selective</label></th>
-                    <td>The subject is a characteristic by which an action repeats</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase54" aria-expanded="false" aria-controls="acase54">
+            The subject is a characteristic by which an action repeats
+            </button>
+            <div id="acase54" class="accordion-collapse collapse">
+                The selective case is marked by the VC affix -ëu’ (realized as -ë’u) in formative Slot IX.  It identifies a contextually recurring time-period, as well as a string of recurring entities, e.g., I visit him every three days; Each year, I travel to the Clown Planet; He works nights; By day, she is an artisan; The clowns visit us on Sundays; ...every third book; ...every green one.  Note that if one whishes to particularly emphasize the repetitive nature of an event, the classificative can be used instead (see Sec. 4.5.3 above).
+<br><br>
+‘every third person’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case49" value="case49"></td>
                     <th><label class="form-check-label" for="case49">Conformative</label></th>
-                    <td>An action is done in conformance with the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase55" aria-expanded="false" aria-controls="acase55">
+            An action is done in conformance with the subject
+            </button>
+            <div id="acase55" class="accordion-collapse collapse">
+                The conformative case is marked by the VC affix -ou’ (realized as -o’u) in formative Slot IX.  It identifies the entity pursuant to which, as per which, or in conformance with which, another entity is, or an act/event occurs.  Examples:  He’s leaving town as per orders from the court; You were arrested pursuant to law; I acted in conformance with your expectations.
+<br><br>
+‘Under the law, you must obey.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case50" value="case50"></td>
                     <th><label class="form-check-label" for="case50">Dependent</label></th>
-                    <td>An event will only occur if the the subject occurs</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase56" aria-expanded="false" aria-controls="acase56">
+            An event will only occur if the the subject occurs
+            </button>
+            <div id="acase56" class="accordion-collapse collapse">
+                The dependent case is marked by the VC affix -oi’ (realized as -o’i) in formative Slot IX.  It identifies a formative as being the basis of a dependency phrase on which another formative or phrase acts as the contingency, translatable as ‘...if the circumstances regarding X are such to allow/warrant it’ where the final “it” refers to the original contingency noun/phrase whose existence/occurrence is (at least in part) determined by or contingent upon the dependency phrase.
+<br><br>
+‘The child will probably only come to the party if there’s a clown there.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case51" value="case51"></td>
                     <th><label class="form-check-label" for="case51">Vocative</label></th>
-                    <td>The subject is being addressed</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase57" aria-expanded="false" aria-controls="acase57">
+            The subject is being addressed
+            </button>
+            <div id="acase57" class="accordion-collapse collapse">
+                The vocative case is marked by the VC affix -ui’ (realized as -u’i) in formative Slot IX.  It identifies a noun being used in direct address.  Examples:  “Mr. Atoz!”, “Hey, clown!”     
+<br><br>
+‘Hey, clown!’ ‘Children, walk away from the clown car!’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
             </table>
-        <p>Spatio-Temporal cases of the first group refer to positions in space, although they can be used metaphorically in temporal senses.</p>
+        <div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#case6intro" aria-expanded="false" aria-controls="acase6intro">
+            <p>Spatio-Temporal cases of the first group refer to positions in space, although they can be used metaphorically in temporal senses.</p>
+            </button>
+            <div id="case6intro" class="accordion-collapse collapse">
+                This group of eight cases are used to identify contexts relating to spatial location, although in many cases they can also be used metaphorically in temporal, rather than spatial contexts.  The eight cases are locative, attendant, allative, ablative, orientative, interrelative, intrative, and navigative. 
+            </div>
+        </div>
+    </div>
             <table>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case52" value="case52"></td>
                     <th><label class="form-check-label" for="case52">Locative</label></th>
-                    <td>Something is situated or occurs in the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase60" aria-expanded="false" aria-controls="acase60">
+            Something is situated or occurs in the subject
+            </button>
+            <div id="acase60" class="accordion-collapse collapse">
+                The locative case is marked by the VC affix -ia’ (realized as -i’a) in formative Slot IX.  It identifies the location where something is situated or occurs; ‘at / in / on / by ’.  Examples:  The children are in/at the clown’s tent;  Hortense is by the guillotine; Place the four glowing nodules on the floor; My uncle is on that plane.
+<br><br>
+‘at the entrance’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case53" value="case53"></td>
                     <th><label class="form-check-label" for="case53">Attendant</label></th>
-                    <td>Something happens in the presence of the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase61" aria-expanded="false" aria-controls="acase61">
+            Something happens in the presence of the subject
+            </button>
+            <div id="acase61" class="accordion-collapse collapse">
+                The attendant case is marked by the VC affix -ie’ (realized as -i’e) in formative Slot IX.  It functions as a variant of the locative case, to indicate in whose presence something occurs/takes place/is situated.  However, such a function has implications allowing the attendant case to identify a vague or externally determined non-causal (and potentially causal) relationship to the event/state/act/occurrence/situation in question.  The party marked by attendant case becomes relevant to or involved in a situation, however, the manner of this involvement/relevancy is vague, undefined, or left to the imagination/speculation of the addressee.
+<br>
+The rationale behind such an interpretation of the attendant case is that the party in whose presence something occurs, if animate, implicitly becomes a witness to the occurrence.  Being a witness furthermore implies that the party experiences some effect or consequence of what has taken place in their presence.  Such an effect/consequence may be nothing more than maintaining a visual memory of what has occurred, but on the other hand, may result in initiating a responsive action by the witnessing party (i.e., a consequent causal act).  Even inanimate entities marked for attendant case can potentially become involved in the state/act/event/situation to the point of causal consequences.  For example, if a fire takes place “in the presence of” a box of fireworks, the implied consequence is obvious.
+<br>
+The following examples illustrate how the attendant is used to imply contexts of involvement and consequence:
+<br><br><table><tr><td>
+[with second party in dative case:]
+<br>
+‘She shouts “fire!” to John’
+</td><td>
+[with second party in attendant case:]
+<br>
+‘She shouts “fire!” in John’s presence’ / ‘She shouts “fire!” with John nearby’ (thus causing John to do something, e.g., run for a fire extinguisher, run out of the building, etc.)
+</td></tr><tr><td> <br> </td><td> <br> </td></tr><tr><td>
+[with second party in comitative case:]
+<br>
+‘She is playing a game with the child.’
+</td><td>
+[with second party in attendant case:]
+<br>
+‘She is playing a game [with someone] while the child watches/while the child sits nearby/in the child’s presence.’
+</td></tr></table>
+Also, for sentences where the semantic role of the external head of a relative clause is left unstated (as in the left-hand sentence below), the implied case would be attendant.  Thus, the two sentences below are semantically equivalent.
+<br><br><table><tr><td>
+[with semantic role of the head of a relative clause implied:]
+<br>
+‘I see the child who is talking with the clowns.’
+</td><td>
+[with the head of a relative clause marked by attendant case:]
+<br>
+‘I see the child who is talking with the clowns.’
+</td></tr></table>
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case54" value="case54"></td>
                     <th><label class="form-check-label" for="case54">Allative</label></th>
-                    <td>The subject is the target towards which an action is occuring</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase62" aria-expanded="false" aria-controls="acase62">
+            The subject is the target towards which an action is occuring
+            </button>
+            <div id="acase62" class="accordion-collapse collapse">
+                The allative case is marked by the VC affix -io’ (realized as -i’o) in formative Slot IX.  It identifies the entity toward which another entity is moving/approaching, translating English ‘to/toward’.  Examples:  Go to the window;  The children were seen headed toward the clown encampment.
+<br><br>
+‘to(ward) the mountain’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case55" value="case55"></td>
                     <th><label class="form-check-label" for="case55">Ablative</label></th>
-                    <td>The subject is the origin from which an action is receding</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase63" aria-expanded="false" aria-controls="acase63">
+            The subject is the origin from which an action is receding
+            </button>
+            <div id="acase63" class="accordion-collapse collapse">
+                The ablative case is marked by the VC affix -iö’ (realized as -i’ö) in formative Slot IX.  It identifies the entity away from which another entity is moving/receding.   It translates English ‘(away) from’.  Examples:  The children were seen coming from the clown car;  Move away from the window;  I’ve just come from the store.
+<br><br>
+‘Children, walk away from the clown car!’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case56" value="case56"></td>
                     <th><label class="form-check-label" for="case56">Orientative</label></th>
-                    <td>The subject is the face towards which an action occurs</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase64" aria-expanded="false" aria-controls="acase64">
+            The subject is the face towards which an action occurs
+            </button>
+            <div id="acase64" class="accordion-collapse collapse">
+                The orientative case is marked by the VC affix -eë’ (realized as -e’ë) in formative Slot IX.  It identifies the entity (often a body part or sub-component) which serves as the “face” or surface or “front” or “head” of an entity in terms of external communication or interaction, or which serves as the forward “end” of a spatially orientated axis aligned to a vector of motion in terms of directional movement.  Examples:  He turned his body (to face) frontward;  Clowns like to teach children to walk backward(s); The car suddenly veered sideways.
+<br><br>
+‘They say crabs walk sideways.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case57" value="case57"></td>
                     <th><label class="form-check-label" for="case57">Interrelative</label></th>
-                    <td>Something happens in a location defined through spatial relation to the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase65" aria-expanded="false" aria-controls="acase65">
+            Something happens in a location defined through spatial relation to the subject
+            </button>
+            <div id="acase65" class="accordion-collapse collapse">
+                The interrelative case is marked by the VC affix -uö’ (realized as -u’ö) in formative Slot IX.  It identifies the directional/temporal orientation or position of an entity relative to another, i.e., a noun relative to whose position in space or time another noun is being described for purposes of spatial/temporal orientation, e.g., He turned his back on me, It lies just west of the house, Tell me when the parade starts relative to my arrival.
+<br><br>
+‘How long has it been since the clowns’ arrival?’  [focus on the temporal relationship between the elapsed period of time and the point in time when the clowns arrived; compare this example to the one immediately below]
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case58" value="case58"></td>
                     <th><label class="form-check-label" for="case58">Intrative</label></th>
-                    <td>The subject is the boundary to an action</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase66" aria-expanded="false" aria-controls="acase66">
+            The subject is the boundary to an action
+            </button>
+            <div id="acase66" class="accordion-collapse collapse">
+                The intrative case is marked by the VC affix -uo’ (realized as) -u’o in formative Slot IX.  It identifies a formative as being the spatio-temporal boundary point of a span or volume of space or a period of time, i.e, either the starting point or the ending point of a span of time or space.  English translations include: ‘as of ’ / ‘since ’  /‘until ’; for spatial contexts, translates as ‘as far as’, ‘up to’, or ‘between here and there’).  Examples:  He’s been sad since the (end of the) war;  As of noon today, we are no longer accepting applications for clown school; Tickets for a ride to the Clown Planet are available until noon tomorrow; The new lawn stretches up to the back fence; Walk in the area between the flower beds, The train goes as far as Los Angeles.
+<br><br>
+‘How long has it been since the clowns’ arrival?’  [focus on the juxtaposition between one temporal context and another adjacent to it]
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case59" value="case59"></td>
                     <th><label class="form-check-label" for="case59">Navigative</label></th>
-                    <td>An action occurs along the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase67" aria-expanded="false" aria-controls="acase67">
+            An action occurs along the subject
+            </button>
+            <div id="acase67" class="accordion-collapse collapse">
+                The navigative case is marked by the VC affix -ua’ (realized as -u’a) in formative Slot IX.  It identifies the entity whose literal or metaphorically inferred long axis serves as the direction of another entity’s path, course, arc, or trajectory of translative motion.  The ancient Polynesians sailed the ocean following (the paths of) the stars;  Hortense follows her own path; The UFO flew along (the direction of) Main Street;  He hit the ball across the park.
+<br><br>
+‘The children follow the way of the clowns.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
             </table>
-        <p>Spatio-Temporal cases of the second group refer to positions in time, although they can be used metaphorically in spatial senses.</p>
+        <div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#case7intro" aria-expanded="false" aria-controls="acase7intro">
+            <p>Spatio-Temporal cases of the second group refer to positions in time, although they can be used metaphorically in spatial senses.</p>
+            </button>
+            <div id="case7intro" class="accordion-collapse collapse">
+                This group of eight cases are used to identify contexts relating to time, although in many cases they can be also used metaphorically in spatial contexts.  The eight cases are concursive, assessive, periodic, prolapsive, precursive, postcursive, elapsive, and prolimitive. 
+            </div>
+        </div>
+    </div>
             <table>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case60" value="case60"></td>
                     <th><label class="form-check-label" for="case60">Concursive</label></th>
-                    <td>The subject is the period of time during which an action occurs</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase70" aria-expanded="false" aria-controls="acase70">
+            The subject is the period of time during which an action occurs
+            </button>
+            <div id="acase70" class="accordion-collapse collapse">
+                The concursive case is marked by the VC affix -ao’ (realized as -a’o) in formative Slot IX.  It identifies a “temporal locative” meaning ‘at or during the time of X’, i.e., the point or stretch in time at or during which an entity or an act/event exists or occurs.  Examples:  They died during the war; The clowns arrive at noon; Hortense showed up on Saturday.
+<br><br>
+‘during a war/during wartime’ ‘on Saturday’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case61" value="case61"></td>
                     <th><label class="form-check-label" for="case61">Assessive</label></th>
-                    <td>The subject is an increment of time or space per which an action occurs</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase71" aria-expanded="false" aria-controls="acase71">
+            The subject is an increment of time or space per which an action occurs
+            </button>
+            <div id="acase71" class="accordion-collapse collapse">
+                The assessive case is marked by the VC affix -aö’ (realized as -a’ö) in formative Slot IX.  It identifies the increment of space or time or unit by which a contextual ratio of measurement is created, e.g., He charges by the minute;  It travels at 90 kilometers per hour;  He earns $25 per book;  The permitted allotment is two children per clown.
+<br><br>
+‘a pair of children per clown’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case62" value="case62"></td>
                     <th><label class="form-check-label" for="case62">Periodic</label></th>
-                    <td>The subject is a time frame in which an event occurs</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase72" aria-expanded="false" aria-controls="acase72">
+            The subject is a time frame in which an event occurs
+            </button>
+            <div id="acase72" class="accordion-collapse collapse">
+                The periodic case is marked by the VC affix -eo’ (realized as -e’o) in formative Slot IX.  It identifies the span of time / time frame at some point(s) during which, separate events, repetitions, or durationally segmented acts or states take place. Examples would be He wrote the novel in/over six months; These clowns can corrupt your child within a few days; The woman has been ill a lot this year; For the last several concerts, my voice has been deteriorating.
+<br><br>
+‘It takes two days for a clown to corrupt a child.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case63" value="case63"></td>
                     <th><label class="form-check-label" for="case63">Prolapsive</label></th>
-                    <td>An event lasts the duration of the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase73" aria-expanded="false" aria-controls="acase73">
+            An event lasts the duration of the subject
+            </button>
+            <div id="acase73" class="accordion-collapse collapse">
+                The prolapsive case is marked by the VC affix -eö’ (realized as -e’ö) in formative Slot IX.  It identifies the duration of an act, condition, or event, i.e., how long it takes or lasts, e.g., He prayed through lunch, It rained all night, It took three days for the fever to break, She sang for an hour.
+<br><br>
+‘They sang for an hour.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case64" value="case64"></td>
                     <th><label class="form-check-label" for="case64">Precursive</label></th>
-                    <td>An event occurs before the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase74" aria-expanded="false" aria-controls="acase74">
+            An event occurs before the subject
+            </button>
+            <div id="acase74" class="accordion-collapse collapse">
+                The precursive case is marked by the VC affix -oë’ (realized as -o’ë) in formative Slot IX.  It identifies an entity acting as a point in time prior to which an act, condition, or event occurs, e.g., ‘this city before the war’, ‘a presentation preceding the banquet’.
+<br><br>
+‘before the present moment’ ‘prior to Saturday’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case65" value="case65"></td>
                     <th><label class="form-check-label" for="case65">Postcursive</label></th>
-                    <td>An event occurs after the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase75" aria-expanded="false" aria-controls="acase75">
+            An event occurs after the subject
+            </button>
+            <div id="acase75" class="accordion-collapse collapse">
+                The postcursive case is marked by the VC affix -öe’ (realized as -ö’e) in formative Slot IX.  It identifies an entity acting as a point in time after which, following which, subsequent to which, an act, state, or event occurs, e.g., ‘this city after the war’, ‘a presentation following the banquet’, ‘It’s been a long time since I danced’.
+<br><br>
+‘after the war’ ‘after the music recital’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case66" value="case66"></td>
                     <th><label class="form-check-label" for="case66">Elapsive</label></th>
-                    <td>An event is separated from the present by the duration of the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase76" aria-expanded="false" aria-controls="acase76">
+            An event is separated from the present by the duration of the subject
+            </button>
+            <div id="acase76" class="accordion-collapse collapse">
+                The elapsive case is marked by the VC affix -oe’ (realized as -o’e) in formative Slot IX.  It identifies the amount of time that has passed or is expected to pass between the contextual present and the time of the act, condition, or event being spoken of. It corresponds to English ‘…ago’ or ‘...from now’.  Examples would be Four years ago I was a student; Going back three generations, women could not even vote; Four years from now, I will be a student; Looking ahead three generations, clowns will rule the world; I will be home in three days; Little did he know that two months later he’d be a rich man.  The past vs. future distinction is determined from context, any aspectual morphology, or may be specified with the TPP affix (see Chapter 7 on Affixes regarding how to structure a Slot V or Slot VII affix).
+<br><br>
+‘four days ago / four days from now’ ‘They say the clowns arrived three winters ago.’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
                 <tr>
                     <td><input type="radio" class="form-check-input" name="case" id="case67" value="case67"></td>
                     <th><label class="form-check-label" for="case67">Prolimitive</label></th>
-                    <td>An event terminates by the end of the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acase77" aria-expanded="false" aria-controls="acase77">
+            An event terminates by the end of the subject
+            </button>
+            <div id="acase77" class="accordion-collapse collapse">
+                The prolimitive case is marked by the VC affix -oa’ (realized as -o’a) in formative Slot IX.  It identifies the spatio-temporal boundary point of a span of time or space during which or within which something is expected to or must occur or be situated.  Equivalent to English phrases: by the end of / within the period ending in / within the period ending with / before X is over / before X is u  p / inside of (the period signified by)’.  Examples:  I expect you to apologize by the time/before dinner is over; If the clowns are going to leave, it had better be before the children’s arrival.
+<br><br>
+‘by the end of four days from now’ ‘by the time of the clown’s arrival / by the time the clowns arrive’
+            </div>
+        </div>
+    </div>
+</td>
                 </tr>
             </table>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
@@ -1236,7 +3018,18 @@ function caseModifyer(i){
 //Phase 8_2: Illocution, which starts page 6
 function phase8_2() {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The Illocution of your word refers to the purpose of the statement being made.`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+    <div class="accordion-item">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#illocutionintro" aria-expanded="false" aria-controls="illocutionintro">
+        The Illocution of your word refers to the purpose of the statement being made.
+        </button>
+        <div id="illocutionintro" class="accordion-collapse collapse">
+            In addition to the five verbal categories shown in formative Slot VIII, as detailed in Chapter 5, there are two additional morphological categories that apply to verbal formatives — Illocution and Validation.  These categories are shown by the vocalic VK affix in Slot IX.  Note that in Chapter 4 above, we’ve already seen that Slot IX is used for the VC case affix for nouns.  The VK affix for verbs uses the same vowel-forms as affixes as the VC case affix — the distinction as to whether an affix in Slot IX is VC or VK is determined by the syllabic stress of the word.  If the word has ultimate stress (i.e., stress on the final syllable), the Slot IX value is VK ; otherwise, it is a VC case marker.  Sec. 6.1 below explains the categories of Illocution and Validation, while Sec. 6.1.3 below provides the Slot IX VK affix values denoting these categories.
+            <br>
+            Illocution refers to the type of “speech act” being made by a speaker, i.e., the purpose of the statement in terms of how the addressee is to interpret either its truth-value, or its requirements/demands upon the speaker in terms of a physical and/or psychological response.  There are nine illocutions.  Additionally, the first Illocution, ASSERTIVE, has eight sub-types relating to the evidentiary basis for the assertion (analyzed in Sec. 6.1.2 below under Validation).
+        </div>
+    </div>
+</div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
@@ -1315,7 +3108,7 @@ function illModifyer(i){
 //Phase 8_2: Validation, which is a subset of the first Illocution
 function phase8_2b() {
     let guide = document.getElementById("guideText");
-    guide.textContent = `Since you chose the Assertive illocution, you need to add a Validation. This demonstrates where you know this true statement about the world from.`
+    guide.innerHTML = `Since you chose the Assertive illocution, you need to add a Validation. This demonstrates where you know this true statement about the world from.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
@@ -1389,7 +3182,7 @@ function valModifyer(i){
 //Phase 9: box 8, with a choice between Valence, Aspect, Phase, Level, or Effect. When case is used, case-scope is used, otherwise it's mood. All are on page 5, except case-scope, which is in 4.10. They will all separate into individual functions.
 function phase9(p2) {
     let guide = document.getElementById("guideText");
-    guide.textContent = `Next comes a choice of what type of verb modification will go in the word.`
+    guide.innerHTML = `Next comes a choice of what type of verb modification will go in the word.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
@@ -1456,7 +3249,7 @@ function phase9(p2) {
 //Phase 9: 1a: Valence
 function phase9_1a(p2) {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The Valence of a word shows what level of participation is performed by other parties in the described scene.`
+    guide.innerHTML = `The Valence of a word shows what level of participation is performed by other parties in the described scene.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
@@ -1533,7 +3326,7 @@ function valenceModifyer(i) {
 //Phase 9: 1b: Phase
 function phase9_1b(p2) {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The Phase of a word refers to the behavior of its duration.`
+    guide.innerHTML = `The Phase of a word refers to the behavior of its duration.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
@@ -1610,7 +3403,7 @@ function phaseModifyer(i) {
 //Phase 9: 1c: Effect
 function phase9_1c(p2) {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The Effect of the word demonstrates whether the situation benefits an involved party, or is to its detriment.`
+    guide.innerHTML = `The Effect of the word demonstrates whether the situation benefits an involved party, or is to its detriment.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
@@ -1687,7 +3480,7 @@ function effectModifyer(i) {
 //Phase 9: 1d: Level
 function phase9_1d(p2) {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The Level of a word describes how closely it is compared to something.`
+    guide.innerHTML = `The Level of a word describes how closely it is compared to something.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
@@ -1764,7 +3557,7 @@ function levelModifyer(i) {
 //Phase 9: 1e: Aspect
 function phase9_1e(p2) {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The Aspect of the word refers to how it related to the contextual present.`
+    guide.innerHTML = `The Aspect of the word refers to how it related to the contextual present.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
@@ -1980,7 +3773,7 @@ function aspectModifyer(i) {
 //Phase 9: 2a: Mood
 function phase9_2a(aspect) {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The Mood of a word demonstrates whether the speaker is sure of the factuality of the statement, and how true presumptions to the statement are.`
+    guide.innerHTML = `The Mood of a word demonstrates whether the speaker is sure of the factuality of the statement, and how true presumptions to the statement are.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
@@ -2047,7 +3840,7 @@ function moodModifyer(i, aspect) {
 //Phase 9: 2b: Case-Scope
 function phase9_2b(aspect) {
     let guide = document.getElementById("guideText");
-    guide.textContent = `The Case-Scope of your word shows what effect the case used by the word has on adjacent words.`
+    guide.innerHTML = `The Case-Scope of your word shows what effect the case used by the word has on adjacent words.`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
