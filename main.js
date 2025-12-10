@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', function(){
     nav9.addEventListener("click", phase9);*/
     //phase1();
     //#####TESTING ONLY##### replacing default phase1() with whichever phase is being worked on
-    phase8_2();
+    phase10();
 });
 
 //Still needs to be dealth with: 1.2, 2.2, 3.6.1, 3.10, 4.2.11-4.2.12, cases change where box8 has y or w, 4.7.7, 4.9.7, 4.11, 5.1.4, 5.2.7, 5.5.3, what happens with the first valence, alternative forms of effect and third column aspect, when does mood become y instead of w, 5.7.2, 5.8, format, why the first validation's vowel is placed in parentheses, 6.2-end, 7.6-7, 8, 9, 10, 11
@@ -3036,47 +3036,146 @@ function phase8_2() {
             <tr>
                 <td><input type="radio" class="form-check-input" name="ill" id="ill0" value="ill0"></td>
                 <th><label class="form-check-label" for="ill0">Assertive</label></th>
-                <td>The statement is a true claim about the world</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aillocution0" aria-expanded="false" aria-controls="aillocution0">
+            The statement is a true claim about the world
+            </button>
+            <div id="aillocution0" class="accordion-collapse collapse">
+                The statement is an assertion/proposition about the world which constitutes a truth claim
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="ill" id="ill1" value="ill1"></td>
                 <th><label class="form-check-label" for="ill1">Directive</label></th>
-                <td>The statement is a claim of commitment or a command</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aillocution1" aria-expanded="false" aria-controls="aillocution1">
+            The statement is a claim of commitment or a command
+            </button>
+            <div id="aillocution1" class="accordion-collapse collapse">
+                The statement is either an imperative command to another party to do/be something, or a “commissive” statement committing the speaker to a specific state or course of action (i.e., a vow, promise, guarantee, etc.)
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="ill" id="ill2" value="ill2"></td>
                 <th><label class="form-check-label" for="ill2">Declarative</label></th>
-                <td>The statement is a declaration</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aillocution2" aria-expanded="false" aria-controls="aillocution2">
+            The statement is a declaration
+            </button>
+            <div id="aillocution2" class="accordion-collapse collapse">
+                A “performative” statement which. by its utterance/publication, creates a change of state (at least psychologically) for the addressees (i.e., a declaration, announcement, edict, etc.) 
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="ill" id="ill3" value="ill3"></td>
                 <th><label class="form-check-label" for="ill3">Interrogative</label></th>
-                <td>The statement is made as a question for more information</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aillocution3" aria-expanded="false" aria-controls="aillocution3">
+            The statement is made as a question for more information
+            </button>
+            <div id="aillocution3" class="accordion-collapse collapse">
+                A statement whose purpose is to inquire or seek information from the addressee (i.e., equivalent to an English WH-question)  -- see Sec. 10.6 for further explanation on the use of IRG Illocution
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="ill" id="ill4" value="ill4"></td>
                 <th><label class="form-check-label" for="ill4">Verificative</label></th>
-                <td>The statement is made as a question for a boolean question</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aillocution4" aria-expanded="false" aria-controls="aillocution4">
+            The statement is made as a question for a boolean question
+            </button>
+            <div id="aillocution4" class="accordion-collapse collapse">
+                A statement whose purpose is to seek/obtain corroboration, confirmation, or verification (i.e., equivalent to a Yes/No question)
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="ill" id="ill5" value="ill5"></td>
                 <th><label class="form-check-label" for="ill5">Admonitive</label></th>
-                <td>The statement is made as a warning</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aillocution5" aria-expanded="false" aria-controls="aillocution5">
+            The statement is made as a warning
+            </button>
+            <div id="aillocution5" class="accordion-collapse collapse">
+                A statement whose purpose is to provide advisory/admonitive information to the addressee (i.e., a warning)
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="ill" id="ill6" value="ill6"></td>
                 <th><label class="form-check-label" for="ill6">Potentiative</label></th>
-                <td>The statement is something that is hoped to occur</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aillocution6" aria-expanded="false" aria-controls="aillocution6">
+            The statement is something that is hoped to occur
+            </button>
+            <div id="aillocution6" class="accordion-collapse collapse">
+                A statement of wishing, hoping, or other unreal(ized) provenance
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="ill" id="ill7" value="ill7"></td>
                 <th><label class="form-check-label" for="ill7">Hortative</label></th>
-                <td>The statement is something that is wished for, but is not possible</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aillocution7" aria-expanded="false" aria-controls="aillocution7">
+            The statement is something that is wished for, but is not possible
+            </button>
+            <div id="aillocution7" class="accordion-collapse collapse">
+                A counterfactual statement indicating a desired but impossible state of affairs that cannot be realized (equivalent to English hortative constructions such as If only..., Were that..., If only it were so that...
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="ill" id="ill8" value="ill8"></td>
                 <th><label class="form-check-label" for="ill8">Conjectural</label></th>
-                <td>If the statement were true, then some attached statement would be true</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aillocution8" aria-expanded="false" aria-controls="aillocution8">
+            If the statement were true, then some attached statement would be true
+            </button>
+            <div id="aillocution8" class="accordion-collapse collapse">
+                Equivalent to an English-language “if”-clause, indicating that the statement is offered as a conjectured hypothetical, ostensibly to be followed by a “then...” implicational clause.  Translatable as “If (it were the case that)...”
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
         </table>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
@@ -3108,54 +3207,164 @@ function illModifyer(i){
 //Phase 8_2: Validation, which is a subset of the first Illocution
 function phase8_2b() {
     let guide = document.getElementById("guideText");
-    guide.innerHTML = `Since you chose the Assertive illocution, you need to add a Validation. This demonstrates where you know this true statement about the world from.`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+    <div class="accordion-item">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#validationintro" aria-expanded="false" aria-controls="validationintro">
+        Since you chose the assertive Illocution, you need to add a Validation. This demonstrates where you know this true statement about the world from.
+        </button>
+        <div id="validationintro" class="accordion-collapse collapse">
+            In addition to the five verbal categories shown in formative Slot VIII, as detailed in Chapter 5, there are two additional morphological categories that apply to verbal formatives — Illocution and Validation.  These categories are shown by the vocalic VK affix in Slot IX.  Note that in Chapter 4 above, we’ve already seen that Slot IX is used for the VC case affix for nouns.  The VK affix for verbs uses the same vowel-forms as affixes as the VC case affix — the distinction as to whether an affix in Slot IX is VC or VK is determined by the syllabic stress of the word.  If the word has ultimate stress (i.e., stress on the final syllable), the Slot IX value is VK ; otherwise, it is a VC case marker.  Sec. 6.1 below explains the categories of Illocution and Validation, while Sec. 6.1.3 below provides the Slot IX VK affix values denoting these categories.
+            <br>
+            Illocution refers to the type of “speech act” being made by a speaker, i.e., the purpose of the statement in terms of how the addressee is to interpret either its truth-value, or its requirements/demands upon the speaker in terms of a physical and/or psychological response.  There are nine illocutions.  Additionally, the first Illocution, ASSERTIVE, has eight sub-types relating to the evidentiary basis for the assertion (analyzed in Sec. 6.1.2 below under Validation).
+        </div>
+    </div>
+</div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="val" id="val0" value="val0"></td>
                 <th><label class="form-check-label" for="val0">Observational</label></th>
-                <td>Present sensory knowledge or experience</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalidation0" aria-expanded="false" aria-controls="avalidation0">
+            Present sensory knowledge or experience
+            </button>
+            <div id="avalidation0" class="accordion-collapse collapse">
+                Present sensory knowledge or present sensory experience: “I perceive... / I know...”
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="val" id="val1" value="val1"></td>
                 <th><label class="form-check-label" for="val1">Recollective</label></th>
-                <td>Past sensory knowledge or experience</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalidation1" aria-expanded="false" aria-controls="avalidation1">
+            Past sensory knowledge or experience
+            </button>
+            <div id="avalidation1" class="accordion-collapse collapse">
+                Past sensory knowledge or past sensory experience – “I remember... / I know (from memory)...”
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="val" id="val2" value="val2"></td>
                 <th><label class="form-check-label" for="val2">Purportive</label></th>
-                <td>Knowledge from a potentially verifiable third party source</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalidation2" aria-expanded="false" aria-controls="avalidation2">
+            Knowledge from a potentially verifiable third party source
+            </button>
+            <div id="avalidation2" class="accordion-collapse collapse">
+                Knowledge from a definitive/(quasi-)verifiable 3rd party source:  “I’ve read... /  (an expert) has said...”
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="val" id="val3" value="val3"></td>
                 <th><label class="form-check-label" for="val3">Reportive</label></th>
-                <td>Knowledge directly from a third party source</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalidation3" aria-expanded="false" aria-controls="avalidation3">
+            Knowledge directly from a third party source
+            </button>
+            <div id="avalidation3" class="accordion-collapse collapse">
+                Knowledge from a 3rd party:  “I heard (from someone)... / someone has said...”
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="val" id="val4" value="val4"></td>
                 <th><label class="form-check-label" for="val4">Unspecified</label></th>
-                <td>Deliberately unspecified source</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalidation4" aria-expanded="false" aria-controls="avalidation4">
+            Deliberately unspecified source
+            </button>
+            <div id="avalidation4" class="accordion-collapse collapse">
+                [Validation deliberately unspecified]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="val" id="val5" value="val5"></td>
                 <th><label class="form-check-label" for="val5">Imaginary</label></th>
-                <td>The statement is false</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalidation5" aria-expanded="false" aria-controls="avalidation5">
+            The statement is false
+            </button>
+            <div id="avalidation5" class="accordion-collapse collapse">
+                Unreal statement, not intended as true, based on whim, imagination, dream, altered mental state, etc.
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="val" id="val6" value="val6"></td>
                 <th><label class="form-check-label" for="val6">Conventional</label></th>
-                <td>Collectively agreed upon traditional knowledge</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalidation6" aria-expanded="false" aria-controls="avalidation6">
+            Collectively agreed upon traditional knowledge
+            </button>
+            <div id="avalidation6" class="accordion-collapse collapse">
+                Cultural/conventional (i.e., collectively agreed-upon) knowledge:  “They say... / It is said...”
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="val" id="val7" value="val7"></td>
                 <th><label class="form-check-label" for="val7">Intuitive</label></th>
-                <td>Derived from intuition</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalidation7" aria-expanded="false" aria-controls="avalidation7">
+            Derived from intuition
+            </button>
+            <div id="avalidation7" class="accordion-collapse collapse">
+                Intuition, hunch, subjective feeling, past experiences, etc. – “I feel... / I have a hunch... / something tells me...”
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="val" id="val8" value="val8"></td>
                 <th><label class="form-check-label" for="val8">Inferential</label></th>
-                <td>Inferred from evidence</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalidation8" aria-expanded="false" aria-controls="avalidation8">
+            Inferred from evidence
+            </button>
+            <div id="avalidation8" class="accordion-collapse collapse">
+                Inference from evidence (or absence of alternatives), induction, extrapolation, etc.  “I infer... / I reason...”
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
         </table>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
@@ -3189,27 +3398,124 @@ function phase9(p2) {
             <tr>
                 <td><input type="radio" class="form-check-input" name="vMod" id="vMod0" value="vMod0"></td>
                 <th><label class="form-check-label" for="vMod0">Valence</label></th>
-                <td>The Valence of a word shows what level of participation is performed by other parties in the described scene</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#achoice0" aria-expanded="false" aria-controls="achoice0">
+            The Valence of a word shows what level of participation is performed by other parties in the described scene
+            </button>
+            <div id="achoice0" class="accordion-collapse collapse">
+                The term Valence as used in this grammar refers to the manner of participation of two separate entities or parties to any given verb, i.e., participation by one party automatically implies participation by another party to the same act, event, or state in either a parallel, corollary, or complementary fashion. Such dual participation occurs naturally in the verbs of world languages and is the province of what is known as “co-active” verbs. While all languages implicitly have co-active verbs, Ithkuil explicitly shows this dual participation in a formal and systematic way. To illustrate the concept of co-activity in English compare the following pairs of sentences:
+<br><br>
+1a)  I found an old man. → 1b)  I found an empty can.<br>
+2a)  I threw the ball at Sam. → 2b)  I threw the ball at the window.<br>
+3a)  I performed in front of her. → 3b)  I performed in front of the wall.
+<br><br>
+Note that the first member of each sentence pair has an animate object of the verb (an old man, Sam, and her), while the second member of each pair has an inanimate object (an empty can, the window, and the wall). Now compare this set of sentence pairs to the similar set below:
+<br><br>
+1c)  I met an old man. → 1d)  * I met an empty can.<br>
+2c)  I threw Sam the ball. → 2d)  * I threw the window the ball.<br>
+3c)  I entertained her. → 3d)  * I entertained the wall.
+<br><br>
+The asterisk * indicates that the second sentence of these pairs is semantically unacceptable to English speakers. Why? The second set of sentence pairs parallel the first set except that the verbs find, throw at, and perform have been replaced by the semantically similar meet, throw, and entertain. Nevertheless, the use of inanimate objects with these latter three verbs appears unacceptable. The reason is that the verbs in the first set are “mono-active,” i.e., they do not require that the object participate in the action in any way, whereas the verbs in the second set are “co-active,” requiring that the object participate in the action along with the subject. Thus, while I can find an old man without the old man doing anything about it or even being aware of it, I cannot meet an old man without the old man also meeting me. I can throw a ball at Sam without Sam noticing, but if I throw Sam a ball it implies that he is expected to participate by catching it.
+<br>
+Similarly, I can perform in front of someone even if they’re asleep, but I can’t entertain them unless they are participating in the situation by observing me. The participatory relationship involving the second party of a co-active verb differs depending on the context. It can be a parallel relationship (i.e., both parties participate identically) as implied by the English adverb ‘together’ in He and I jog together, or a reciprocal relationship as in the sentence I met the old man (i.e., and so he met me) or in verbs used with the adverbial phrase ‘each other,’ as in We love each other. The relationship can be one of accompaniment as in I played along with him (e.g., as he sang), or a complementary relationship as in I threw Sam the ball (i.e., and so he caught it).
+<br>
+Other sorts of co-active relationships are possible. It is the differences in these relationships that are systematized in Ithkuil into the category called Valence. In English and other languages co-activity is rarely explicit and systematic (the use of adverbs such as ‘together,’ ‘each other,’ or prefixes such as ‘out-’ as in out-perform are some exceptions), and when lexified within a verb itself, are implicitly specific to that verb, giving rise to monoactive/co-active pairs such as find/meet, throw at/throw, perform/entertain, etc. In Ithkuil, co-activity is explicitly shown morphologically, and the types of co-active relationships, i.e., the valences of the verb, are systematic and fully productive for all verbs. As a result, no mono-active versus co-active lexical distinctions are necessary, i.e., all verbs can function monoactively as well as co-actively.
+<br>
+There are nine valences in New Ithkuil: the monoactive, parallel, corollary, reciprocal, complementary, duplicative, demonstrative,  contingent, and participative. Valence is shown by the vocalic VN affix in formative Slot VIII.  Note that the presence of a VN affix in Slot VIII requires that it be immediately followed by a consonantal CN affix denoting either the category of Mood (see Sec. 5.2 below) or Case-Scope (see Sec. 4.10).
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="vMod" id="vMod1" value="vMod1"></td>
                 <th><label class="form-check-label" for="vMod1">Phase</label></th>
-                <td>The Phase of a word refers to the behavior of its duration</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#achoice1" aria-expanded="false" aria-controls="achoice1">
+            The Phase of a word refers to the behavior of its duration
+            </button>
+            <div id="achoice1" class="accordion-collapse collapse">
+                Phase refers to variances in the temporal pattern of how an act, condition or event occurs, e.g., in a momentary, lasting, or repetitive manner (or lack thereof). This is especially useful in describing phenomena that occur in sudden bursts of short duration, e.g., flashing, sputtering, blinking, alternating, etc. Phase functions closely with the morphological category of Extension, previously described in Sec. 3.4, to specify the durational nature, starting and ending, and operative pattern of a state, action or event.  Phase is shown by the vocalic VN affix value in Slot VIII.  The nine VN values showing Phase are different than those showing Valence above, i.e., showing Valence and Phase via the VN affix value in Slot VIII are mutually exclusive, meaning that if Slot VIII shows Valence, it cannot show Phase, and vice-versa.  (Note that it is possible to show either Valence or Phase on a formative by other means, as will be detailed in the Chapter on Adjuncts.)  The nine Phases are punctual, iterative, repetitive, intermittent, recurrent, frequentative, fragmentative, vacillitative, and fluctuative.
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="vMod" id="vMod2" value="vMod2"></td>
                 <th><label class="form-check-label" for="vMod2">Effect</label></th>
-                <td>The Effect of the word demonstrates whether the situation benefits an involved party, or is to its detriment</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#achoice2" aria-expanded="false" aria-controls="achoice2">
+            The Effect of the word demonstrates whether the situation benefits an involved party, or is to its detriment
+            </button>
+            <div id="achoice2" class="accordion-collapse collapse">
+                The category of Effect indicates whether a formative is beneficial or detrimental to a particular party.  There is also a neutral or “unknown” value for Effect that indicates neither benefit nor detriment.  Effect is shown by the vocalic VN affix value in Slot VIII.  Effect may also be indicated using a -VXCS-  affix, an affixual adjunct, or via a Referential.  Absence of Effect is equivalent to Neutral Effect, i.e., no statement about the Effect is being made (e.g., because Effect is shown elsewhere in the sentence on a different formative or via a Referential or modular adjunct).
+<br>
+The nine VN values showing Phase are different than those showing Valence or Phase above, i.e., showing Valence, Phase or Effect via the VN affix value in Slot VIII are all mutually exclusive, meaning that if Slot VIII shows Effect, it cannot show Valence or Phase.  (Note that it is possible to show either Valence or Phase or Effect on a formative by other means, as will be detailed in the Chapter on Adjuncts.)  The nine Effects are described below, with examples of their use shown in Sec. 5.4.10.
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="vMod" id="vMod3" value="vMod3"></td>
                 <th><label class="form-check-label" for="vMod3">Level</label></th>
-                <td>The Level of a word describes how closely it is compared to something</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#achoice3" aria-expanded="false" aria-controls="achoice3">
+            The Level of a word describes how closely it is compared to something
+            </button>
+            <div id="achoice3" class="accordion-collapse collapse">
+                Level corresponds roughly to what is known as degree of comparison in other languages. Many languages morphologically indicate degrees of comparison as exemplified by the English suffixes -er and -est seen in great-greater-greatest, or alternately with the adverbs more and most, as well as their negative counterparts less and least. The New Ithkuil comparison schema is much more complex than those found in natural languages and is designed to eliminate various ambiguities that arise from those simpler schemata, as discussed below.
+<br><br>
+The comparison schemata of natural languages tend to grossly under-specify the exact semantic nature of the comparison. A clear case of such under-specification can be seen in an English example sentence such as Jane is healthier. This sentence can mean any of the following:
+<br><br>
+1.       Jane's state of health has improved, although she is still unwell.<br>
+2.       Jane's state of health has improved so that now she is well (whereas before she was unwell).<br>
+3.       Jane's state of health is even better than it previously was (i.e., she was healthy before, but is even healthier now).<br>
+4.       Jane's state of health is not as poor as someone else's state of health (although neither Jane nor the other person are well).<br>
+5.       Jane's state of health is better than someone else's state of health, so that Jane can be considered healthy while the other is unwell.<br>
+6.       Jane's state of health is better than someone else's state of health, even though both can be considered healthy.
+<br><br>
+This ambiguity is not alleviated even when we specify a party to which Jane's health is being compared as in Jane is healthier than Sue, which can mean:
+<br><br>
+a)      Jane's state of health is not as poor as Sue's although both are unwell.<br>
+b)      Jane's state of health is better than Sue's, so that Jane can be considered well while Sue is unwell.<br>
+c)       Both Jane and Sue are healthy, but Jane's state of health is even better than Sue's.<br>
+d)      Jane's state of health is not as poor as Sue's (although neither Jane nor the other person are well).
+<br><br>
+This sort of ambiguity allows odd-sounding sentences such as Snow is warmer (e.g., than liquid nitrogen) to be perfectly grammatical. What is important to note about the above analysis is that the words healthier or warmer do not indicate in the actual context of usage whether a person is actually healthy or whether snow is actually warm. Rather English -er and -est (and more and most) as well as their negative counterparts (less and least) merely serve to indicate on a relative scale a relationship between two entities being compared (or where only one party is mentioned, in relationship to some unspecified standard or expectation). Additional statements are needed to clarify the actual context to determine where the entities fall on the quantitative "spectrum" or range of the particular quality or attribute pair in question, e.g., unhealthy <—> healthy.
+<br>
+The New Ithkuil comparison scheme inherently specifies such relative comparison while simultaneously specifying placement within the qualitative spectrum, so that ambiguity as to whether “healthier” means the person is well or unwell is eliminated.
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="vMod" id="vMod4" value="vMod4"></td>
                 <th><label class="form-check-label" for="vMod4">Aspect</label></th>
-                <td>The Aspect of the word refers to how it related to the contextual present</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#achoice4" aria-expanded="false" aria-controls="achoice4">
+            The Aspect of the word refers to how it related to the contextual present
+            </button>
+            <div id="achoice4" class="accordion-collapse collapse">
+                Aspect provides detailed and specific temporal information about the verb, not in relation to the speaker’s present moment of utterance (as with Perspective in Sec. 3.3), but rather in relation to the contextual “present” of the act, condition, or event being spoken about. There are 36 aspects. For the most part, they translate various common adverbial phrases used in English.       
+<br>
+Aspect is shown by the VN vocalic affix in Slot VIII, but is immediately followed by a different CN consonantal affix value than for Valence, Phase, Effect, or Level.  It is this different set of CN affix values which distinguish the 36 VN Aspect affixes from the 36 VN affixes associated with Valence, Phase, Effect, and Level.
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
         </table>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
@@ -3249,54 +3555,198 @@ function phase9(p2) {
 //Phase 9: 1a: Valence
 function phase9_1a(p2) {
     let guide = document.getElementById("guideText");
-    guide.innerHTML = `The Valence of a word shows what level of participation is performed by other parties in the described scene.`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#valenceintro" aria-expanded="false" aria-controls="valenceintro">
+            The Valence of a word shows what level of participation is performed by other parties in the described scene.
+            </button>
+            <div id="valenceintro" class="accordion-collapse collapse">
+                The term Valence as used in this grammar refers to the manner of participation of two separate entities or parties to any given verb, i.e., participation by one party automatically implies participation by another party to the same act, event, or state in either a parallel, corollary, or complementary fashion. Such dual participation occurs naturally in the verbs of world languages and is the province of what is known as “co-active” verbs. While all languages implicitly have co-active verbs, Ithkuil explicitly shows this dual participation in a formal and systematic way. To illustrate the concept of co-activity in English compare the following pairs of sentences:
+<br><br>
+1a)  I found an old man. → 1b)  I found an empty can.<br>
+2a)  I threw the ball at Sam. → 2b)  I threw the ball at the window.<br>
+3a)  I performed in front of her. → 3b)  I performed in front of the wall.
+<br><br>
+Note that the first member of each sentence pair has an animate object of the verb (an old man, Sam, and her), while the second member of each pair has an inanimate object (an empty can, the window, and the wall). Now compare this set of sentence pairs to the similar set below:
+<br><br>
+1c)  I met an old man. → 1d)  * I met an empty can.<br>
+2c)  I threw Sam the ball. → 2d)  * I threw the window the ball.<br>
+3c)  I entertained her. → 3d)  * I entertained the wall.
+<br><br>
+The asterisk * indicates that the second sentence of these pairs is semantically unacceptable to English speakers. Why? The second set of sentence pairs parallel the first set except that the verbs find, throw at, and perform have been replaced by the semantically similar meet, throw, and entertain. Nevertheless, the use of inanimate objects with these latter three verbs appears unacceptable. The reason is that the verbs in the first set are “mono-active,” i.e., they do not require that the object participate in the action in any way, whereas the verbs in the second set are “co-active,” requiring that the object participate in the action along with the subject. Thus, while I can find an old man without the old man doing anything about it or even being aware of it, I cannot meet an old man without the old man also meeting me. I can throw a ball at Sam without Sam noticing, but if I throw Sam a ball it implies that he is expected to participate by catching it.
+<br>
+Similarly, I can perform in front of someone even if they’re asleep, but I can’t entertain them unless they are participating in the situation by observing me. The participatory relationship involving the second party of a co-active verb differs depending on the context. It can be a parallel relationship (i.e., both parties participate identically) as implied by the English adverb ‘together’ in He and I jog together, or a reciprocal relationship as in the sentence I met the old man (i.e., and so he met me) or in verbs used with the adverbial phrase ‘each other,’ as in We love each other. The relationship can be one of accompaniment as in I played along with him (e.g., as he sang), or a complementary relationship as in I threw Sam the ball (i.e., and so he caught it).
+<br>
+Other sorts of co-active relationships are possible. It is the differences in these relationships that are systematized in Ithkuil into the category called Valence. In English and other languages co-activity is rarely explicit and systematic (the use of adverbs such as ‘together,’ ‘each other,’ or prefixes such as ‘out-’ as in out-perform are some exceptions), and when lexified within a verb itself, are implicitly specific to that verb, giving rise to monoactive/co-active pairs such as find/meet, throw at/throw, perform/entertain, etc. In Ithkuil, co-activity is explicitly shown morphologically, and the types of co-active relationships, i.e., the valences of the verb, are systematic and fully productive for all verbs. As a result, no mono-active versus co-active lexical distinctions are necessary, i.e., all verbs can function monoactively as well as co-actively.
+<br>
+There are nine valences in New Ithkuil: the monoactive, parallel, corollary, reciprocal, complementary, duplicative, demonstrative,  contingent, and participative. Valence is shown by the vocalic VN affix in formative Slot VIII.  Note that the presence of a VN affix in Slot VIII requires that it be immediately followed by a consonantal CN affix denoting either the category of Mood (see Sec. 5.2 below) or Case-Scope (see Sec. 4.10).  The nine valences are explained below.
+            </div>
+        </div>
+    </div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="valence" id="valence0" value="valence0"></td>
                 <th><label class="form-check-label" for="valence0">Monoactive</label></th>
-                <td>No other parties are participating</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalence0" aria-expanded="false" aria-controls="avalence0">
+            No other parties are participating
+            </button>
+            <div id="avalence0" class="accordion-collapse collapse">
+                The monoactive valence is the default valence and indicates a lack of co-activity, i.e., no participation by a second party is implied.
+<br><br>
+‘Two children are playing on the floor.’ [the implication being that the two children are not playing with each other nor are they necessarily playing the same game]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="valence" id="valence1" value="valence01"></td>
                 <th><label class="form-check-label" for="valence1">Parallel</label></th>
-                <td>A second party is doing the same action as the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalence1" aria-expanded="false" aria-controls="avalence1">
+            A second party is doing the same action as the subject
+            </button>
+            <div id="avalence1" class="accordion-collapse collapse">
+                The parallel valence indicates that a second party is engaging in the same activity as the first party at same time. It would be used in translating sentences such as The children all sang together, We both went jogging on the parkway.
+<br><br>
+‘Two children are playing on the floor.’ [they are playing the same kind of game but separately from each other]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="valence" id="valence2" value="valence2"></td>
                 <th><label class="form-check-label" for="valence2">Corollary</label></th>
-                <td>A second party is doing a different action at the same time as the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalence2" aria-expanded="false" aria-controls="avalence2">
+            A second party is doing a different action at the same time as the subject
+            </button>
+            <div id="avalence2" class="accordion-collapse collapse">
+                The corollary valence is similar to the parallel, except that the second party engages in related activity at the same time as the first party, rather than the same activity. It would be used in translating sentences such as The children played in the yard (i.e., each child engaged in a different play activity) or The band played my favorite song (implying that not everyone in the band was playing the same instrument, or perhaps that someone in the band sang as opposed to playing an instrument).
+<br><br>
+‘Two children are playing on the floor.’ [they are playing at the same time, but each is playing a different game]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="valence" id="valence3" value="valence3"></td>
                 <th><label class="form-check-label" for="valence3">Reciprocal</label></th>
-                <td>The parties are doing an action together</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalence3" aria-expanded="false" aria-controls="avalence3">
+            The parties are doing an action together
+            </button>
+            <div id="avalence3" class="accordion-collapse collapse">
+                The reciprocal valence indicates identical activity by one party directed at another party and vice-versa, thus translating the English adverbial phrases ‘each other’ and ‘one another,’ as in The clown and the grocer despise one another.  NOTE, however, that in sentences where two parties in a reciprocal relationship are named by one referent, the verb often requires use of the SBS suffix on the referent to indicate that separate parties within the named referent are participating in the reciprocal relationship, otherwise, the party named will be assumed as a whole to constitute one “side” of the reciprocal activity (as in the example immediately below).
+<br><br>
+‘Two children are playing on the floor.’ [they are playing with another, unnamed party, presumably other children]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="valence" id="valence4" value="valence4"></td>
                 <th><label class="form-check-label" for="valence4">Complementary</label></th>
-                <td>A second party does a complimentary action to that of the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalence4" aria-expanded="false" aria-controls="avalence4">
+            A second party does a complimentary action to that of the subject
+            </button>
+            <div id="avalence4" class="accordion-collapse collapse">
+                The complementary valence indicates that the second party performs a complementary activity to that of the first party. By “complementary” is meant an activity different from that of the first party, but necessary to complete the whole of the joint activity, i.e., the “other half” of the joint activity. This is exemplified in sentences such as The man and his son played catch, Hortense took me into the woods, The clown read the children a story, My back itches so I scratch it, where ‘played catch’ implies the complementary activities of throwing and catching, ‘took (into the woods)’ implies someone leading while the other follows, ‘read’ implies a reader and an audience, and ‘itches’ implies scratching.
+<br><br>
+‘Two children are playing on the floor.’ [they are playing a coplementary game/activity with each other, where one performs one half/side of the activity and the other performs the other half]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="valence" id="valence5" value="valence5"></td>
                 <th><label class="form-check-label" for="valence5">Duplicative</label></th>
-                <td>A second party copies the action of the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalence5" aria-expanded="false" aria-controls="avalence5">
+            A second party copies the action of the subject
+            </button>
+            <div id="avalence5" class="accordion-collapse collapse">
+                The duplicative valence indicates that the second party copies or repeats the activity of the first party, as in the sentences Let’s draw a picture (i.e., I’ll draw it first, then you draw the same picture), They both read that book (i.e., first one, then the other), I bought a new car (i.e., and now someone else is buying a new car, too).
+<br><br>
+‘Two children are playing on the floor.’ [where one child performs a play activity and the second child then copies/duplicates the same activity]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="valence" id="valence6" value="valence6"></td>
                 <th><label class="form-check-label" for="valence6">Demonstrative</label></th>
-                <td>The subject demonstrates how to perform an action to a second party</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalence6" aria-expanded="false" aria-controls="avalence6">
+            The subject demonstrates how to perform an action to a second party
+            </button>
+            <div id="avalence6" class="accordion-collapse collapse">
+                The demonstrative valence indicates that the first party demonstrates for the second party how to do something or what to do. Thus an Ithkuil sentence constructed as We played chess with the verb in the demonstrative valence would mean ‘I showed her how to play chess,’ while the sentence constructed as They fought us in this valence would mean ‘They taught us how to fight.’
+<br><br>
+‘Two children are on the floor and one is showing the other how to play (a game).’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="valence" id="valence7" value="valence7"></td>
                 <th><label class="form-check-label" for="valence7">Contingent</label></th>
-                <td>The subject performs an action, with the intent that a second party performs a sequential next action</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalence7" aria-expanded="false" aria-controls="avalence7">
+            The subject performs an action, with the intent that a second party performs a sequential next action
+            </button>
+            <div id="avalence7" class="accordion-collapse collapse">
+                The contingent valence indicates that the second party engages in the next or dependent phase of a multi-part activity, the specific activity being dependent on context. Thus the Ithkuil sentence I started the campfire for my friend in the contingent implies that the friend then performed the next logical step, i.e., he cooked the food.
+<br><br>
+‘Two children are playing on the floor and one performs one part of the play activity, then the other performs the next part.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="valence" id="valence8" value="valence8"></td>
                 <th><label class="form-check-label" for="valence8">Participative</label></th>
-                <td>Both parties participated in an action together</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#avalence8" aria-expanded="false" aria-controls="avalence8">
+            Both parties participated in an action together
+            </button>
+            <div id="avalence8" class="accordion-collapse collapse">
+                The participative valence indicates that the parties take part in an activity involving a greater whole, translatable by the English phrase ‘take part in.…’ Thus, the Ithkuil sentence They raced in the participative means ‘They each took part in the race.’
+<br><br>
+‘Two children are on the floor taking part in the play activity.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
         </table>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
@@ -3326,54 +3776,180 @@ function valenceModifyer(i) {
 //Phase 9: 1b: Phase
 function phase9_1b(p2) {
     let guide = document.getElementById("guideText");
-    guide.innerHTML = `The Phase of a word refers to the behavior of its duration.`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#phaseintro" aria-expanded="false" aria-controls="phaseintro">
+            The Phase of a word refers to the behavior of its duration.
+            </button>
+            <div id="phaseintro" class="accordion-collapse collapse">
+                Phase refers to variances in the temporal pattern of how an act, condition or event occurs, e.g., in a momentary, lasting, or repetitive manner (or lack thereof). This is especially useful in describing phenomena that occur in sudden bursts of short duration, e.g., flashing, sputtering, blinking, alternating, etc. Phase functions closely with the morphological category of Extension, previously described in Sec. 3.4, to specify the durational nature, starting and ending, and operative pattern of a state, action or event.  Phase is shown by the vocalic VN affix value in Slot VIII.  The nine VN values showing Phase are different than those showing Valence above, i.e., showing Valence and Phase via the VN affix value in Slot VIII are mutually exclusive, meaning that if Slot VIII shows Valence, it cannot show Phase, and vice-versa.  (Note that it is possible to show either Valence or Phase on a formative by other means, as will be detailed in the Chapter on Adjuncts.)  The nine Phases are punctual, iterative, repetitive, intermittent, recurrent, frequentative, fragmentative, vacillitative, and fluctuative, described below.
+            </div>
+        </div>
+    </div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="phase" id="phase0" value="phase0"></td>
                 <th><label class="form-check-label" for="phase0">Punctual</label></th>
-                <td>There is a single instantaneous event</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aphase0" aria-expanded="false" aria-controls="aphase0">
+            There is a single instantaneous event
+            </button>
+            <div id="aphase0" class="accordion-collapse collapse">
+                The punctual Phase is shown by the VN affix value -ai- in Slot VIII.  It describes an act, condition, or event which is point-like, momentary or instantaneous in nature, such as an explosion, a flash of lightning, a blow, a single handclap, a collision between two objects, a stab of pain, a single cough, the clicking of a lock, etc.   It can be visually represented along a timeline by a single point, e.g.,<pre style="background-color: #fac68b !important;">  •</pre>
+<br><br>
+‘The alien device (has) emitted a single short beeping sound.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="phase" id="phase1" value="phase1"></td>
                 <th><label class="form-check-label" for="phase1">Iterative</label></th>
-                <td>There are multiple iterations of an instantaneous event occurring rapidly</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aphase1" aria-expanded="false" aria-controls="aphase1">
+            There are multiple iterations of an instantaneous event occurring rapidly
+            </button>
+            <div id="aphase1" class="accordion-collapse collapse">
+                The iterative Phase is shown by the VN affix value -au- in Slot VIII.  It refers to a momentary or instantaneous event, like the punctual above, which repeats itself in a rapid, on/off, staccato manner, like a machine gun burst, strobe light burst, an alarm bell ringing, or the quick unconscious tapping of a finger, the whole considered as a single event.  Visual representation:<pre style="background-color: #fac68b !important;">   • • • •</pre>
+<br><br>
+‘The alien device (has) emitted a series of short beeping sounds.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="phase" id="phase2" value="phase2"></td>
                 <th><label class="form-check-label" for="phase2">Repetitive</label></th>
-                <td>There are multiple iterations of a brief event occurring rapidly</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aphase2" aria-expanded="false" aria-controls="aphase2">
+            There are multiple iterations of a brief event occurring rapidly
+            </button>
+            <div id="aphase2" class="accordion-collapse collapse">
+                The repetitive Phase is shown by the VN affix value -ei- in Slot VIII.  It refers to a relatively brief event of indeterminate or vague duration but repeated in an on/off staccato manner, like a car horn being honked repeatedly in a fast steady rhythm, or an automatic machine press.   Visual representation:<pre style="background-color: #fac68b !important;">  — — — —</pre>
+<br><br>
+‘The alien device (has) emitted a series of long beeping sounds.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="phase" id="phase3" value="phase3"></td>
                 <th><label class="form-check-label" for="phase3">Intermittent</label></th>
-                <td>There are multiple iterations of an instantaneous event occurring with a longer time between them </td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aphase3" aria-expanded="false" aria-controls="aphase3">
+            There are multiple iterations of an instantaneous event occurring with a longer time between them
+            </button>
+            <div id="aphase3" class="accordion-collapse collapse">
+                The intermittent Phase is shown by the VN affix value -eu- in Slot VIII.  It is similar to the iterative above, identifying a repetitive occurrence of a punctual event, however, unlike the iterative, the duration of time between repetitions is relatively long and contextually relevant. It would be used in describing the downbeat pattern of a pop song, the ongoing snapping of fingers to music, the steady one-drop-at-a-time dripping of a faucet, etc.   Visual representation:<pre style="background-color: #fac68b !important;">  •   •   •   •</pre>
+<br><br>
+‘The alien device (has) emitted a repeating short beeping sound.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="phase" id="phase4" value="phase4"></td>
                 <th><label class="form-check-label" for="phase4">Recurrent</label></th>
-                <td>There are multiple iterations of a long event occurring with a long time between then </td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aphase4" aria-expanded="false" aria-controls="aphase4">
+            There are multiple iterations of a long event occurring with a long time between them
+            </button>
+            <div id="aphase4" class="accordion-collapse collapse">
+                The recurrent Phase is shown by the VN affix value -ëu- in Slot VIII.  It is to the repetitive as the intermittent is to the iterative. It indicates a slow repetition of an event, where the duration between occurrences is relatively long and contextually relevant. Exemplified by the sounding of a foghorn, or the ongoing hooting of an owl.   Visual representation:<pre style="background-color: #fac68b !important;">    —   —   —   —</pre>  
+<br><br>
+‘The alien device (has) emitted a repeating long beeping sound.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="phase" id="phase5" value="phase5"></td>
                 <th><label class="form-check-label" for="phase5">Frequentative</label></th>
-                <td>There are multiple iterations of an instantaneous event occurring rapidly, with longer pauses between sets of iterations </td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aphase5" aria-expanded="false" aria-controls="aphase5">
+            There are multiple iterations of an instantaneous event occurring rapidly, with longer pauses between sets of iterations
+            </button>
+            <div id="aphase5" class="accordion-collapse collapse">
+                The frequentative Phase is shown by the VN affix value -ou- in Slot VIII.  It indicates an iterative occurrence (a single set of punctual repetitions) which in turn repeats at intervals, the whole considered as a single event. Examples would be the repetitive sets of hammerings of a woodpecker or the repeated short bursts of a jackhammer.   Visual representation:<pre style="background-color: #fac68b !important;"> • • •  • • •  • • •  • • •</pre>
+<br><br>
+‘The alien device (has) emitted a repeating series of single beeping sounds.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="phase" id="phase6" value="phase6"></td>
                 <th><label class="form-check-label" for="phase6">Fragmentative</label></th>
-                <td>There are multiple iterations of an instantaneous event occurring rapidly, with longer pauses between the sets of iterations of randomly differing lengths </td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aphase6" aria-expanded="false" aria-controls="aphase6">
+            There are multiple iterations of an instantaneous event occurring rapidly, with longer pauses between the sets of iterations of randomly differing lengths
+            </button>
+            <div id="aphase6" class="accordion-collapse collapse">
+                The fragmentative Phase is shown by the VN affix value -oi- in Slot VIII.  It indicates a random pattern of punctual occurrences, the whole considered as a single event.    Visual representation:<pre style="background-color: #fac68b !important;">   • •  • • •   • •  • • • • •   •  • •</pre>
+<br><br>
+‘The alien device (has) emitted several random series of repeating short beeping sounds.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="phase" id="phase7" value="phase7"></td>
                 <th><label class="form-check-label" for="phase7">Vacilltative</label></th>
-                <td>There are multiple iterations of a long event occurring rapidly, with longer pauses between the sets of iterations of randomly differing lengths </td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aphase7" aria-expanded="false" aria-controls="aphase7">
+            There are multiple iterations of a long event occurring rapidly, with longer pauses between the sets of iterations of randomly differing lengths
+            </button>
+            <div id="aphase7" class="accordion-collapse collapse">
+                The vacillitative Phase is shown by the VN affix value -iu- in Slot VIII.  It functions as a non-punctual counterpart to the fragmentative, i.e., with a pattern such visually illustrated as:<pre style="background-color: #fac68b !important;">     — – –      — —       — –        —        – — —</pre>
+<br><br>
+‘The alien device (has) emitted several random series of repeating long beeping sounds.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="phase" id="phase8" value="phase8"></td>
                 <th><label class="form-check-label" for="phase8">Fluctuative</label></th>
-                <td>There are multiple iterations of both long and instantaneous versions of the event, with both short and long pauses between them, in random sequence</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aphase8" aria-expanded="false" aria-controls="aphase8">
+            There are multiple iterations of both long and instantaneous versions of the event, with both short and long pauses between them, in random sequence
+            </button>
+            <div id="aphase8" class="accordion-collapse collapse">
+                The fluctuative Phase is shown by the VN affix value -ui- in Slot VIII.  It indicates a random pattern of both punctual and longer occurrences. An example would be the “sputtering” of a lighted fuse, the random patterns of tongues of flames, the chirping of birds in the wild, etc.  Visual representation:<pre style="background-color: #fac68b !important;"> — • • —  • — • •  — • • — • • •  • •  —— • — • •</pre>
+<br><br>
+‘The alien device (has) emitted a string of random short and long beeping sounds.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
         </table>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
@@ -3403,54 +3979,182 @@ function phaseModifyer(i) {
 //Phase 9: 1c: Effect
 function phase9_1c(p2) {
     let guide = document.getElementById("guideText");
-    guide.innerHTML = `The Effect of the word demonstrates whether the situation benefits an involved party, or is to its detriment.`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#effectintro" aria-expanded="false" aria-controls="effectintro">
+            The Effect of the word demonstrates whether the situation benefits an involved party, or is to its detriment.
+            </button>
+            <div id="effectintro" class="accordion-collapse collapse">
+                The category of Effect indicates whether a formative is beneficial or detrimental to a particular party.  There is also a neutral or “unknown” value for Effect that indicates neither benefit nor detriment.  Effect is shown by the vocalic VN affix value in Slot VIII.  Effect may also be indicated using a -VXCS-  affix, an affixual adjunct, or via a Referential.  Absence of Effect is equivalent to Neutral Effect, i.e., no statement about the Effect is being made (e.g., because Effect is shown elsewhere in the sentence on a different formative or via a Referential or modular adjunct).
+<br>
+The nine VN values showing Phase are different than those showing Valence or Phase above, i.e., showing Valence, Phase or Effect via the VN affix value in Slot VIII are all mutually exclusive, meaning that if Slot VIII shows Effect, it cannot show Valence or Phase.  (Note that it is possible to show either Valence or Phase or Effect on a formative by other means, as will be detailed in the Chapter on Adjuncts.)  The nine Effects are described below, with examples of their use shown in Sec. 5.4.10.
+            </div>
+        </div>
+    </div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="effect" id="effect0" value="effect0"></td>
                 <th><label class="form-check-label" for="effect0">Beneficial to Speaker</label></th>
-                <td></td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aeffect0" aria-expanded="false" aria-controls="aeffect0">
+Beneficial to speaker
+            </button>
+            <div id="aeffect0" class="accordion-collapse collapse">
+                Beneficial to speaker Effect is shown by a  VN affix value of -ia- (or -uä- if immediately preceded by a -y-) in Slot VIII.  It indicates that the formative is of benefit to the first-person speaker of the sentence.
+<br><br>
+‘It’s the clown who’s driving the car.’ [which is good for me because it means I don’t have to drive, or because I can’t drive it. etc.]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="effect" id="effect1" value="effect1"></td>
                 <th><label class="form-check-label" for="effect1">Beneficial to Addressee</label></th>
-                <td></td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aeffect1" aria-expanded="false" aria-controls="aeffect1">
+Beneficial to addressee
+            </button>
+            <div id="aeffect1" class="accordion-collapse collapse">
+                Beneficial to addressee Effect is shown by a  VN affix value of -ie- (or -uë- if immediately preceded by a -y-) in Slot VIII.  It indicates that the formative is of benefit to the addressee of the sentence, i.e., the party to whom the speaker of the sentence is speaking.
+<br><br>
+‘I’m told it’s raining outside.’ [which is good for you since you’re allergic to sunlight/forgot your sunscreen/etc. ]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="effect" id="effect2" value="effect2"></td>
                 <th><label class="form-check-label" for="effect2">Beneficial to Third Party</label></th>
-                <td></td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aeffect2" aria-expanded="false" aria-controls="aeffect2">
+Beneficial to a third party
+            </button>
+            <div id="aeffect2" class="accordion-collapse collapse">
+                Beneficial to third party Effect is shown by a  VN affix value of -io- (or -üä- if immediately preceded by a -y-) in Slot VIII.  It indicates that the formative is of benefit to a third party other than the speaker or the addressee of the sentence.
+<br><br>
+‘The dog’s owner has returned.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="effect" id="effect3" value="effect3"></td>
                 <th><label class="form-check-label" for="effect3">Beneficial to Self</label></th>
-                <td>Beneficial to the word itself</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aeffect3" aria-expanded="false" aria-controls="aeffect3">
+            Beneficial to the word itself
+            </button>
+            <div id="aeffect3" class="accordion-collapse collapse">
+                Beneficial to self Effect is shown by a  VN affix value of -iö- (or -üë- if immediately preceded by a -y-) in Slot VIII.  It indicates that the formative is of benefit to the formative itself to which the affix is attached.
+<br><br>
+‘Here’s the winner! / We have a winner!’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="effect" id="effect4" value="effect4"></td>
                 <th><label class="form-check-label" for="effect4">Unknown Benefit</label></th>
-                <td>The beneficial status is unknown or irrelevant</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aeffect4" aria-expanded="false" aria-controls="aeffect4">
+            The beneficial status is unknown or irrelevant
+            </button>
+            <div id="aeffect4" class="accordion-collapse collapse">
+                Unknown benefit Effect is shown by a  VN affix value of -eë- in Slot VIII.  It indicates that the formative is either of unknown benefit or detriment to any party or that any benefit or detriment to a party is irrelevant or inapplicable.
+<br><br>
+‘There’s a spheroidal object in the yard.’ [unknown whether this is something good or bad]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="effect" id="effect5" value="effect5"></td>
                 <th><label class="form-check-label" for="effect5">Detrimental to Self</label></th>
-                <td>Detrimental to the word itself</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aeffect5" aria-expanded="false" aria-controls="aeffect5">
+            Detrimental to the word itself
+            </button>
+            <div id="aeffect5" class="accordion-collapse collapse">
+                Detrimental to self Effect is shown by a  VN affix value of -uö- (or -öë- if immediately preceded by a -w-) in Slot VIII.  It indicates that the formative is detrimental to the formative itself to which the affix is attached.
+<br><br>
+‘What a total loser!’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="effect" id="effect6" value="effect6"></td>
                 <th><label class="form-check-label" for="effect6">Detrimental to Third Party</label></th>
-                <td></td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aeffect6" aria-expanded="false" aria-controls="aeffect6">
+Detrimental to a third party
+            </button>
+            <div id="aeffect6" class="accordion-collapse collapse">
+                Detrimental to third party Effect is shown by a  VN affix value of -uo- (or -öä- if immediately preceded by a -w-) in Slot VIII.  It indicates that the formative is detrimental to a third party other than the speaker or the addressee of the sentence.
+<br><br>
+‘The dog’s illness has returned.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="effect" id="effect7" value="effect7"></td>
                 <th><label class="form-check-label" for="effect7">Detrimental to Addressee</label></th>
-                <td></td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aeffect7" aria-expanded="false" aria-controls="aeffect7">
+Detrimental to addressee
+            </button>
+            <div id="aeffect7" class="accordion-collapse collapse">
+                Detrimental to addressee Effect is shown by a  VN affix value of -ue- (or -ië- if immediately preceded by a -w-) in Slot VIII.  It indicates that the formative is detrimental to the addressee of the sentence, i.e., the party to whom the speaker of the sentence is speaking.
+<br><br>
+‘I’m told it’s raining outside.’ [which is bad for you since you don’t have an umbrella, are attending an outdoor event, etc.]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="effect" id="effect8" value="effect8"></td>
                 <th><label class="form-check-label" for="effect8">Detrimental to Speaker</label></th>
-                <td></td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aeffect8" aria-expanded="false" aria-controls="aeffect8">
+Detrimental to speaker
+            </button>
+            <div id="aeffect8" class="accordion-collapse collapse">
+                Detrimenal to speaker Effect is shown by a  VN affix value of -ua- (or -iä- if immediately preceded by a -w-) in Slot VIII.  It indicates that the formative is detrimental to the first-person speaker of the sentence.
+<br><br>
+‘It’s the clown who’s driving the car.’ [i.e., which is bad for me because I don’t want to be in a car with a clown driving]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
         </table>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
@@ -3480,54 +4184,229 @@ function effectModifyer(i) {
 //Phase 9: 1d: Level
 function phase9_1d(p2) {
     let guide = document.getElementById("guideText");
-    guide.innerHTML = `The Level of a word describes how closely it is compared to something.`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#levelintro" aria-expanded="false" aria-controls="levelintro">
+            The Level of a word describes how closely it is compared to something.
+            </button>
+            <div id="levelintro" class="accordion-collapse collapse">
+                Level corresponds roughly to what is known as degree of comparison in other languages. Many languages morphologically indicate degrees of comparison as exemplified by the English suffixes -er and -est seen in great-greater-greatest, or alternately with the adverbs more and most, as well as their negative counterparts less and least. The New Ithkuil comparison schema is much more complex than those found in natural languages and is designed to eliminate various ambiguities that arise from those simpler schemata, as discussed below.
+<br><br>
+The comparison schemata of natural languages tend to grossly under-specify the exact semantic nature of the comparison. A clear case of such under-specification can be seen in an English example sentence such as Jane is healthier. This sentence can mean any of the following:
+<br><br>
+1.       Jane's state of health has improved, although she is still unwell.<br>
+2.       Jane's state of health has improved so that now she is well (whereas before she was unwell).<br>
+3.       Jane's state of health is even better than it previously was (i.e., she was healthy before, but is even healthier now).<br>
+4.       Jane's state of health is not as poor as someone else's state of health (although neither Jane nor the other person are well).<br>
+5.       Jane's state of health is better than someone else's state of health, so that Jane can be considered healthy while the other is unwell.<br>
+6.       Jane's state of health is better than someone else's state of health, even though both can be considered healthy.
+<br><br>
+This ambiguity is not alleviated even when we specify a party to which Jane's health is being compared as in Jane is healthier than Sue, which can mean:
+<br><br>
+a)      Jane's state of health is not as poor as Sue's although both are unwell.<br>
+b)      Jane's state of health is better than Sue's, so that Jane can be considered well while Sue is unwell.<br>
+c)       Both Jane and Sue are healthy, but Jane's state of health is even better than Sue's.<br>
+d)      Jane's state of health is not as poor as Sue's (although neither Jane nor the other person are well).
+<br><br>
+This sort of ambiguity allows odd-sounding sentences such as Snow is warmer (e.g., than liquid nitrogen) to be perfectly grammatical. What is important to note about the above analysis is that the words healthier or warmer do not indicate in the actual context of usage whether a person is actually healthy or whether snow is actually warm. Rather English -er and -est (and more and most) as well as their negative counterparts (less and least) merely serve to indicate on a relative scale a relationship between two entities being compared (or where only one party is mentioned, in relationship to some unspecified standard or expectation). Additional statements are needed to clarify the actual context to determine where the entities fall on the quantitative "spectrum" or range of the particular quality or attribute pair in question, e.g., unhealthy <—> healthy.
+<br>
+The New Ithkuil comparison scheme inherently specifies such relative comparison while simultaneously specifying placement within the qualitative spectrum, so that ambiguity as to whether “healthier” means the person is well or unwell is eliminated.
+<br><br>
+An additional aspect of New Ithkuil comparison is the concept of relative comparison versus absolute comparison. This is an important concept which impacts the truth value of a statement based upon context. Specifically, relative comparison allows for statements to be true within the narrow confines of the context-at-hand, whereas absolute comparison allows for statements to be true without reference to any specific context. This can be illustrated by the following examples.
+<br><br>
+a)       Sirius is the brightest star in the night sky.<br>
+b)       That highway is the fastest way into town.
+<br><br>
+Both of these sentences are true in certain pragmatic contexts and not true in others. For example, while Sirius is the most luminous star as seen from Earth, this is merely due to its relative nearness to Earth (8.4 light years) as compared to most other stars. There are thousands of known stars which are larger (and inherently more luminous) than Sirius but are much further away from Earth. So Sentence (a) is true in a relative context but false in an absolute context. Similarly the highway in Sentence (b) may be the fastest way in most conditions, but if there is a traffic jam or an accident blocking the highway, or if one has access to a private helicopter, then the statement would be false. Therefore, it is only true in a narrow context determined by the pragmatics of the moment it is spoken. New Ithkuil allows speakers to specify whether a comparison is to be interpreted within the context-at-hand (relative comparison) or as an absolute statement irrespective of the context-at-hand.
+<br><br>
+There are nine comparison operators for the Ithkuil verb, called Levels, which specify the comparative relationship involved, e.g., same as, more than, less than, etc.  Relative Level is shown by the vocalic VN affix value in Slot VIII.  The nine VN values showing Phase are different than those showing Valence, Phase, or Effect above, i.e., showing Valence, Phase, Effect or Level via the VN affix value in Slot VIII are all mutually exclusive, meaning that if Slot VIII shows Level, it cannot show Valence, Phase or Effect.  (Note that it is possible to show these categories on a formative by other means, as will be detailed in the Chapter on Adjuncts.)  The nine Effects are described below, with examples of their use shown in Sec. 5.5.4.
+<br>
+In interpreting the meaning of the various Levels, the terms used in the formulas below refer to the following X-M-(Y) model, where M represents a verb or an adjectival description, X is the "subject" of the verb, and Y is the standard being compared to.
+<table><tr><td>
+Sue
+</td><td>
+dances as well as /
+dances better than /
+dances worse than
+etc.
+</td><td>
+Mary
+</td><td>
+OR
+</td><td>
+Sue
+</td><td>
+is as smart
+is smarter than
+is less smart than
+etc.
+</td><td>
+Mary
+</td></tr><tr><td>
+X
+</td><td>
+M
+</td><td>
+(Y)
+</td><td>
+OR
+</td><td>
+X
+</td><td>
+M
+</td><td>
+(Y)
+</td></tr></table>
+Note that the meaning of each Level allows for an interpretation in which there is no Y term so that the standard of comparison is a previous state of X, e.g., the difference between Sue dances better than Mary versus Sue dances better than before.
+            </div>
+        </div>
+    </div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="level" id="level0" value="level0"></td>
                 <th><label class="form-check-label" for="level0">Minimal</label></th>
-                <td>The comparison is minimally possible for the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#alevel0" aria-expanded="false" aria-controls="alevel0">
+            The comparison is minimally possible for the subject
+            </button>
+            <div id="alevel0" class="accordion-collapse collapse">
+                X M ’s at its least possible / X is at its least M possible
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="level" id="level1" value="level1"></td>
                 <th><label class="form-check-label" for="level1">Subequative</label></th>
-                <td>The standard of the comparison is less than or up to achievable for the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#alevel1" aria-expanded="false" aria-controls="alevel1">
+            The standard of the comparison is less than or up to achievable for the subject
+            </button>
+            <div id="alevel1" class="accordion-collapse collapse">
+                X M ’s less than or = to Y ( or than or equal to before) / X is less M than or = to Y / before
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="level" id="level2" value="level2"></td>
                 <th><label class="form-check-label" for="level2">Inferior</label></th>
-                <td>The comparison of the subject is the lowest ever recorded for the standard</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#alevel2" aria-expanded="false" aria-controls="alevel2">
+            The comparison of the subject is the lowest ever recorded for the standard
+            </button>
+            <div id="alevel2" class="accordion-collapse collapse">
+                X M’s the least (or is the least M) within/among Y (or ever)
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="level" id="level3" value="level3"></td>
                 <th><label class="form-check-label" for="level3">Deficient</label></th>
-                <td>The comparison of the subject is below the standard</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#alevel3" aria-expanded="false" aria-controls="alevel3">
+            The comparison of the subject is below the standard
+            </button>
+            <div id="alevel3" class="accordion-collapse collapse">
+                X M ’s less than Y ( or than before) / X is less M than Y ( or than before)
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="level" id="level4" value="level4"></td>
                 <th><label class="form-check-label" for="level4">Equative</label></th>
-                <td>The comparison is at the standard for the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#alevel4" aria-expanded="false" aria-controls="alevel4">
+            The comparison is at the standard for the subject
+            </button>
+            <div id="alevel4" class="accordion-collapse collapse">
+                X M ’s the same as Y ( or as before) / X is as M as Y ( or as before)
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="level" id="level5" value="level5"></td>
                 <th><label class="form-check-label" for="level5">Surpassive</label></th>
-                <td>The comparison of the subject is above the standard</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#alevel5" aria-expanded="false" aria-controls="alevel5">
+            The comparison of the subject is above the standard
+            </button>
+            <div id="alevel5" class="accordion-collapse collapse">
+                X M ’s more than Y ( or than before) / X is more M than Y ( or than before)
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="level" id="level6" value="level6"></td>
                 <th><label class="form-check-label" for="level6">Superlative</label></th>
-                <td>The comparison of the subject is the highest ever recorded for the standard</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#alevel6" aria-expanded="false" aria-controls="alevel6">
+            The comparison of the subject is the highest ever recorded for the standard
+            </button>
+            <div id="alevel6" class="accordion-collapse collapse">
+                X M’s the most (or is the most M) within/among Y (or ever)
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="level" id="level7" value="level7"></td>
                 <th><label class="form-check-label" for="level7">Superequative</label></th>
-                <td>The comparison of the subject can be at or above the standard</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#alevel7" aria-expanded="false" aria-controls="alevel7">
+            The comparison of the subject can be at or above the standard
+            </button>
+            <div id="alevel7" class="accordion-collapse collapse">
+                X M ’s more than or = to Y ( or than or equal to before) / X is more M than or = to Y / before
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="level" id="level8" value="level8"></td>
                 <th><label class="form-check-label" for="level8">Maximal</label></th>
-                <td>The comparison is maximally possible for the subject</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#alevel8" aria-expanded="false" aria-controls="alevel8">
+            The comparison is maximally possible for the subject
+            </button>
+            <div id="alevel8" class="accordion-collapse collapse">
+                X M ’s at its most possible / X is at its most M possible
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
         </table>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
@@ -3557,189 +4436,668 @@ function levelModifyer(i) {
 //Phase 9: 1e: Aspect
 function phase9_1e(p2) {
     let guide = document.getElementById("guideText");
-    guide.innerHTML = `The Aspect of the word refers to how it related to the contextual present.`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aspectintro" aria-expanded="false" aria-controls="aspectintro">
+            The Aspect of the word refers to how it related to the contextual present.
+            </button>
+            <div id="aspectintro" class="accordion-collapse collapse">
+                Aspect provides detailed and specific temporal information about the verb, not in relation to the speaker’s present moment of utterance (as with Perspective in Sec. 3.3), but rather in relation to the contextual “present” of the act, condition, or event being spoken about. There are 36 aspects. For the most part, they translate various common adverbial phrases used in English.       
+<br>
+Aspect is shown by the VN vocalic affix in Slot VIII, but is immediately followed by a different CN consonantal affix value than for Valence, Phase, Effect, or Level.  It is this different set of CN affix values which distinguish the 36 VN Aspect affixes from the 36 VN affixes associated with Valence, Phase, Effect, and Level. The 36 Aspects are detailed below.
+            </div>
+        </div>
+    </div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect0" value="aspect0"></td>
                 <th><label class="form-check-label" for="aspect0">Retrospective</label></th>
-                <td>The action has been done</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect0" aria-expanded="false" aria-controls="aaspect0">
+            The action has been done
+            </button>
+            <div id="aaspect0" class="accordion-collapse collapse">
+                This aspect operates in conjunction with Extension (see Sec. 3.4) to create various equivalents to Western tense categories. With the delimitive, the retrospective implies that a state/act/event/situation is now over or completed, thus translating the simple past tense of English or certain restricted uses of the English prsent perfect forms ‘has been’ or ‘has done’ as in I’ve done it. When used with the proximal, the retrospective implies the state/act/event/situation was occurring in the past but may still be occurring in the present, translatable as ‘has been (doing) and may still be (doing)’. With nomic and abstract perspectives, it adds a sense of ‘and it’s always been that way’ to the verb.  See Sec. 5.7 below for further specific combinations of the retrospective with other Extensions or Aspects.
+<br><br>
+‘My cousin studied the Ithkuil language.’ ‘There’s been singing going on for an hour.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect1" value="aspect1"></td>
                 <th><label class="form-check-label" for="aspect1">Prospective</label></th>
-                <td>The action will be done</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect1" aria-expanded="false" aria-controls="aaspect1">
+            The action will be done
+            </button>
+            <div id="aaspect1" class="accordion-collapse collapse">
+                Like the retrospective above, this aspect operates in conjunction with Extension to create various equivalents to Western tense categories. With the delimitive, the prospective translates the simple future tense of English. When used with the proximal, the retrospective implies the state/act/event/situation will be occurring in the future and may already be occurring in the present, translatable as ‘will be/do and may already be (doing)’. With nomic and abstract perspectives, it adds a sense of ‘and will always be (doing)’ to the verb.  See Sec. 5.7 below for further specific combinations of the retrospective with other Extensions or Aspects.
+<br><br>
+‘My cousin will study the Ithkuil language.’ ‘The singing (you can hear now) will be going on for an hour.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect2" value="aspect2"></td>
                 <th><label class="form-check-label" for="aspect2">Habitual</label></th>
-                <td>The action is in a state of continuing</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect2" aria-expanded="false" aria-controls="aaspect2">
+            The action is in a state of continuing
+            </button>
+            <div id="aaspect2" class="accordion-collapse collapse">
+                This aspect conveys the idea of ‘always’ or ‘continues to’.  When combined with the retrospective aspect (from Sec. 5.6.1 above), the English ‘used to’ construction offers an equivalent translation, as in She used to come see me on Wednesdays. When combined with the prospective aspect (from Sec. 5.6.2 above), the translation becomes ‘will now be (doing)’.  See Sec. 5.7 below for further specific combinations of the habitual with other Extensions or Aspects.
+<br><br>
+‘My cousin is always studying the Ithkuil language.’ ‘The singing used to go on for an hour.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect3" value="aspect3"></td>
                 <th><label class="form-check-label" for="aspect3">Progressive</label></th>
-                <td>The action is is currently occurring</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect3" aria-expanded="false" aria-controls="aaspect3">
+            The action is is currently occurring
+            </button>
+            <div id="aaspect3" class="accordion-collapse collapse">
+                This aspect conveys the idea of an act in progress, similar to the English construction ‘in the midst of [verb] + ing’ or the use of the present participle in Spanish.
+<br><br>
+‘My cousin is studying the Ithkuil language (right now).’ ‘There’s singing going on (right now).’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect4" value="aspect4"></td>
                 <th><label class="form-check-label" for="aspect4">Imminent</label></th>
-                <td>The action will imminently occur</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect4" aria-expanded="false" aria-controls="aaspect4">
+            The action will imminently occur
+            </button>
+            <div id="aaspect4" class="accordion-collapse collapse">
+                Conveys that an action, state or event is imminent. Translates phrases such as ‘(just) about to’ or ‘on the verge of’ as in I think Carl is about to cry.
+<br><br>
+‘My cousin is about to say something in the Ithkuil language.’ ‘There’s singing about to begin.’ / ‘Someone is about to sing.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect5" value="aspect5"></td>
                 <th><label class="form-check-label" for="aspect5">Precessive</label></th>
-                <td>The action has just occurred</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect5" aria-expanded="false" aria-controls="aaspect5">
+            The action has just occurred
+            </button>
+            <div id="aaspect5" class="accordion-collapse collapse">
+                Conveys that an action, state or event has immediately preceded. Translates such phrases as ‘just’ or ‘just now,’ as in We just saw a clown in the toy store.
+<br><br>
+‘I just saw a clown at the school.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect6" value="aspect6"></td>
                 <th><label class="form-check-label" for="aspect6">Regulative</label></th>
-                <td>Party/ies are engaged in the performance of the action</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect6" aria-expanded="false" aria-controls="aaspect6">
+            Party/ies are engaged in the performance of the action
+            </button>
+            <div id="aaspect6" class="accordion-collapse collapse">
+                Conveys the idea of participation or involvement in an action, state, or event over an amount of time extending from the past into the future relative to the contextual present. Translates English phrases such as ‘engaged in’ or ‘involved in’ as in Her husband is engaged in construction of the new bridge.
+<br><br>
+‘Clowns have been busy corrupting children everywhere.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect7" value="aspect7"></td>
                 <th><label class="form-check-label" for="aspect7">Summative</label></th>
-                <td>The action has already been performed</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect7" aria-expanded="false" aria-controls="aaspect7">
+            The action has already been performed
+            </button>
+            <div id="aaspect7" class="accordion-collapse collapse">
+                Translates English ‘...(have) already...’, as in The children have already chosen their clown costumes, or Mrs. Beastly already owns three donut shops.  When negated, the English translation becomes ‘...not (as) yet...’, as in I haven’t yet decided which poison to use.
+<br><br>
+‘The clowns have already finished eating breakfast.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect8" value="aspect8"></td>
                 <th><label class="form-check-label" for="aspect8">Anticipatory</label></th>
-                <td>The action has not yet been performed</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect8" aria-expanded="false" aria-controls="aaspect8">
+            The action has not yet been performed
+            </button>
+            <div id="aaspect8" class="accordion-collapse collapse">
+                This aspect translates English ‘...have yet to (begin) [verb](-ing)’, as in I’ve yet to meet him or She has yet to begin dancing.  Note that due to the peculiarities of English, use of the ATP aspect can sometimes be translated into a negative English sentence, as shown by the varying traslations of the following example:
+<br><br>
+‘The clowns have yet to eat breakfast.’ / ‘The clowns haven’t yet eaten breakfast.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect9" value="aspect9"></td>
                 <th><label class="form-check-label" for="aspect9">Resumptive</label></th>
-                <td>The action is resumed</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect9" aria-expanded="false" aria-controls="aaspect9">
+            The action is resumed
+            </button>
+            <div id="aaspect9" class="accordion-collapse collapse">
+                Conveys the idea of an act, state, or event resuming after having previously ceased, as in The girl resumed singing, or He is starting to laugh again.
+<br><br>
+‘The clowns resumed eating breakfast.’ / ‘The clowns went back to eating breakfast.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect10" value="aspect10"></td>
                 <th><label class="form-check-label" for="aspect10">Cessative</label></th>
-                <td>The action has ceased</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect10" aria-expanded="false" aria-controls="aaspect10">
+            The action has ceased
+            </button>
+            <div id="aaspect10" class="accordion-collapse collapse">
+                Conveys the idea of cessation of an event, state or action. Translates English phrases such as ‘stop,’ ‘discontinue,’ or ‘cease,’ as in They stopped dancing at midnight.
+<br><br>
+‘The clowns stopped/ceased eating breakfast.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect11" value="aspect11"></td>
                 <th><label class="form-check-label" for="aspect11">Pausal</label></th>
-                <td>The action has paused</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect11" aria-expanded="false" aria-controls="aaspect11">
+            The action has paused
+            </button>
+            <div id="aaspect11" class="accordion-collapse collapse">
+                Indicates a pause in an action, state or event, with an implied intention to resume. Translates phrases such as ‘take a break from’ or ‘pause in’ as in Mother took a break from cleaning to gossip with her friends.
+<br><br>
+‘The clowns paused in eating breakfast.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect12" value="aspect12"></td>
                 <th><label class="form-check-label" for="aspect12">Regressive</label></th>
-                <td>After a hiatus caused by an intervening event, the action has resumed</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect12" aria-expanded="false" aria-controls="aaspect12">
+            After a hiatus caused by an intervening event, the action has resumed
+            </button>
+            <div id="aaspect12" class="accordion-collapse collapse">
+                Conveys the idea of a return to an original or previous action, state or event after a long hiatus involving an intervening change of state or situation, as translated by the phrase ‘return to.’ The regressive should be distinguished from the resumptive above, which merely implies the restarting after a stop or pause without an intervening change of state or situation. An example would be Mr. Yates returned to golf after recovering from his stroke.
+<br><br>
+‘After recovering from an illness, the clown got back to studying poisons.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect13" value="aspect13"></td>
                 <th><label class="form-check-label" for="aspect13">Preclusive</label></th>
-                <td>All steps of the action have been performed together</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect13" aria-expanded="false" aria-controls="aaspect13">
+            All steps of the action have been performed together
+            </button>
+            <div id="aaspect13" class="accordion-collapse collapse">
+                Conveys the fact that an action, state, or event takes place from inception to conclusion all in one contextual segment, translating such phrases as ‘all at once,’ ‘all in one go,’ ‘without stopping,’ etc. as in Walter drank the entire bottle in one gulp.
+<br><br>
+‘The bird swallowed the worm whole.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect14" value="aspect14"></td>
                 <th><label class="form-check-label" for="aspect14">Continuative</label></th>
-                <td>The action is still continuing</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect14" aria-expanded="false" aria-controls="aaspect14">
+            The action is still continuing
+            </button>
+            <div id="aaspect14" class="accordion-collapse collapse">
+                Conveys the idea that an action, event, or state continues on. Translates phrases such as ‘keep on,’ ‘still,’ ‘stay,’ ‘yet,’ etc. When used in a negative sentence, conveys the idea of English ‘no longer’ or ‘not anymore’ as in She kept on singing, You’re still staring at me, Sam no longer loves you / Sam doesn’t love you anymore.
+<br><br>
+‘There’s still the sound of singing going on.’ / ‘The sound of singing is still there.’ ‘My cousin no longer studies the Ithkuil language.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect15" value="aspect15"></td>
                 <th><label class="form-check-label" for="aspect15">Incessative</label></th>
-                <td>The action continues without stopping</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect15" aria-expanded="false" aria-controls="aaspect15">
+            The action continues without stopping
+            </button>
+            <div id="aaspect15" class="accordion-collapse collapse">
+                Conveys that an action, state or event continues on without stopping. Translates such English adverbials as ‘…on and on’ or ‘…away’ as in They danced the night away or They’ve been battling on and on since last year.
+<br><br>
+‘The clown keeps prattling on and on.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect16" value="aspect16"></td>
                 <th><label class="form-check-label" for="aspect16">Experiential</label></th>
-                <td>The action occurs at some point in one's experience</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect16" aria-expanded="false" aria-controls="aaspect16">
+            The action occurs at some point in one's experience
+            </button>
+            <div id="aaspect16" class="accordion-collapse collapse">
+                Translates English ‘ever’ in the sense of ‘within the realm of one’s experience’ or ‘at some point in one’s experience,’ as in Does he ever shut up? Note the EXPERIENTIAL does not equate to ‘ever’ when it means ‘always,’ as in Ever does he seek his destiny nor as an adverb of mere emphasis as in Was she ever tired.
+<br><br>
+‘Have you ever seen a clown at the school?’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect17" value="aspect17"></td>
                 <th><label class="form-check-label" for="aspect17">Interruptive</label></th>
-                <td>The action continued until being interrupted</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect17" aria-expanded="false" aria-controls="aaspect17">
+            The action continued until being interrupted
+            </button>
+            <div id="aaspect17" class="accordion-collapse collapse">
+                Translates English ‘to get interrupted while X-ing’ or ‘to X only so far or so much before having to stop’, as in I had to/was forced to stop painting the portrait, or Myrtle tried to stop the clowns’ indoctrination of children.
+<br><br>
+‘The fortune-telling was interrupted by my arrival.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect18" value="aspect18"></td>
                 <th><label class="form-check-label" for="aspect18">Preemptive</label></th>
-                <td>The action finally occurred</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect18" aria-expanded="false" aria-controls="aaspect18">
+            The action finally occurred
+            </button>
+            <div id="aaspect18" class="accordion-collapse collapse">
+                Emphasizes the singularity and initial occurrence an action, state or event, as translated by such English phrases as ‘for once’ or ‘just once,’ as well as the anticipation preceding a long-expected situation, as translated by phrases such as ‘at last,’ ‘after all this time,’ ‘finally,’ and ‘for the first time.’
+<br><br>
+‘The priest finally lost his virginity.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect19" value="aspect19"></td>
                 <th><label class="form-check-label" for="aspect19">Climactic</label></th>
-                <td>The action has occurred for the final time</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect19" aria-expanded="false" aria-controls="aaspect19">
+            The action has occurred for the final time
+            </button>
+            <div id="aaspect19" class="accordion-collapse collapse">
+                Emphasizes the finality of an action, state or event, as translated by such English phrases as ‘once and for all’ or ‘for the last time.’
+<br><br>
+‘You have insulted me for the last time!’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect20" value="aspect20"></td>
                 <th><label class="form-check-label" for="aspect20">Dilatory</label></th>
-                <td>The finishing of the action was delayed</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect20" aria-expanded="false" aria-controls="aaspect20">
+            The finishing of the action was delayed
+            </button>
+            <div id="aaspect20" class="accordion-collapse collapse">
+                Translates English ‘(be) long-delay(ed) in being/doing X’, as in They took their time in herding the cats, or Try to delay fixing the Clown Car as long as you can.
+<br><br>
+‘It certainly has taken me a long time to find you.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect21" value="aspect21"></td>
                 <th><label class="form-check-label" for="aspect21">Temporary</label></th>
-                <td>The action only applies temporarily</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect21" aria-expanded="false" aria-controls="aaspect21">
+            The action only applies temporarily
+            </button>
+            <div id="aaspect21" class="accordion-collapse collapse">
+                Conveys that an action, state or event is being considered or is applicable only to the present subjective context or range of the contextual present, as translated by phrases such as ‘for the time being’ or ‘but only for the moment’ or ‘for now’ as in This will be sufficient for now or For the time being you’ll have to drink water.
+<br><br>
+‘The school is free of clowns for the time being.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect22" value="aspect22"></td>
                 <th><label class="form-check-label" for="aspect22">Expenditive</label></th>
-                <td>The action consumes all of the performer’s time</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect22" aria-expanded="false" aria-controls="aaspect22">
+            The action consumes all of the performer’s time
+            </button>
+            <div id="aaspect22" class="accordion-collapse collapse">
+                Conveys an all-consuming action, state, or event which interferes with or prevents other events from occurring. It translates English phrases such as ‘spend one’s time’ or ‘away’ as in Mother spends her life worrying or He’s pining away.
+<br><br>
+‘He wastes his time pondering the futility and meaninglessness of existence.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect23" value="aspect23"></td>
                 <th><label class="form-check-label" for="aspect23">Limitive</label></th>
-                <td>The action was performed just in time</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect23" aria-expanded="false" aria-controls="aaspect23">
+            The action was performed just in time
+            </button>
+            <div id="aaspect23" class="accordion-collapse collapse">
+                Translates English ‘to be/do X (just) in time’ indicating an act/event that culminates an anticipatory context.  Examples:  We arrived just in time to see the launch, or The children barely submitted in time their entrance application to clown school.
+<br><br>
+‘We left just in time to avoid being turned into clowns.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect24" value="aspect24"></td>
                 <th><label class="form-check-label" for="aspect24">Expeditive</label></th>
-                <td>The action was performed in a hurry</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect24" aria-expanded="false" aria-controls="aaspect24">
+            The action was performed in a hurry
+            </button>
+            <div id="aaspect24" class="accordion-collapse collapse">
+                Conveys a sense of haste associated with an action or event. Translates English ‘hurry (up)’ as in Hurry up and finish or They ate in a hurry.
+<br><br>
+‘They had sex in a hurry.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect25" value="aspect25"></td>
                 <th><label class="form-check-label" for="aspect25">Protractive</label></th>
-                <td>The action has been occurring for a long period of time</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect25" aria-expanded="false" aria-controls="aaspect25">
+            The action has been occurring for a long period of time
+            </button>
+            <div id="aaspect25" class="accordion-collapse collapse">
+                Conveys that an action, state or event takes place over a long period of time. If used with the PUNCTUAL phase, or with formatives describing naturally brief durations, the PROTRACTIVE conveys the idea of the act or event being long-delayed. Example usages: It rained for quite a while, We shared a long kiss, That slap to his face was a long time coming.
+<br><br>
+‘It’s been raining for quite a while.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect26" value="aspect26"></td>
                 <th><label class="form-check-label" for="aspect26">Preparatory</label></th>
-                <td>The action was done in preparation for another action</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect26" aria-expanded="false" aria-controls="aaspect26">
+            The action was done in preparation for another action
+            </button>
+            <div id="aaspect26" class="accordion-collapse collapse">
+                Conveys that an action, state or event exists or takes place in advance of another.  Translates English  ‘to be/do X in advance’, ‘to be/do X in preparation for a future situation’.  Examples:  Mr. Blathermot set the traps for the clowns’ arrival, or Knowing his new bride was a stickler for hygiene, Adelbert performed his wedding night ablutions meticulously.
+<br><br>
+‘The clowns planned the attack in advance.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect27" value="aspect27"></td>
                 <th><label class="form-check-label" for="aspect27">Disclusive</label></th>
-                <td>The action reveals a piece of information</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect27" aria-expanded="false" aria-controls="aaspect27">
+            The action reveals a piece of information
+            </button>
+            <div id="aaspect27" class="accordion-collapse collapse">
+                Focuses on the revelatory nature of an action, state or event, translating phrases such as ‘turn out to be,’ ‘turn out that…’ and ‘be revealed that….’
+<br><br>
+‘It turns out my cousin hasn’t studied the Ithkuil language at all.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect28" value="aspect28"></td>
                 <th><label class="form-check-label" for="aspect28">Conclusive</label></th>
-                <td>The attached statement is the direct outcome of the action</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect28" aria-expanded="false" aria-controls="aaspect28">
+            The attached statement is the direct outcome of the action
+            </button>
+            <div id="aaspect28" class="accordion-collapse collapse">
+                Conveys the direct outcome of an action, state or event within the short-term context of the situation at hand. Translates phrases such as ‘end up…, come to, reach the point where,’ as in I ended up crashing the car or He drank to the point where he passed out.
+<br><br>
+‘We’ve ended up on the Clown Planet.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect29" value="aspect29"></td>
                 <th><label class="form-check-label" for="aspect29">Culminative</label></th>
-                <td>The action is the result of a long set of steps</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect29" aria-expanded="false" aria-controls="aaspect29">
+            The action is the result of a long set of steps
+            </button>
+            <div id="aaspect29" class="accordion-collapse collapse">
+                Similar to the conclusive above, but with a focus on the eventual, long-term outcome over an extended period of time or through a series of developmental steps. Compare the following examples with the conclusive aspect above: In the end, I’ll have to leave town; Things got to the point where the mayor got involved; Eventually, they fell in love.
+<br><br>
+‘We eventually wound up on the Clown Planet.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect30" value="aspect30"></td>
                 <th><label class="form-check-label" for="aspect30">Intermediative</label></th>
-                <td>The action occurred at some point during another event</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect30" aria-expanded="false" aria-controls="aaspect30">
+            The action occurred at some point during another event
+            </button>
+            <div id="aaspect30" class="accordion-collapse collapse">
+                Conveys the idea that the action, state, or event takes place at some point along the timeline of, or within the duration of, another action, state, event, or background context, as translated by the phrases ‘at some point’ or ‘somewhere along the way….’
+<br><br>
+‘Somewhere along the way I lost my way.’ [literally-speaking:  i.e., I lost the ability to stay on a physical course of travel.] ‘Somewhere along the way I lost my way.’ [figuratively-speaking: i.e., I lost my capacity for self-determination.]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect31" value="aspect31"></td>
                 <th><label class="form-check-label" for="aspect31">Tardative</label></th>
-                <td>The action loses intensity over time</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect31" aria-expanded="false" aria-controls="aaspect31">
+            The action loses intensity over time
+            </button>
+            <div id="aaspect31" class="accordion-collapse collapse">
+                Conveys the idea that an action, state, or event lessens, dwindles, or slackens in energy, intensity, or effect, impliedly by exhaustion of the active source of energy or agency, or by dissipation of the foundational context involved. Translates such phrases as ‘to get tired of,’ ‘peter out,’ ‘trail off,’ etc.
+<br><br>
+‘My zest for life wanes as the years go by.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect32" value="aspect32"></td>
                 <th><label class="form-check-label" for="aspect32">Transitional</label></th>
-                <td>The action is the first step in a preparatory process</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect32" aria-expanded="false" aria-controls="aaspect32">
+            The action is the first step in a preparatory process
+            </button>
+            <div id="aaspect32" class="accordion-collapse collapse">
+                Focuses on the initial stage of preparation, adjustment, or accustomization to an action, state or event, translated by phrases such as ‘take up,’ ‘start to,’ etc. implying a long-term process of initialization, as in I’m planning to take up golf.
+<br><br>
+‘My cousin has taken up clown-hood as a pastime.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect33" value="aspect33"></td>
                 <th><label class="form-check-label" for="aspect33">Intercommutative</label></th>
-                <td>The action is done in reciprocation</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect33" aria-expanded="false" aria-controls="aaspect33">
+            The action is done in reciprocation
+            </button>
+            <div id="aaspect33" class="accordion-collapse collapse">
+                Conveys the idea of “sequential reciprocity,” meaning that the action or event is a consequent reciprocation triggered by, or in reaction to, an initiating action or event. It translates the English verbal particle ‘back’ as in The boy threw it back or She stared back at the men ogling her.
+<br><br>
+‘The child couldn’t help but stare back at the clown with curiosity.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect34" value="aspect34"></td>
                 <th><label class="form-check-label" for="aspect34">Motive</label></th>
-                <td>Participation in the action requires that party/ies be absent from the present context</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect34" aria-expanded="false" aria-controls="aaspect34">
+            Participation in the action requires that party/ies be absent from the present context
+            </button>
+            <div id="aaspect34" class="accordion-collapse collapse">
+                Conveys that an action, state or event involves physical removal or absence of the participant from the present context of discourse. Translates such phrases as ‘be off …-ing’ or ‘go off to …’ as in Dad’s off hunting or They went off to cavort with the clowns.
+<br><br>
+‘Let’s head off to the Clown Planet!’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="aspect" id="aspect35" value="aspect35"></td>
                 <th><label class="form-check-label" for="aspect35">Sequential</label></th>
-                <td>The action is a set of identical instances of one action, that together progress along some goal</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aaspect35" aria-expanded="false" aria-controls="aaspect35">
+            The action is a set of identical instances of one action, that together progress along some goal
+            </button>
+            <div id="aaspect35" class="accordion-collapse collapse">
+                This aspect conveys the idea a “sequential progressive” in which a series of contextually identical instances is seen as comprising a single event, usually with an implied culmination point. It translates the English use of ‘off’ as in He's checking off each item as it is inventoried, or The sheep died off from the disease.
+<br><br>
+‘I checked off each item on the list one by one.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
         </table>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
@@ -3773,39 +5131,130 @@ function aspectModifyer(i) {
 //Phase 9: 2a: Mood
 function phase9_2a(aspect) {
     let guide = document.getElementById("guideText");
-    guide.innerHTML = `The Mood of a word demonstrates whether the speaker is sure of the factuality of the statement, and how true presumptions to the statement are.`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#moodintro" aria-expanded="false" aria-controls="moodintro">
+            The Mood of a word demonstrates whether the speaker is sure of the factuality of the statement, and how true presumptions to the statement are.
+            </button>
+            <div id="moodintro" class="accordion-collapse collapse">
+                Most languages have a morphological category for verbs known as “mood,” serving to indicate specific attitudes or perspectives on the act, condition, or event, or the degree of factuality involved. Example moods common to Western languages include the indicative (factual utterances), subjunctive (showing doubt or probability, expressed by ‘may/might’ in English), imperative (indicating commands, e.g., Go now!, Sing it for us! ), conditional (expressing hypotheticals, e.g., She would travel if she could), optative (indicating wishes, hopes, expectations, e.g., I wish he’d go, I expect him to be here), and hortative (indicating exhortations, e.g., May he live 100 years! Let them see for themselves!).
+<br>
+In New Ithkuil, moods simply convey a two-fold distinction as to whether the factuality of an utterance is certain or uncertain, combined with a three-way distinction as to whether the factuality of an explicit or implicit assumption underlying the utterance (i.e., a presupposition) is true, false, or unknown. This twofold by threefold matrix renders a total of six moods:  the factual, subjunctive, assumptive, speculative, counterfactive, and hypothetical, explained below.
+<br>
+Mood is shown via the CN affix in Slot VIII, immediately following the VN affix. Note that this is the same affix that shows Case-Scope in nominal formatives (i.e., nouns), as already described in Sec. 4.10.  The determination as to whether a formative is a noun or verb can be made by its syllabic stress pattern.  For our purposes here, verbal formatives where the CN affix in Slot VIII shows Mood will always be stressed on the final syllable of the word.  This is explained in detail in Sec. 6.2.1 on Relation.
+            </div>
+        </div>
+    </div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="mood" id="mood0" value="mood0"></td>
                 <th><label class="form-check-label" for="mood0">Factual</label></th>
-                <td>The statement is certain and any underlying presumption are true</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#amood0" aria-expanded="false" aria-controls="amood0">
+            The statement is certain and any underlying presumption are true
+            </button>
+            <div id="amood0" class="accordion-collapse collapse">
+                The factual mood is the default mood and is unmarked if Slot VIII is otherwise unfilled/unmarked.  Otherwise, it is marked by the CN affix -h- in Slot VIII.   The factual mood signifies that the factuality of the speaker’s statement is certain and that there either is no underlying presupposition to the statement, or if there is, its factuality is also certain or has no bearing on the factuality of the statement. Examples:
+<br><br>
+‘Their kids are ill’. [i.e., it is known he has kids and it is known they are ill] ‘She and I are (planning on) taking a walk later on’. [i.e., it is our intention and we have the opportunity to do so] ‘His wife’s clothes are inside-out.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="mood" id="mood1" value="mood1"></td>
                 <th><label class="form-check-label" for="mood1">Subjunctive</label></th>
-                <td>The statement is uncertain, but the underlying presumptions are certain</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#amood1" aria-expanded="false" aria-controls="amood1">
+            The statement is uncertain, but the underlying presumptions are certain
+            </button>
+            <div id="amood1" class="accordion-collapse collapse">
+                The subjunctive mood is marked by the CN affix -hl- in Slot VIII.  It indicates that the factuality of an explicit or implicit presupposition underlying the statement is certain, but the factuality of the speaker’s statement itself is questionable or uncertain, the specific nuance of factuality intended being subject to the particular Bias and Validation associated with the verb. Corresponds roughly with English ‘may,’ ‘maybe’ or ‘might,’ with the added distinction that an explicit or implicit (i.e., underlying) presupposition is true. Examples:
+<br><br>
+‘Maybe his kids are ill.’ [i.e., it is known that he has kids but it is not known whether they are ill] ‘She and I may take a walk later on.’ [i.e., it is known that the opportunity to do so will arise, but it is uncertain whether we will choose to] ‘His wife’s clothes may be inside-out.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="mood" id="mood2" value="mood2"></td>
                 <th><label class="form-check-label" for="mood2">Assumptive</label></th>
-                <td>Whether the statement will be true or not depends on the currently unknown underlying conditions</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#amood2" aria-expanded="false" aria-controls="amood2">
+            Whether the statement will be true or not depends on the currently unknown underlying conditions
+            </button>
+            <div id="amood2" class="accordion-collapse collapse">
+                The ASSUMPTIVE mood is marked by the CN affix -hr- in Slot VIII.  It functions identically to the FACTUAL except that the factuality of an underlying presupposition is unknown. It therefore conveys an act, state, or event whose factuality is dependent on whether something else is factual, thus corresponding to certain usages of English ‘maybe’ and ‘will’ (where ‘will’ primarily conveys possibility, not future tense). As with all moods, the specific translation is subject to the particular Bias and Validation associated with the verb. Examples:
+<br><br>
+‘His kids’ll be ill OR If he has kids, they are ill.’ [i.e., it is unknown whether he has kids, but if he does, they are certainly ill.] ‘She and I will take a walk later on’ [i.e., if we can] OR ‘We intend to take a walk’. [i.e., but we don’t know if we’ll be able to] ‘If he has a wife her clothes are inside-out.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="mood" id="mood3" value="mood3"></td>
                 <th><label class="form-check-label" for="mood3">Speculative</label></th>
-                <td>The underlying conditions are of unknown status, and if true, the statement would still be uncertain</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#amood3" aria-expanded="false" aria-controls="amood3">
+            The underlying conditions are of unknown status, and if true, the statement would still be uncertain
+            </button>
+            <div id="amood3" class="accordion-collapse collapse">
+                The speculative mood is marked by the CN affix -hm- in Slot VIII.  It indicates that the factuality of both the presupposition and the statement itself are unknown. Its translation into English is dependent on the specific context, sometimes corresponding to ‘may,’ ‘maybe’ or ‘might,’ and at other times corresponding to the auxiliary ‘would.’ Compare the examples below to those above:
+<br><br>
+‘Maybe his kids are ill.’  [i.e., it is unknown if he has kids but if he does, they may be ill] ‘She and I may take a walk later on.’  [i.e., it is unknown whether we will have the opportunity to do so, and even if we do, it is uncertain whether we will choose to] ‘If he has a wife her clothes may be inside-out.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="mood" id="mood4" value="mood4"></td>
                 <th><label class="form-check-label" for="mood4">Counterfactive</label></th>
-                <td>The underlying conditions are false but if they were true, the statement would be true</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#amood4" aria-expanded="false" aria-controls="amood4">
+            The underlying conditions are false but if they were true, the statement would be true
+            </button>
+            <div id="amood4" class="accordion-collapse collapse">
+                The counterfactive mood is marked by the CN affix -hn- in Slot VIII.  It indicates that the factuality of the underlying presupposition is false or unreal but that the factuality of the statement would otherwise be true. It thus corresponds to the English construction of auxiliary ‘would’ or ‘would have’ in its use to show counterfactuality (i.e., what would have been if a false presupposition had been true). Again, the specific translation is subject to the particular Bias and Validation associated with the verb. Compare the examples below to those above.
+<br><br>
+‘His kids would be (would have been) ill.’  [i.e., if he had kids they would be ill, but he doesn’t] ‘She and I would take (would have taken) a walk later on.’  [i.e., it is our intention but we won’t have the opportunity] ‘If he were to have a wife her clothes would be inside-out.’
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="mood" id="mood5" value="mood5"></td>
                 <th><label class="form-check-label" for="mood5">Hypothetical</label></th>
-                <td>The underlying conditions are false, and even if they were true, it is unknown whether or not the statement would be true</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#amood5" aria-expanded="false" aria-controls="amood5">
+            The underlying conditions are false, and even if they were true, it is unknown whether or not the statement would be true
+            </button>
+            <div id="amood5" class="accordion-collapse collapse">
+                The hypothetical mood is marked by the CN affix -hň- in Slot VIII.  It indicates that the factuality of the underlying presupposition is false or unreal and that the factuality of the statement itself would nevertheless be uncertain even if the underlying presupposition were true.  It thus corresponds to the English construction of auxiliary ‘might have’ in its use to show possible counterfactuality (i.e., what might have been if a false presupposition had been true). Again, the specific translation is subject to the particular Bias and Validation associated with the verb. Compare the examples below to those above.
+<br><br>
+‘His kids might’ve been ill.’ [i.e., if he had kids, but he doesn’t, so we’ll never know] ‘She and I might’ve taken a walk later on.’ [i.e., but we won’t have the opportunity, so the decision whether to do so is moot]. ‘If he were to have a wife her clothes might be inside-out.’ [i.e., but he doesn’t have a wife, so whether her clothes would or wouldn’t be wet is moot]
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
         </table>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
@@ -3840,39 +5289,118 @@ function moodModifyer(i, aspect) {
 //Phase 9: 2b: Case-Scope
 function phase9_2b(aspect) {
     let guide = document.getElementById("guideText");
-    guide.innerHTML = `The Case-Scope of your word shows what effect the case used by the word has on adjacent words.`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#casescopeintro" aria-expanded="false" aria-controls="casescopeintro">
+            The Case-Scope of your word shows what effect the case used by the word has on adjacent words.
+            </button>
+            <div id="casescopeintro" class="accordion-collapse collapse">
+                Formatives showing Case use the Case-Scope affix CN in Slot VIII to indicate the scope of the case-marked formative over adjacent formatives.  This is useful when there is a string of cases modifying another “base” formative; CN specifies which has scope over which other formative. 
+<br>
+Note that the CN affix in Slot VIII is the same affix that shows Mood in verbal formatives (i.e., verbs), described in Sec. 5.2.  The determination as to whether a formative is a noun or verb can be made by its syllabic stress pattern.  In contrast to verbal formatives which are stressed on the final syllable of the word, nominal formatives are stressed on the penultimate (i.e., second-to-last) syllable, and framed verbal formatives are stressed on the antepenultimate (third-to last) syllable. Only the latter two show Case-Scope in slot VIII.  This is explained in detail in Sec. 6.2.1.
+<br><br>
+SPECIAL NOTE:  A noun in one of the Appositive or Relational Cases adjacent to another noun operates as an exception to the above rules.  Because such Appositive or Relational nouns naturally associate with an adjacent noun, default zero-marking on such a noun will be assumed to convey CCP status if the Appositive/Associative/Relational noun is the first of a pair of nouns, or CCV if it is the second of the pair.  If there are three consecutive zero-marked Appositive/Relational formatives, the first noun will be assumed to convey CCP status, while the other two have CCV status.
+            </div>
+        </div>
+    </div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<form>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="cscope" id="cscope0" value="cscope0"></td>
                 <th><label class="form-check-label" for="cscope0">Natural</label></th>
-                <td>The case is given by another word, or otherwise, this is the main subject of the verb. If you chose a case of the Relational or Appositive cases, this scope should be selected</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acasescope0" aria-expanded="false" aria-controls="acasescope0">
+            The case is given by another word, or otherwise, this is the main subject of the verb. If you chose a case of the Relational or Appositive cases, this scope should be selected
+            </button>
+            <div id="acasescope0" class="accordion-collapse collapse">
+                X’s case is governed by the noun-case of the formative marked CN = -hl-/-hw-; in the absence of such, X’s case is associated with the main verb (or framed verb if within a case-frame)
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="cscope" id="cscope1" value="cscope1"></td>
                 <th><label class="form-check-label" for="cscope1">Antecedent</label></th>
-                <td>The case of the word applies to all other unmarked words</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acasescope1" aria-expanded="false" aria-controls="acasescope1">
+            The case of the word applies to all other unmarked words
+            </button>
+            <div id="acasescope1" class="accordion-collapse collapse">
+                X is the “head” whose case governs all CN-unmarked nouns in the clause (or nouns marked with CN = -h- or-w-/y-)
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="cscope" id="cscope2" value="cscope2"></td>
                 <th><label class="form-check-label" for="cscope2">Subaltern</label></th>
-                <td>The clauses of words with the Qualifier case-scope refer to this</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acasescope2" aria-expanded="false" aria-controls="acasescope2">
+            The clauses of words with the Qualifier case-scope refer to this
+            </button>
+            <div id="acasescope2" class="accordion-collapse collapse">
+                X is the formative to which formatives in the clause marked with CN = -hm-/-hmw- are associated
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="cscope" id="cscope3" value="cscope3"></td>
                 <th><label class="form-check-label" for="cscope3">Qualifier</label></th>
-                <td>This word refers to words with the Subaltern case-scope</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acasescope3" aria-expanded="false" aria-controls="acasescope3">
+            This word refers to words with the Subaltern case-scope
+            </button>
+            <div id="acasescope3" class="accordion-collapse collapse">
+                X is associated by noun-case to the formative marked by CN = -hr-/-hrw-
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="cscope" id="cscope4" value="cscope4"></td>
                 <th><label class="form-check-label" for="cscope4">Precedent</label></th>
-                <td>The case of this word associates only with the immediate next word</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acasescope4" aria-expanded="false" aria-controls="acasescope4">
+            The case of this word associates only with the immediate next word
+            </button>
+            <div id="acasescope4" class="accordion-collapse collapse">
+                X’s noun-case associates only with the immediately following formative
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
             <tr>
                 <td><input type="radio" class="form-check-input" name="cscope" id="cscope5" value="cscope5"></td>
                 <th><label class="form-check-label" for="cscope5">Successive</label></th>
-                <td>The case of this word associates only with the immediately previous word</td>
+<td>
+<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acasescope5" aria-expanded="false" aria-controls="acasescope5">
+            The case of this word associates only with the immediately previous word
+            </button>
+            <div id="acasescope5" class="accordion-collapse collapse">
+                X’s noun-case associates only with the immediately preceding formative
+            </div>
+        </div>
+    </div>
+</td>
             </tr>
         </table>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
@@ -3890,11 +5418,33 @@ function phase9_2b(aspect) {
 //Phase 10: Affix(es)
 function phase10() {
     let guide = document.getElementById("guideText");
-    guide.innerHTML = `Now, you can add additional affixes to give more information about the scene described by your word. The list of affixes can be found <a href="https://ithkuil.net/newithkuil_affixes.pdf">here</a>.`
+    guide.innerHTML = `<div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#affixesintro" aria-expanded="false" aria-controls="affixesintro">
+            <p>Now, you can add additional affixes to give more information about the scene described by your word. The list of affixes can be found <a href="https://ithkuil.net/newithkuil_affixes.pdf">here</a>.</p>
+            </button>
+            <div id="affixesintro" class="accordion-collapse collapse">
+                Up to this point, the morpho-phonological Slots of formative have each contained a mandatory affix (although some of these affixes can be elided in certain circumstances).  However, Slots V and VII are different, in that they contain optional affixes which can be agglutinated (i.e., multiple affixes sequentially strung together).
+                <br>
+                The last row of values in the table above is termed “Degree Zero”, indicating an unspecified degree and refers to the affix’s general semantic concept as a whole.  Note that even though a Degree Zero form technically exists for all affixes, not all affixes will utilize it if the semantics of the particular affix do not make for a coherent interpretation of a Degree Zero value.
+                <br><br>
+                All VXCS affixes have nine different degrees (plus a “degree-less” “zero” form).  The nine degrees are used to create a range or gradient-like spectrum of meanings of seven different types.  For the purposes of grammatical notation, the degree of an affix is shown as a number 0 through 9 with a preceding slash, immediately following the V-marker (with its affix-type shown as a subscript) and the specific CS consonantal form, VXCS/#, e.g., -V2g/7.  The gradient types are explained below.
+<br><br>
+<ul><li>
+Gradient Type 0 (Zero):  No gradient pattern.  The nine degrees of the affix do not manifest any particular hierarchical semantic gradient.  Affixes of Gradient Type 0 are either a single sibilant (whether a fricative or affricate), a sibilant + stop, a sibilant + fricative (other than -ç-, -x-, or -h-), or a bi-consonantal form ending in a sibilant, e.g., -s, -č, -sk, -gz, -jd.</li><li>
+Gradient Type A1:  A bivalent zero-to-one gradient.  Degree 1 signifies one extreme of a gradient spectrum/range of meaning (whether minimal or maximal) while Degree 9 signifies the other extreme (whether minimal or maximal).  Degrees 2 through 8 cumulatively add (or subtract) an amount of the concept associated with the affix.  Gradient Type A1 affixes consist of a a bi- or tri-consonantal  form beginning with -r or -ř, e.g., -rt, -řn, -rks.</li><li>
+Gradient Type A2:  A bivalent “zero-to-one” spectrum-like gradient like Type A1 where Degrees 1 and 9 convey sufficiency connotations of “too little X” and “too much X”.  Gradient Type D affixes consist of or end in -h (except -rh and -řh, which are Type A1).</li><li>
+Gradient Type B:  A “three-by-three” gradient pattern.  Degrees 1 through 3 signify a spectrum or range involving one sub-parameter, Degrees 4 through 6 signify the same spectrum/range under a different sub-parameter, and Degrees 7 through 9 signify the same spectrum/range under a third sub-parameter.  Gradient Type B affixes consist of at least two consonants and always begin or end with -ç-.</li><li>
+Gradient Type C:  A “one-by-two” or “oscillating” gradient.  Degree 1 represents one extreme of a spectrum/range which increases/decreases to the other extreme of the spectrum/range usually represented by Degree 4, while Degrees 6 through 9 cycle back through the same values but with a different sub-parameter operating orthogonally to Degrees 1 through 4.  Degree 5 usually represents a neutral or meta-level value associated with the semantic concept of the affix.  Gradient Type C affixes consist of or end in -ř.</li><li>
+Gradient Type D1:  A trivalent “-1 to zero to +1” gradient.  Degrees 1 and 9 represent opposite (or complementary) extremes of a spectrum/range while Degree 5 (sometimes Degree 4 or 6) represents a “mid-point” signifying a standard, normal, commonplace, neutral, zero, or baseline value.  This is the most common type of affix.  Any consonant-form that does not phonologically conform to the other types is a Gradient Type D1 affix.</li><li>
+Gradient Type D2:  A trivalent “-1 to zero to +1” gradient like Type D1 where Degrees 1 and 9 convey sufficiency connotations of “too little X” and “too much X”, where the operating sufficiency parameter is excessivesness (or the lack thereof).  Gradient Type D2 affixes either end in (or consist of) -x, or consist of two or more consonants ending in -m.  </li></ul>
+            </div>
+        </div>
+    </div>`
     let main = document.getElementById("modifyerSelection");
     main.innerHTML = `<p>If you've chosen an affix that you want to add, enter it below:</p>
     <form>
-        <input type="text" class="form-control" id="affix" placeholder="-xmpl">
+        <input type="text" class="form-control" id="affix" placeholder="-xmpl"><br><br>
         <p>You can choose one of the degrees given for the affix in the document to interpret the affix, or choose degree 0 if you want to indicate the entire overall concept of the affix, in situations where it would make sense.</p>
             <input type="radio" class="form-check-input" name="degree" id="degree0" value="degree0"><label class="form-check-label" for="degree0">0</label>
             <input type="radio" class="form-check-input" name="degree" id="degree1" value="degree1"><label class="form-check-label" for="degree1">1</label>
@@ -3905,8 +5455,31 @@ function phase10() {
             <input type="radio" class="form-check-input" name="degree" id="degree6" value="degree6"><label class="form-check-label" for="degree6">6</label>
             <input type="radio" class="form-check-input" name="degree" id="degree7" value="degree7"><label class="form-check-label" for="degree7">7</label>
             <input type="radio" class="form-check-input" name="degree" id="degree8" value="degree8"><label class="form-check-label" for="degree8">8</label>
-            <input type="radio" class="form-check-input" name="degree" id="degree9" value="degree9"><label class="form-check-label" for="degree9">9</label>
-        <p>Then, choose the type of the affix:</p>
+            <input type="radio" class="form-check-input" name="degree" id="degree9" value="degree9"><label class="form-check-label" for="degree9">9</label><br><br>
+        <div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#affixtypeintro" aria-expanded="false" aria-controls="affixtypeintro">
+            <p>Then, choose the type of the affix:</p>
+            </button>
+            <div id="affixtypeintro" class="accordion-collapse collapse">     
+Each VXCS affix comes in three types, numbered 1, 2, and 3, indicated by variances in the initial vocalic component of the suffix.  For the purposes of grammatical notation, the degree of an affix is shown as a subscript to the vocalic V-marker of an affix (i.e., it replaces the subscript-x in the notation VXCS, e.g., -V2g/7). 
+<br>
+Use of the Type-1 version of a suffix caries a mere circumstantial meaning applicable to the context at hand in a subjectively incidental, happenstance, temporary, or informal manner, whereas the Type-2 version of a suffix implies a derivational meaning which can entail lexical differences when translating into English.
+<br>
+For example, the Type-1 suffix -urx, i.e., -V1rx/9, and its Type-2 counterpart -uirx , i.e., -V2rx/9, which both mean ‘exactly similar to…/indistinguishable from/identical…,’ the difference in usage being that the Type-1 suffix conveys merely a circumstantial or incidental similarity, while the Type-2 suffix implies that the similarity is an integral aspect of the word. In English, such a distinction would most likely be conveyed by using a different word. For example, note the difference when we add these two suffixes to the Ithkuil word wal ‘person’: walurx means ‘identical-looking person,’ whereas waluirx means ‘twin.’ In this way, we can say that the suffix -Vrx with Type-1 vocalic infixes conveys a circumstantial application of its meaning to a stem, while with Type-2 vocalic infixes it conveys a derivational application of its meaning (i.e., wholly new concepts or words are derived from the stem).
+<br>
+As for Type-3 suffixes, these are used in circumstances where the meaning of the suffix is meant to be applied not to the formative itself, but rather to the immediately adjacent suffix. This is somewhat analogous to the way that adverbs can be used to modify descriptive adjectives in English. For example, in the phrase ‘suddenly blue sky’, it is the blueness that is sudden, not the sky. In Ithkuil, Type-3 affixes modify another affix (usually the one following, unless there are only two suffixes on the stem, in which case the affix order is irrelevant); this is done by using Type-3 vocalic infixes. For example, the affix -Vcč/7, which means ‘made-up, imaginary,’ can be used both circumstantially (using the Type-1 infix) and derivationally (using the Type-2 infix) to modify a stem, or can be used to modify only the adjacent suffix (using the Type-3 infix). Such suffixes must immediately precede the suffix they are modifying, unless they are in word-final position, in which case they modify the immediately preceding suffix. This is illustrated below:
+<br><br>
+Type-1 affix:  walocča: ‘a made-up/imaginary person’<br>
+Type-2 affix:  waloicča: ‘a fictional person’ (i.e., a character from a work of fiction)<br>
+Type-3 affix:  waluocčox: ‘a person who is imagined to be large’ (where suffix -V1x/7 = ‘large’)
+<br><br>
+The following example illustrates the use of a Type-2 affix modified by a Type-3 affix to create the concept of ‘breakfast’, analyzable literally as “formal/conventionalized instance of morning-time eating/drinking of foodstuff”:
+<br><br>
+‘The clown is eating breakfast.’
+            </div>
+        </div>
+    </div>
         <table>
             <tr>
                 <td><input type="radio" class="form-check-input" name="affixtype" id="affixtype0" value="affixtype0"></td>
@@ -3924,28 +5497,76 @@ function phase10() {
                 <td>The meaning of the affix describes the next affix, unless it's the last affix used, in which case it applies to the affix directly before it</td>
             </tr>
         </table>
-        <p>Additionally, please check the box below if the affix is meant to only apply to the stem of the word, not to the rest of the word's meaning as well.</p>
+        <div class="accordion accordion-flush">
+        <div class="accordion-item">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fivesevenchoiceintro" aria-expanded="false" aria-controls="fivesevenchoiceintro">
+            <p>Additionally, please check the box below if the affix is meant to only apply to the stem of the word, not to the rest of the word's meaning as well.</p>
+            </button>
+            <div id="fivesevenchoiceintro" class="accordion-collapse collapse">
+                There is a difference between Slots V versus Slot VII affixes in terms of the phonological structure of the affix, as well as a difference in the semantic scope of the affix over the rest of the formative.  This is explained as follows:
+<br><br>
+Slot V affixes:  If a CA complex is present in Slot VI of the formative, any Slot V affixes are shown in reversed form:  -CSVX-; however, if the Slot IV VR and Slot VI CA complex have been elided as indicated by Slot I (see Sec. 3.10 on “short-cut” formatives), then any Slot V affixes are shown in the standard form -VXCS-.  As detailed earlier in Sec. 3.6.1, the presence of a Slot V affix requires any Slot VI CA complex to be geminated.
+<br>
+ALSO:  The semantic scope of any Slot V affixes applies only to the formative Stem, not to its Slot VI CA affix-complex (i.e., the various meanings of the CA affix-complex are applied to the formative stem AFTER the stem has first been modified by its Slot V affixes).
+<br>
+Slot VII affixes are shown in standard form -VXCS- form, and apply to both the stem AND its CA affix-complex (i.e., the meanings of the CA affix-complex are applied to the formative stem first, then the resulting stem+CA complex is then modified by any Slot VII affixes).  Note that in the absence of any Slot V affix(es), the presence of any Slot VII affix(es) does not trigger the gemination of any Slot VI CA complex.
+<br><br>
+The following example illustrates the difference between placing the VXCS affix V1x/7 affix -ox (meaning ‘large in size’) in Slot V versus Slot VII:
+<br><br>
+Slot V:  ‘a group of large but (otherwise) dissimilar cats’<br>
+Slot VII:  ‘a large group of dissimilar cats’
+            </div>
+        </div>
+    </div>
         <input type="checkbox" class="form-check-input" name="slot" id="slot">
         <br>
         <button class="btn btn-primary" id="add">Add affix to word</button>
         <br>
         <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
+    chooserMatrix = ["", 0, 0, 0]
+    let boxChooser = document.getElementById("slot");
+    let type = document.getElementsByName("affixtype");
+    let degree = document.getElementsByName("degree");
+    let affixstem = document.getElementById("affix");
+    boxChooser.addEventListener('click', function() {
+        if (boxChooser.checked) {
+            chooserMatrix[1] = 1;
+        }
+        else {
+            chooserMatrix[1] = 0;
+        }
+    });
+    for (let i = 0; i < 3; i++) {
+        type[i].addEventListener('click', function() {
+            chooserMatrix[2] = i;
+        });
+    }
+    for (let i = 0; i < 10; i++) {
+        degree[i].addEventListener('click', function() {
+            chooserMatrix[3] = i;
+        });
+    }
+    affixstem.addEventListener('update', function() {
+        chooserMatrix[0] = affixstem.value;
+    });
     let add = document.getElementById("add");
-    add.addEventListener('click', affixModifyer);
+    add.addEventListener('click', function() {
+        affixModifyer(chooserMatrix[0], chooserMatrix[1], chooserMatrix[2], chooserMatrix[3]);
+    });
     let next_step = document.getElementById("nextStep");
-    next_step.addEventListener('click', phase4);
+    next_step.addEventListener('click', function() {
+        cleanup();
+        finale();
+    });
 }
 
-function affixModifyer(){
+function affixModifyer(affixstem, boxChooser, type, degree){
     let affixV = [
         ["ae", "a", "ä", "e", "i", "ëi", "ö", "o", "ü", "u"],
         ["ea", "ai", "au", "ei", "eu", "ëu", "ou", "oi", "iu", "ui"],
         ["üo", "ia", "ie", "io", "iö", "eë", "uö", "uo", "ue", "ua"]
     ];
-    let boxChooser = document.getElementById("slot");
-    let type = document.getElementsByName("affixtype");
-    let degree = document.getElementsByName("degree");
     let typeSelector = 0;
     let degreeSelector = 0;
     for (let i = 0; i < 3; i++) {
@@ -3960,7 +5581,6 @@ function affixModifyer(){
             break;
         }
     }
-    let affixstem = document.getElementById("affix").value;
     if (affixstem.substring(0, 1) = "-") {
         affixstem = affixstem.substring(1, affixstem.length - 1);
     }
@@ -3998,4 +5618,14 @@ function affixModifyer(){
         let current = affixBox.textContent;
         affixBox.textContent = current + affixstem + affixV[typeSelector][degreeSelector];
     }
+}
+
+function cleanup() {
+    let x = 0;
+}
+function finale() {
+    let guide = document.getElementById("guideText");
+    guide.innerHTML = `test`;
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `test2`;
 }

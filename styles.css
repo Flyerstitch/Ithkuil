@@ -57,6 +57,10 @@ button {
     justify-content: center;
 }
 
+input[type="text"] {
+    width: 4em;
+}
+
 form svg {
     margin-left: .5em;
     fill: white;
@@ -131,4 +135,8 @@ table {
 
 .accordion-collapse ul {
     list-style-position: inside;
+}
+
+pre {
+    display: inline !important;
 }
