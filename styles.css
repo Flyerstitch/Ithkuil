@@ -55,10 +55,27 @@ button {
     display: flex;
     align-items: center;
     justify-content: center;
+    color: white !important;
 }
 
 input[type="text"] {
     width: 4em;
+}
+
+input[type="radio"]:checked, input[type="checkbox"]:checked {
+    background-color: #480ba9;
+    border-color: #480ba9;
+    
+}
+
+input[type="radio"]:focus, input[type="checkbox"]:focus {
+    border-color: #480ba9;
+    box-shadow: 0 0 0 4px rgba(72, 11, 169, .25);
+}
+
+input[type="text"]:focus {
+    border-color: #480ba9;
+    box-shadow: 0 0 0 4px rgba(72, 11, 169, .25);
 }
 
 form svg {
@@ -71,7 +88,7 @@ a svg {
     fill: white;
 }
 
-#add {
+#addaffix {
     background-color: #480ba9;
     border-color: #480ba9;
     margin-top: 1em;

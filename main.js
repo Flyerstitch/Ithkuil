@@ -17,9 +17,7 @@ document.addEventListener('DOMContentLoaded', function(){
     nav7.addEventListener("click", phase7);
     nav8.addEventListener("click", phase8);
     nav9.addEventListener("click", phase9);*/
-    //phase1();
-    //#####TESTING ONLY##### replacing default phase1() with whichever phase is being worked on
-    phase10();
+    phase1();
 });
 
 //Still needs to be dealth with: 1.2, 2.2, 3.6.1, 3.10, 4.2.11-4.2.12, cases change where box8 has y or w, 4.7.7, 4.9.7, 4.11, 5.1.4, 5.2.7, 5.5.3, what happens with the first valence, alternative forms of effect and third column aspect, when does mood become y instead of w, 5.7.2, 5.8, format, why the first validation's vowel is placed in parentheses, 6.2-end, 7.6-7, 8, 9, 10, 11
@@ -151,8 +149,12 @@ function phase1() {
                 </td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
+    //box1 gets default h
+    let box1 = document.getElementById("builderBox1");
+    box1.textContent = "h";
+
     let rootBox = document.getElementById("builderBox3");
     let root = document.getElementById("root");
     root.addEventListener('input', function(){
@@ -305,7 +307,7 @@ function phase2() {
                 <td>Similarity of internal parts is subjective, unascertainable, irrelevant, or not easily definable</td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let plex = document.getElementsByName("plex");
     let separability = document.getElementsByName("separability");
@@ -482,7 +484,7 @@ function phase3() {
                 </td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let affil = document.getElementsByName("affil");
     for (let i = 0; i < 4; i++) {
@@ -651,7 +653,7 @@ function phase4() {
                 <td>The subject is a hypothetical consideration of a possible occurence</td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let perspective = document.getElementsByName("perspective");
     let essence = document.getElementsByName("essence");
@@ -825,7 +827,7 @@ function phase5() {
                 </td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let ext = document.getElementsByName("ext");
     for (let i = 0; i < 6; i++) {
@@ -1105,7 +1107,7 @@ to explore → to discove
                 </td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let vers = document.getElementsByName("vers");
     for (let i = 0; i < 2; i++) {
@@ -1328,7 +1330,7 @@ Thus the amalgamative version of our sentence The cat ran past the doorway would
 </td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let funct = document.getElementsByName("funct");
     let cont = document.getElementsByName("cont");
@@ -1507,7 +1509,7 @@ The example sentences above illustrate that the deletion of implied arguments re
                 </td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let choice = document.getElementsByName("choice");
     let chooser = 0;
@@ -2986,7 +2988,7 @@ Also, for sentences where the semantic role of the external head of a relative c
 </td>
                 </tr>
             </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let cases = document.getElementsByName("case");
     for (let i = 0; i < 68; i++) {
@@ -3178,7 +3180,7 @@ function phase8_2() {
 </td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let ill = document.getElementsByName("ill");
     let validation = 0;
@@ -3367,7 +3369,7 @@ function phase8_2b() {
 </td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let val = document.getElementsByName("val");
     for (let i = 0; i < 9; i++) {
@@ -3518,7 +3520,7 @@ Aspect is shown by the VN vocalic affix in Slot VIII, but is immediately followe
 </td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let vMod = document.getElementsByName("vMod");
     let choice = 0;
@@ -3749,7 +3751,7 @@ There are nine valences in New Ithkuil: the monoactive, parallel, corollary, rec
 </td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let valence = document.getElementsByName("valence");
     for (let i = 0; i < 9; i++) {
@@ -3952,7 +3954,7 @@ function phase9_1b(p2) {
 </td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let phase = document.getElementsByName("phase");
     for (let i = 0; i < 9; i++) {
@@ -4157,7 +4159,7 @@ Detrimental to speaker
 </td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let effect = document.getElementsByName("effect");
     for (let i = 0; i < 9; i++) {
@@ -4409,7 +4411,7 @@ Note that the meaning of each Level allows for an interpretation in which there 
 </td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let level = document.getElementsByName("level");
     for (let i = 0; i < 9; i++) {
@@ -5100,7 +5102,7 @@ Aspect is shown by the VN vocalic affix in Slot VIII, but is immediately followe
 </td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let aspect = document.getElementsByName("aspect");
     for (let i = 0; i < 36; i++) {
@@ -5257,7 +5259,7 @@ Mood is shown via the CN affix in Slot VIII, immediately following the VN affix.
 </td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let mood = document.getElementsByName("mood");
     for (let i = 0; i < 6; i++) {
@@ -5403,10 +5405,10 @@ SPECIAL NOTE:  A noun in one of the Appositive or Relational Cases adjacent to a
 </td>
             </tr>
         </table>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     let cscope = document.getElementsByName("cscope");
-    for (let i = 0; i < 9; i++) {
+    for (let i = 0; i < 6; i++) {
         cscope[i].addEventListener('click', function() {
             moodModifyer(i, aspect);// has the same inserts as case-scope
         });
@@ -5520,9 +5522,9 @@ Slot VII:  ‘a large group of dissimilar cats’
     </div>
         <input type="checkbox" class="form-check-input" name="slot" id="slot">
         <br>
-        <button class="btn btn-primary" id="add">Add affix to word</button>
+        <button type="button" class="btn" id="addaffix">Add affix to word</button>
         <br>
-        <button class="btn btn-primary" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
+        <button class="btn btn-primary" type="button" id="nextStep">Next<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M598.6 297.4C611.1 309.9 611.1 330.2 598.6 342.7L470.6 470.7C461.4 479.9 447.7 482.6 435.7 477.6C423.7 472.6 416 460.9 416 448L416 384L80 384C53.5 384 32 362.5 32 336L32 304C32 277.5 53.5 256 80 256L416 256L416 192C416 179.1 423.8 167.4 435.8 162.4C447.8 157.4 461.5 160.2 470.7 169.3L598.7 297.3z"/></svg></button>
         </form>`;
     chooserMatrix = ["", 0, 0, 0]
     let boxChooser = document.getElementById("slot");
@@ -5547,12 +5549,22 @@ Slot VII:  ‘a large group of dissimilar cats’
             chooserMatrix[3] = i;
         });
     }
-    affixstem.addEventListener('update', function() {
+    affixstem.addEventListener('input', function() {
         chooserMatrix[0] = affixstem.value;
     });
-    let add = document.getElementById("add");
-    add.addEventListener('click', function() {
+    let addaffix = document.getElementById("addaffix");
+    addaffix.addEventListener('click', function() {
         affixModifyer(chooserMatrix[0], chooserMatrix[1], chooserMatrix[2], chooserMatrix[3]);
+        if (boxChooser.checked) {
+            boxChooser.checked = false;
+        }
+        for (let i = 0; i < 3; i++) {
+            type[i].checked = false;
+        }
+        for (let i = 0; i < 10; i++) {
+            degree[i].checked = false;
+        }
+        affixstem.value = "";
     });
     let next_step = document.getElementById("nextStep");
     next_step.addEventListener('click', function() {
@@ -5567,40 +5579,23 @@ function affixModifyer(affixstem, boxChooser, type, degree){
         ["ea", "ai", "au", "ei", "eu", "ëu", "ou", "oi", "iu", "ui"],
         ["üo", "ia", "ie", "io", "iö", "eë", "uö", "uo", "ue", "ua"]
     ];
-    let typeSelector = 0;
-    let degreeSelector = 0;
-    for (let i = 0; i < 3; i++) {
-        if (type[i].checked) {
-            typeSelector = i;
-            break;
-        }
-    }
-    for (let i = 0; i < 10; i++) {
-        if (degree[i].checked) {
-            degreeSelector = i;
-            break;
-        }
-    }
-    if (affixstem.substring(0, 1) = "-") {
+    let typeSelector = type;
+    let degreeSelector = degree;
+    if (affixstem.substring(0, 1) == "-") {
         affixstem = affixstem.substring(1, affixstem.length - 1);
     }
-    if(!boxChooser.checked) {//case: slot 7
+    if(boxChooser == 0) {//case: slot 7
         let affixBox = document.getElementById("builderBox7");
         let prior;
-        try {
-            prior = document.getElementById("bb6.4").textContent;
+        prior = document.getElementById("bb6.4").textContent;
+        if (prior == "") {
+            prior = document.getElementById("bb6.3").textContent;
             if (prior == "") {
-                prior = document.getElementById("bb6.3").textContent;
+                prior = document.getElementById("bb6.2").textContent;
                 if (prior == "") {
-                    prior = document.getElementById("bb6.2").textContent;
-                    if (prior == "") {
-                        prior = document.getElementById("bb6.1").textContent;
-                    }
+                    prior = document.getElementById("bb6.1").textContent;
                 }
             }
-        }
-        catch (e) {
-            prior = document.getElementById("builderBox6");
         }
         if (prior == "y" || prior == "w") {
             affixV[2] = ["üo", "uä", "uë", "üä", "üë", "eë", "öë", "öä", "ië", "iä"];
@@ -5621,8 +5616,189 @@ function affixModifyer(affixstem, boxChooser, type, degree){
 }
 
 function cleanup() {
-    let x = 0;
+    //Check for any boxesthat are vowels and can have a w or y beforehand, that haven't been dealt with yet
+    //Possible candidates: 4 from 3(3 is root); first in 7 affixes from 6; 8 from 7 or 6 if 7 is blank; 9 from 8
+    let box3 = document.getElementById("builderBox3").textContent;
+    let box4 = document.getElementById("builderBox4");
+    let box7 = document.getElementById("builderBox7");
+    let box8 = document.getElementById("builderBox8");
+    let box9 = document.getElementById("builderBox9");
+    if (box3.substring(box3.length - 2, box3.length - 1) == "y") {
+        switch (box4.textContent) {
+            case "ia":
+                box4.textContent = "uä";
+                break;
+            case "ie":
+                box4.textContent = "uë";
+                break;
+            case "io":
+                box4.textContent = "üä";
+                break;
+            case "iö":
+                box4.textContent = "üë";
+                break;
+        }
+    }
+    else if (box3.substring(box3.length - 2, box3.length - 1) == "w") {
+        switch (box4.textContent) {
+            case "uö":
+                box4.textContent = "öë";
+                break;
+            case "uo":
+                box4.textContent = "öä";
+                break;
+            case "ue":
+                box4.textContent = "ië";
+                break;
+            case "ua":
+                box4.textContent = "iä";
+                break;
+        }
+    }
+    let box6 = document.getElementById("bb6.4").textContent;
+    if (box6 == "") {
+        box6 = document.getElementById("bb6.3").textContent;
+        if (box6 == "") {
+            box6 = document.getElementById("bb6.2").textContent;
+            if (box6 == "") {
+                box6 = document.getElementById("bb6.1").textContent;
+            }
+        }
+    }
+    if (!(box7.textContent == "")) {
+        if (box6.substring(box6.length - 2, box6.length - 1) == "y") {
+            switch (box7.textContent) {
+                case "ia":
+                    box7.textContent = "uä";
+                    break;
+                case "ie":
+                    box7.textContent = "uë";
+                    break;
+                case "io":
+                    box7.textContent = "üä";
+                    break;
+                case "iö":
+                    box7.textContent = "üë";
+                    break;
+            }
+        }
+        else if (box6.substring(box6.length - 2, box6.length - 1) == "w") {
+            switch (box7.textContent) {
+                case "uö":
+                    box7.textContent = "öë";
+                    break;
+                case "uo":
+                    box7.textContent = "öä";
+                    break;
+                case "ue":
+                    box7.textContent = "ië";
+                    break;
+                case "ua":
+                    box7.textContent = "iä";
+                    break;
+            }
+        }
+        if (box7.substring(box7.length - 2, box7.length - 1) == "y") {
+            switch (box8.textContent) {
+                case "ia":
+                    box8.textContent = "uä";
+                    break;
+                case "ie":
+                    box8.textContent = "uë";
+                    break;
+                case "io":
+                    box8.textContent = "üä";
+                    break;
+                case "iö":
+                    box8.textContent = "üë";
+                    break;
+            }
+        }
+        else if (box7.substring(box7.length - 2, box7.length - 1) == "w") {
+            switch (box8.textContent) {
+                case "uö":
+                    box8.textContent = "öë";
+                    break;
+                case "uo":
+                    box8.textContent = "öä";
+                    break;
+                case "ue":
+                    box8.textContent = "ië";
+                    break;
+                case "ua":
+                    box8.textContent = "iä";
+                    break;
+            }
+        }
+    }
+    else {
+        if (box6.substring(box6.length - 2, box6.length - 1) == "y") {
+            switch (box8.textContent) {
+                case "ia":
+                    box8.textContent = "uä";
+                    break;
+                case "ie":
+                    box8.textContent = "uë";
+                    break;
+                case "io":
+                    box8.textContent = "üä";
+                    break;
+                case "iö":
+                    box8.textContent = "üë";
+                    break;
+            }
+        }
+        else if (box6.substring(box6.length - 2, box6.length - 1) == "w") {
+            switch (box8.textContent) {
+                case "uö":
+                    box8.textContent = "öë";
+                    break;
+                case "uo":
+                    box8.textContent = "öä";
+                    break;
+                case "ue":
+                    box8.textContent = "ië";
+                    break;
+                case "ua":
+                    box8.textContent = "iä";
+                    break;
+            }
+        }
+    }
+    if (box8.substring(box8.length - 2, box8.length - 1) == "y") {
+        switch (box9.textContent) {
+            case "ia":
+                box9.textContent = "uä";
+                break;
+            case "ie":
+                box9.textContent = "uë";
+                break;
+            case "io":
+                box9.textContent = "üä";
+                break;
+            case "iö":
+                box9.textContent = "üë";
+                break;
+        }
+    }
+    else if (box8.substring(box8.length - 2, box8.length - 1) == "w") {
+        switch (box9.textContent) {
+            case "uö":
+                box9.textContent = "öë";
+                break;
+            case "uo":
+                box9.textContent = "öä";
+                break;
+            case "ue":
+                box9.textContent = "ië";
+                break;
+            case "ua":
+                box9.textContent = "iä";
+                break;
+        }
+    }
 }
+
 function finale() {
     let guide = document.getElementById("guideText");
     guide.innerHTML = `test`;
