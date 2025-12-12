@@ -28,8 +28,9 @@ function phase1() {
     let guide = document.getElementById("guideText");
     guide.innerHTML = `<div class="accordion accordion-flush">
                         <div class="accordion-item">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#rootintro" aria-expanded="false" aria-controls="rootintro">
-                            <p>To start, you need a root from the <a target="_blank" href="https://ithkuil.net/newithkuil_lexicon.pdf">Lexicon</a>. This will encompass the main noun or verb that is your subject.</p>
+                        <p>To start, you need a root from the <a target="_blank" href="https://ithkuil.net/newithkuil_lexicon.pdf">Lexicon</a>.</p>    
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#rootintro" aria-expanded="false" aria-controls="rootintro">
+                            <p>This will encompass the main noun or verb that is your subject.</p>
                             </button>
                             <div id="rootintro" class="accordion-collapse collapse">
                             The root forms the semantic basis from which actual noun/verb stems are derived. The root consists of a consonantal form, Cr, which occupies Slot III in the above morphological formula.  It is comprised of one to five consonants (e.g., -k-, -st-, -ntr-, -pstw-, -rmzgl-). The  phonotactic constraints (see Sec. 1.5) of the language allow for over 33,000 possible roots.
@@ -5420,10 +5421,12 @@ SPECIAL NOTE:  A noun in one of the Appositive or Relational Cases adjacent to a
 //Phase 10: Affix(es)
 function phase10() {
     let guide = document.getElementById("guideText");
-    guide.innerHTML = `<div class="accordion accordion-flush">
+    guide.innerHTML = `<p>Now, you can add additional affixes to give more information about the scene described by your word. The list of affixes can be found <a target="_blank" href="https://ithkuil.net/newithkuil_affixes.pdf">here</a>.</p>`
+    let main = document.getElementById("modifyerSelection");
+    main.innerHTML = `<div class="accordion accordion-flush">
         <div class="accordion-item">
             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#affixesintro" aria-expanded="false" aria-controls="affixesintro">
-            <p>Now, you can add additional affixes to give more information about the scene described by your word. The list of affixes can be found <a href="https://ithkuil.net/newithkuil_affixes.pdf">here</a>.</p>
+            <p>If you've chosen an affix that you want to add, enter it below:</p>
             </button>
             <div id="affixesintro" class="accordion-collapse collapse">
                 Up to this point, the morpho-phonological Slots of formative have each contained a mandatory affix (although some of these affixes can be elided in certain circumstances).  However, Slots V and VII are different, in that they contain optional affixes which can be agglutinated (i.e., multiple affixes sequentially strung together).
@@ -5442,9 +5445,7 @@ Gradient Type D1:  A trivalent “-1 to zero to +1” gradient.  Degrees 1 and 9
 Gradient Type D2:  A trivalent “-1 to zero to +1” gradient like Type D1 where Degrees 1 and 9 convey sufficiency connotations of “too little X” and “too much X”, where the operating sufficiency parameter is excessivesness (or the lack thereof).  Gradient Type D2 affixes either end in (or consist of) -x, or consist of two or more consonants ending in -m.  </li></ul>
             </div>
         </div>
-    </div>`
-    let main = document.getElementById("modifyerSelection");
-    main.innerHTML = `<p>If you've chosen an affix that you want to add, enter it below:</p>
+    </div>
     <form>
         <input type="text" class="form-control" id="affix" placeholder="-xmpl"><br><br>
         <p>You can choose one of the degrees given for the affix in the document to interpret the affix, or choose degree 0 if you want to indicate the entire overall concept of the affix, in situations where it would make sense.</p>
@@ -5698,7 +5699,7 @@ function cleanup() {
                     break;
             }
         }
-        if (box7.substring(box7.length - 2, box7.length - 1) == "y") {
+        if (box7.textContent.substring(box7.textContent.length - 2, box7.textContent.length - 1) == "y") {
             switch (box8.textContent) {
                 case "ia":
                     box8.textContent = "uä";
@@ -5714,7 +5715,7 @@ function cleanup() {
                     break;
             }
         }
-        else if (box7.substring(box7.length - 2, box7.length - 1) == "w") {
+        else if (box7.textContent.substring(box7.textContent.length - 2, box7.textContent.length - 1) == "w") {
             switch (box8.textContent) {
                 case "uö":
                     box8.textContent = "öë";
@@ -5765,7 +5766,7 @@ function cleanup() {
             }
         }
     }
-    if (box8.substring(box8.length - 2, box8.length - 1) == "y") {
+    if (box8.textContent.substring(box8.textContent.length - 2, box8.textContent.length - 1) == "y") {
         switch (box9.textContent) {
             case "ia":
                 box9.textContent = "uä";
@@ -5781,7 +5782,7 @@ function cleanup() {
                 break;
         }
     }
-    else if (box8.substring(box8.length - 2, box8.length - 1) == "w") {
+    else if (box8.textContent.substring(box8.textContent.length - 2, box8.textContent.length - 1) == "w") {
         switch (box9.textContent) {
             case "uö":
                 box9.textContent = "öë";
@@ -5801,7 +5802,277 @@ function cleanup() {
 
 function finale() {
     let guide = document.getElementById("guideText");
-    guide.innerHTML = `test`;
+    guide.innerHTML = `And now you have a complete Ithkuil word! If you want to make another word, click below:`;
     let main = document.getElementById("modifyerSelection");
-    main.innerHTML = `test2`;
+    main.innerHTML = `<!--<form>
+    <table>
+        <tr id="row0">
+            <th class="key">Root</th>
+            <td class="value"></td>
+            <td id="rootrow">Check <a target="_blank" href="https://ithkuil.net/newithkuil_lexicon.pdf">Lexicon</a> to refrence the meaning of your root.</td>
+        </tr>
+        <tr id="row1">
+            <th class="key">Version</th>
+            <td class="value"></td>
+            <td><div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#explanation1" aria-expanded="false" aria-controls="explanation1">
+
+                </button>
+                <div id="explanation1" class="accordion-collapse collapse">
+
+                </div>
+            </div>
+        </div></td>
+        </tr>
+        <tr id="row2">
+            <th class="key">Stem</th>
+            <td class="value"></td>
+            <td><div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#explanation2" aria-expanded="false" aria-controls="explanation2">
+
+                </button>
+                <div id="explanation2" class="accordion-collapse collapse">
+
+                </div>
+            </div>
+        </div></td>
+        </tr>
+        <tr id="row3">
+            <th class="key">Function</th>
+            <td class="value"></td>
+            <td><div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#explanation3" aria-expanded="false" aria-controls="explanation3">
+
+                </button>
+                <div id="explanation3" class="accordion-collapse collapse">
+
+                </div>
+            </div>
+        </div></td>
+        </tr>
+        <tr id="row4">
+            <th class="key">Specification</th>
+            <td class="value"></td>
+            <td><div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#explanation4" aria-expanded="false" aria-controls="explanation4">
+
+                </button>
+                <div id="explanation4" class="accordion-collapse collapse">
+
+                </div>
+            </div>
+        </div></td>
+        </tr>
+        <tr id="row5">
+            <th class="key">Context</th>
+            <td class="value"></td>
+            <td><div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#explanation5" aria-expanded="false" aria-controls="explanation5">
+
+                </button>
+                <div id="explanation5" class="accordion-collapse collapse">
+
+                </div>
+            </div>
+        </div></td>
+        </tr>
+        <tr id="row6">
+            <th class="key">Affixes</th>
+            <td class="value"></td>
+            <td><div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#explanation6" aria-expanded="false" aria-controls="explanation6">
+
+                </button>
+                <div id="explanation6" class="accordion-collapse collapse">
+
+                </div>
+            </div>
+        </div></td>
+        </tr>
+        <tr id="row7">
+            <th class="key">Configuration</th>
+            <td class="value"></td>
+            <td><div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#explanation7" aria-expanded="false" aria-controls="explanation7">
+
+                </button>
+                <div id="explanation7" class="accordion-collapse collapse">
+
+                </div>
+            </div>
+        </div></td>
+        </tr>
+        <tr id="row8">
+            <th class="key">Extension</th>
+            <td class="value"></td>
+            <td><div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#explanation8" aria-expanded="false" aria-controls="explanation8">
+
+                </button>
+                <div id="explanation8" class="accordion-collapse collapse">
+
+                </div>
+            </div>
+        </div></td>
+        </tr>
+        <tr id="row9">
+            <th class="key">Affiliation</th>
+            <td class="value"></td>
+            <td><div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#explanation9" aria-expanded="false" aria-controls="explanation9">
+
+                </button>
+                <div id="explanation9" class="accordion-collapse collapse">
+
+                </div>
+            </div>
+        </div></td>
+        </tr>
+        <tr id="row10">
+            <th class="key">Perspective</th>
+            <td class="value"></td>
+            <td><div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#explanation10" aria-expanded="false" aria-controls="explanation10">
+
+                </button>
+                <div id="explanation10" class="accordion-collapse collapse">
+
+                </div>
+            </div>
+        </div></td>
+        </tr>
+        <tr id="row11">
+            <th class="key">Essence</th>
+            <td class="value"></td>
+            <td><div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#explanation11" aria-expanded="false" aria-controls="explanation11">
+
+                </button>
+                <div id="explanation11" class="accordion-collapse collapse">
+
+                </div>
+            </div>
+        </div></td>
+        </tr>
+        <tr id="row12">
+            <th class="key">Affixes</th>
+            <td class="value"></td>
+            <td><div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#explanation12" aria-expanded="false" aria-controls="explanation12">
+
+                </button>
+                <div id="explanation12" class="accordion-collapse collapse">
+
+                </div>
+            </div>
+        </div></td>
+        </tr>
+        <tr id="row13">
+            <th class="key">Part8p1</th>
+            <td class="value"></td>
+            <td><div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#explanation13" aria-expanded="false" aria-controls="explanation13">
+
+                </button>
+                <div id="explanation13" class="accordion-collapse collapse">
+
+                </div>
+            </div>
+        </div></td>
+        </tr>
+        <tr id="row14">
+            <th class="key">Part8p2</th>
+            <td class="value"></td>
+            <td><div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#explanation14" aria-expanded="false" aria-controls="explanation14">
+
+                </button>
+                <div id="explanation14" class="accordion-collapse collapse">
+
+                </div>
+            </div>
+        </div></td>
+        </tr>
+        <tr id="row15">
+            <th class="key">Part9</th>
+            <td class="value"></td>
+            <td><div class="accordion accordion-flush">
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#explanation15" aria-expanded="false" aria-controls="explanation15">
+
+                </button>
+                <div id="explanation15" class="accordion-collapse collapse">
+
+                </div>
+            </div>
+        </div></td>
+        </tr>
+    </table>-->
+    <button type="button" class="btn" id="restart">Make another word</button>
+    <!--</form>-->`;
+    /*let row0 = document.getElementById("row0");
+    let row1 = document.getElementById("row1");
+    let row2 = document.getElementById("row2");
+    let row3 = document.getElementById("row3");
+    let row4 = document.getElementById("row4");
+    let row5 = document.getElementById("row5");
+    let row6 = document.getElementById("row6");
+    let row7 = document.getElementById("row7");
+    let row8 = document.getElementById("row8");
+    let row9 = document.getElementById("row9");
+    let row10 = document.getElementById("row10");
+    let row11 = document.getElementById("row11");
+    let row12 = document.getElementById("row12");
+    let row13 = document.getElementById("row13");
+    let row14 = document.getElementById("row14");
+    let row15 = document.getElementById("row15");
+    let root = row0.getElementsByClassName("value")[0];
+    root.textContent = box3;
+    switch (box2) {}
+    */
+    let box2 = document.getElementById("builderBox2");
+    let box3 = document.getElementById("builderBox3");
+    let box4 = document.getElementById("builderBox4");
+    let box5 = document.getElementById("builderBox5");
+    let box6 = document.getElementById("builderBox6");
+    let box7 = document.getElementById("builderBox7");
+    let box8 = document.getElementById("builderBox8");
+    let box9 = document.getElementById("builderBox9");
+    let box61 = document.getElementById("bb6.1");
+    let box62 = document.getElementById("bb6.2");
+    let box63 = document.getElementById("bb6.3");
+    let box64 = document.getElementById("bb6.4");
+    let box81 = document.getElementById("bb8.1");
+    let box82 = document.getElementById("bb8.2");
+    let restart = document.getElementById("restart");
+    restart.addEventListener('click', function() {
+        //clear all stuff
+        box2.textContent = "";
+        box3.textContent = "";
+        box4.textContent = "";
+        box5.textContent = "";
+        box7.textContent = "";
+        box9.textContent = "";
+        box61.textContent = "";
+        box62.textContent = "";
+        box63.textContent = "";
+        box64.textContent = "";
+        box81.textContent = "";
+        box82.textContent = "";
+        phase1();
+    });
 }

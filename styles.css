@@ -88,7 +88,7 @@ a svg {
     fill: white;
 }
 
-#addaffix {
+#addaffix, #restart {
     background-color: #480ba9;
     border-color: #480ba9;
     margin-top: 1em;
